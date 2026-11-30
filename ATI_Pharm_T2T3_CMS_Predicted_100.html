@@ -1,0 +1,1568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pharmacology CMS Predicted 100 - Term 2 + Term 3 - Practice Test (Brutal Mode)</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:#1f1b3a;background:#4c1d95;background:-webkit-linear-gradient(135deg,#4c1d95,#6d28d9 55%,#4338ca);background:linear-gradient(135deg,#4c1d95,#6d28d9 55%,#4338ca);background-attachment:fixed;min-height:100vh;padding-bottom:84px;line-height:1.45}
+.wrap{max-width:820px;margin:0 auto;padding:12px}
+.card{background:#fff;border-radius:16px;padding:18px;margin-bottom:14px;box-shadow:0 6px 24px rgba(30,10,80,.28)}
+h1{font-size:24px;margin:0 0 6px;color:#3b1a8a}
+h2{font-size:18px;margin:16px 0 8px;color:#3b1a8a}
+.sub{color:#5b5486;font-size:14px;margin-bottom:10px}
+table.bp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}
+table.bp td,table.bp th{border-bottom:1px solid #e6e1f7;padding:7px 6px;text-align:left}
+table.bp th{background:#efeafd;color:#3b1a8a}
+.btn{display:inline-block;border:0;border-radius:12px;padding:12px 18px;font-size:16px;font-weight:600;cursor:pointer;color:#fff;background:#6d28d9;margin:4px 6px 4px 0}
+.btn.alt{background:#4338ca}
+.btn.ghost{background:#ece7fb;color:#3b1a8a}
+.btn:disabled{opacity:.4}
+.modebox{border:2px solid #ddd5f7;border-radius:12px;padding:10px 12px;margin:8px 0;display:block;cursor:pointer;font-size:15px}
+.modebox b{color:#3b1a8a}
+.top{position:-webkit-sticky;position:sticky;top:0;z-index:20;background:#3b1a8a;padding:8px 12px;color:#fff;font-size:13px}
+.pb{height:8px;background:#7c5bd6;border-radius:6px;overflow:hidden;margin-bottom:5px}
+.pf{height:8px;background:#fbbf24;width:0%}
+.bot{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#2e1065;color:#fff;padding:10px 14px;font-size:14px;text-align:center;box-shadow:0 -4px 14px rgba(0,0,0,.3)}
+.qh{display:flex;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.qn{font-weight:700;color:#3b1a8a;margin-right:10px}
+.chip{background:#ece7fb;color:#4c1d95;border-radius:20px;padding:3px 10px;font-size:12px;margin-right:auto}
+.flag{border:1px solid #c9bdf0;background:#fff;border-radius:10px;padding:6px 10px;font-size:13px;color:#4c1d95;cursor:pointer}
+.flag.on{background:#fde68a;border-color:#f59e0b;color:#7c4a03}
+.scen{background:#f5f2ff;border-left:4px solid #6d28d9;padding:10px 12px;border-radius:8px;margin-bottom:10px;font-size:15px}
+.qt{font-size:12px;color:#6b64a0;margin-bottom:4px}
+.stem{font-size:17px;font-weight:600;margin-bottom:12px}
+.opt{display:flex;border:2px solid #ddd5f7;border-radius:12px;padding:10px;margin-bottom:8px;cursor:pointer;background:#fff}
+.opt .lt{min-width:28px;height:28px;border-radius:50%;background:#ece7fb;color:#4c1d95;font-weight:700;text-align:center;line-height:28px;margin-right:10px;font-size:14px;flex-shrink:0}
+.opt .ot{font-size:15px;flex:1}
+.opt.sel{border-color:#6d28d9;background:#f3eefe}
+.opt.sel .lt{background:#6d28d9;color:#fff}
+.opt.good{border-color:#16a34a;background:#ecfdf3}
+.opt.good .lt{background:#16a34a;color:#fff}
+.opt.bad{border-color:#dc2626;background:#fef2f2}
+.opt.bad .lt{background:#dc2626;color:#fff}
+.opt.miss{border-color:#16a34a;border-style:dashed}
+.rat{display:block;font-size:13px;color:#3d3a55;margin-top:5px}
+.oi{display:flex;align-items:center;border:2px solid #ddd5f7;border-radius:12px;padding:8px;margin-bottom:8px}
+.oi .num{min-width:28px;height:28px;border-radius:50%;background:#6d28d9;color:#fff;text-align:center;line-height:28px;font-weight:700;margin-right:10px;font-size:14px}
+.oi .ot{flex:1;font-size:15px}
+.oi button{border:1px solid #c9bdf0;background:#f5f2ff;border-radius:8px;font-size:16px;width:40px;height:40px;margin-left:6px;color:#4c1d95}
+.oi.good{border-color:#16a34a;background:#ecfdf3}
+.oi.bad{border-color:#dc2626;background:#fef2f2}
+select{font-size:15px;padding:6px 8px;border-radius:8px;border:2px solid #b9a8ee;background:#fff;color:#1f1b3a;max-width:100%}
+select.good{border-color:#16a34a;background:#ecfdf3}
+select.bad{border-color:#dc2626;background:#fef2f2}
+.ddstem{font-size:17px;line-height:2.1;margin-bottom:10px}
+.leg{background:#f5f2ff;border-radius:10px;padding:8px 12px;font-size:14px;margin-bottom:10px}
+.leg div{margin:3px 0}
+.mrow{display:flex;align-items:center;justify-content:space-between;border:2px solid #ddd5f7;border-radius:12px;padding:8px 10px;margin-bottom:8px;font-size:15px}
+.mrow.good{border-color:#16a34a;background:#ecfdf3}
+.mrow.bad{border-color:#dc2626;background:#fef2f2}
+.mrow span.mt{flex:1;margin-right:10px}
+.fbx{font-size:13px;color:#3d3a55;margin:-2px 0 8px 4px}
+.res{border-radius:10px;padding:8px 12px;font-weight:700;margin:10px 0 8px}
+.res.ok{background:#dcfce7;color:#14532d}
+.res.part{background:#fef3c7;color:#78350f}
+.res.no{background:#fee2e2;color:#7f1d1d}
+.tp{background:#eef2ff;border-left:4px solid #4338ca;border-radius:8px;padding:10px 12px;font-size:14px;margin-bottom:10px}
+.nav{display:flex;flex-wrap:wrap}
+.nav button{width:38px;height:38px;margin:3px;border-radius:9px;border:2px solid #ddd5f7;background:#fff;color:#3b1a8a;font-weight:700;font-size:13px}
+.nav button.ans{background:#ddd5f7}
+.nav button.fl{border-color:#f59e0b;box-shadow:inset 0 -4px 0 #f59e0b}
+.nav button.cur{background:#6d28d9;color:#fff;border-color:#6d28d9}
+.nav button.ok{background:#bbf7d0;border-color:#16a34a}
+.nav button.part{background:#fde68a;border-color:#f59e0b}
+.nav button.bad{background:#fecaca;border-color:#dc2626}
+.big{font-size:42px;font-weight:800;color:#4c1d95}
+.cb{height:12px;background:#e6e1f7;border-radius:6px;overflow:hidden;margin:3px 0 10px}
+.cb div{height:12px;background:#6d28d9}
+.small{font-size:13px;color:#5b5486}
+.calcinput{font-size:17px;padding:8px 10px;border-radius:8px;border:2px solid #b9a8ee;width:140px}
+.fw{background:#fdf2f8;border-left:4px solid #db2777;border-radius:8px;padding:10px 12px;font-size:14px;margin-bottom:10px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* ============ QUESTION BANK ============ */
+/* PN Pharmacology CMS Predicted 100 - ORIGINAL questions predicting CMS coverage from ATI Pharmacology 2023 (9.0) Ch 1-43 and 2026 (10.0) Ch 1-43, Term 2 + Term 3. Not ATI questions. */
+var BANK = [];
+function O(t, c, r) { return { t: t, c: c, r: r }; }
+var CATS = ["Safe Medication Administration & Pharmacokinetics", "Dosage Calculation & IV Therapy", "Cardiovascular & Hematologic Drugs", "Endocrine Drugs", "Anti-Infective Drugs", "Respiratory & GI Drugs", "CNS, Psych & Neurologic Drugs", "Pain, Inflammation & Musculoskeletal Drugs"];
+var KEYTERMS = [];
+
+/* Part 1 - items 1-25: Safe Medication Administration & Pharmacokinetics (14), Dosage Calculation & IV Therapy (11) */
+
+BANK.push({ cat: "Safe Medication Administration & Pharmacokinetics", type: "single",
+  stem: "A nurse is due to give a morning dose of vancomycin IV to a client whose serum creatinine has climbed from 1.0 to 2.1 mg/dL over 3 days, with urine output down to 20 mL/hr over the last shift. The dose is prepared and the infusion pump is at the bedside. Which action should the nurse take?",
+  opts: [
+    O("Hold the dose and report the kidney trend to the provider now.", true, "Creatinine doubling with falling output signals failing excretion, and vancomycin is cleared by the kidneys and can injure them further. The trend is reported before another dose adds to the load."),
+    O("Run the dose over a longer infusion time to spare the kidneys.", false, "Slowing the infusion rate changes how fast the drug arrives, not how much drug the failing kidneys must clear. Rate changes also require a provider order the nurse does not have."),
+    O("Give the dose and request a trough level before the next dose.", false, "A trough before the next dose is routine monitoring for a stable client. It does not protect this client from the dose due now, while excretion is actively worsening."),
+    O("Encourage oral fluids this shift and give the dose as ordered.", false, "Pushing oral fluids does not restore excretion in a client producing 20 mL/hr, and it does not address the drug accumulation risk created by the rising creatinine.")
+  ],
+  fw: "Safety - assessment before implementation in the nursing process",
+  tp: "Renally cleared drug plus a doubling creatinine and oliguria: hold and report the trend first. A slower rate, a later trough, or oral fluids do not fix failed excretion." });
+
+BANK.push({ cat: "Safe Medication Administration & Pharmacokinetics", type: "single",
+  stem: "A nurse draws up a dose from a vial labeled with a tall-man lettered name and notices the vial pulled from the bin is hydrALAZINE, while the active order is for hydrOXYzine for a client with severe itching after surgery. The client is uncomfortable and asking for the medication. Which action should the nurse take?",
+  opts: [
+    O("Return that vial unused and pull the medication named in the order.", true, "The drug in hand is a look-alike, sound-alike mismatch against the order. It goes back unused and the ordered antihistamine is pulled and rechecked against the order before administration."),
+    O("Give the pulled drug because both medications can calm the client.", false, "Hydralazine lowers blood pressure and does nothing for itching. A shared calming impression does not make a blood pressure drug a substitute for the ordered antihistamine."),
+    O("Ask the client if this drug name sounds like one taken at home.", false, "Client recognition cannot verify an order. A client who is itchy and post-anesthesia is not a reliable check against a look-alike vial pulled from the wrong bin."),
+    O("Chart the substitution and notify the provider at morning rounds.", false, "There is no nursing authority to substitute one drug for another. Charting a swap after the fact documents an error instead of preventing one at the preparation step.")
+  ],
+  fw: "Medication safety - verify drug against the active order at preparation",
+  tp: "Tall-man lettering exists for exactly this pair. A look-alike vial never gets given, substituted, or verified by the client; it goes back and the ordered drug is pulled." });
+
+BANK.push({ cat: "Safe Medication Administration & Pharmacokinetics", type: "single",
+  stem: "A client receiving a first dose of an IV antibiotic reports itching and a spreading red rash 10 minutes into the infusion, with lip swelling starting and no breathing difficulty yet. The infusion is still running. Which action should the nurse take first?",
+  opts: [
+    O("Stop the infusion and report the reaction findings right away.", true, "Itching, spreading rash, and new lip swelling during a first dose fit an allergic reaction that can progress to airway involvement. Stopping the drug removes the trigger while help is summoned."),
+    O("Slow the infusion and watch the rash over the next hour.", false, "Slowing the rate keeps delivering the allergen to a client whose reaction is already spreading to the lips. Observation without stopping the trigger lets the reaction advance."),
+    O("Give the scheduled oral antihistamine and finish the dose.", false, "An antihistamine may be ordered as part of treatment, but finishing the dose keeps the allergen flowing. The infusion stops first; medication for the reaction follows provider direction."),
+    O("Flush the line with saline and restart at a slower rate.", false, "Flushing pushes residual drug in the tubing into the client, and restarting re-exposes the client to the same allergen. Neither step is safe once lip swelling has appeared.")
+  ],
+  fw: "ABCs - remove the trigger before treating the reaction",
+  tp: "First-dose reaction with lip swelling: stop the infusion first, then report. Never slow it, finish it, flush it through, or treat around it while the allergen keeps running." });
+
+BANK.push({ cat: "Safe Medication Administration & Pharmacokinetics", type: "single",
+  stem: "A nurse is preparing an oral medication for a client who had a stroke yesterday. The client is drowsy, coughs when sipping water, and has a weak gag reflex noted on the morning assessment. The tablet is due now. Which action should the nurse take?",
+  opts: [
+    O("Hold the tablet and report the swallowing findings promptly.", true, "Drowsiness, coughing on water, and a weak gag reflex point to aspiration risk. An oral tablet given to this client can enter the airway, so the dose is held and the findings reported."),
+    O("Crush the tablet and mix it into a full cup of thin liquid.", false, "Crushing changes the form but thin liquid is the hardest consistency for a client with a weak gag to control. The cough on water already showed this client cannot protect the airway."),
+    O("Sit the client fully upright and give the tablet with water.", false, "Upright positioning helps a client whose swallow is intact. It does not correct a weak gag reflex or drowsiness, and the client already coughed on a simple water sip this morning."),
+    O("Give the tablet one half at a time with small sips between.", false, "Smaller pieces still require a safe swallow this client has not demonstrated. Splitting the dose does not remove the aspiration risk shown by coughing and the weak gag reflex.")
+  ],
+  fw: "Safety - airway protection outranks schedule adherence",
+  tp: "Coughing on water plus weak gag plus drowsiness means hold the oral dose and report. Position, crushing into thin liquid, and splitting the tablet all still demand a swallow this client cannot protect." });
+
+BANK.push({ cat: "Safe Medication Administration & Pharmacokinetics", type: "multi",
+  stem: "A nurse is preparing a scheduled dose of a high-alert IV medication for a client on a medical unit. The order, the medication, and the client's wristband are all available. Which actions should the nurse complete before starting this dose? Select all that apply.",
+  opts: [
+    O("Verify the order against the medication label before mixing.", true, "Drug, dose, route, and rate on the label are matched to the active order before preparation, which is where a wrong-drug or wrong-dose error is cheapest to catch."),
+    O("Confirm the client's identity with two identifiers at the bedside.", true, "Two identifiers at the point of administration confirm the prepared dose reaches the client named in the order, a required check for every dose and especially high-alert drugs."),
+    O("Review the client's allergy record before leaving the med room.", true, "Allergy review happens before the dose travels to the room, so a documented allergen stops the dose while it can still be returned rather than at the bedside under time pressure."),
+    O("Check the expiration date on the medication container being used.", true, "An expired high-alert product can lose potency or change safety. The date on the actual container is checked as part of preparing this dose, not assumed from stock rotation."),
+    O("Ask the roommate to confirm the client's name before starting.", false, "A roommate is not an identifier source. Identity is confirmed from the client and the wristband against the order; another patient's memory plays no role in verification."),
+    O("Delegate the final pump programming check to the nursing assistant.", false, "Pump programming for a high-alert infusion is a licensed nursing responsibility. It cannot be delegated to unlicensed personnel, even when the assistant is experienced.")
+  ],
+  fw: "Medication safety - the rights are completed by the nurse, before the dose",
+  tp: "Pre-dose set: label against order, two identifiers, allergy record, expiration date. Roommate confirmation and delegating pump checks to unlicensed staff are never part of it." });
+
+BANK.push({ cat: "Safe Medication Administration & Pharmacokinetics", type: "single",
+  stem: "A nurse prepares a dose of phenytoin for a client with a seizure disorder. The client's latest phenytoin level is 26 mcg/mL, and this morning the client has slurred speech, unsteady gait, and involuntary eye movements. The dose is due in 15 minutes. Which action should the nurse take?",
+  opts: [
+    O("Hold the dose and report the level with the new findings.", true, "A level of 26 sits above the usual therapeutic range for phenytoin, and slurred speech, unsteady gait, and eye movements are classic toxicity findings. More drug now deepens the toxicity."),
+    O("Give the dose because missed doses can trigger a seizure.", false, "Missed doses do risk seizures in a stable client, but this client's level is already supratherapeutic with matching toxicity signs. The seizure concern does not outweigh active toxicity."),
+    O("Give half the dose and repeat the level again tomorrow.", false, "Cutting a prescribed dose in half is a prescribing decision outside PN scope. The correct move with a toxic level and symptoms is to hold the dose and report, not to improvise a dose."),
+    O("Recheck the level after this dose and report both results.", false, "A repeat level after another dose only documents a higher number. The findings and the 26 level already justify holding and reporting before any more drug is given.")
+  ],
+  fw: "Safety - a toxic level plus matching signs outranks the schedule",
+  tp: "Phenytoin toxicity triad in the stem: slurred speech, ataxic gait, nystagmus, with a level above range. Hold and report; never halve the dose on your own or dose first and recheck later." });
+
+BANK.push({ cat: "Safe Medication Administration & Pharmacokinetics", type: "single",
+  stem: "A client asks why a blood sample for a gentamicin trough level must be drawn right before the next dose instead of an hour after the infusion finishes. The client feels well and wants the draw done with morning labs. Which explanation should the nurse reinforce?",
+  opts: [
+    O("The trough shows the lowest level, drawn just before a dose.", true, "A trough is by definition the lowest plasma level in the dosing cycle, reached immediately before the next dose. That value tells the provider whether the drug is clearing safely between doses."),
+    O("The trough shows the highest level, drawn right after a dose.", false, "The highest level after a dose is the peak, not the trough. Drawing after the infusion and calling it a trough would hand the provider a value that answers the opposite question."),
+    O("The timing matters only when the client reports side effects.", false, "Trough timing is set by the dosing cycle, not by symptoms. A client who feels well still needs the level drawn at the low point so accumulation is caught before symptoms appear."),
+    O("Morning labs are fine because the level stays flat all day.", false, "Levels rise after a dose and fall until the next one; they are not flat. A morning draw hours before the dose would overstate the trough and could hide early accumulation.")
+  ],
+  fw: "Medication safety - peak and trough are opposite points in the cycle",
+  tp: "Trough equals lowest, immediately before the next dose, regardless of route. Peak equals highest, after the dose. Timing is by the cycle, not by symptoms or lab convenience." });
+
+BANK.push({ cat: "Safe Medication Administration & Pharmacokinetics", type: "multi",
+  stem: "A nurse discovers that a client received a double dose of a scheduled oral medication an hour ago because two nurses each gave it. The client currently has normal vital signs and no complaints. Which actions should the nurse take now? Select all that apply.",
+  opts: [
+    O("Collect data on the client's status and report it promptly.", true, "The client's current status is assessed and reported to the RN and provider right away, because effects of a double dose can develop after the error is found, not only at discovery."),
+    O("Complete an incident report according to facility policy.", true, "An incident report is the facility's factual record of the event and is completed per policy. It documents what happened so the system causes can be reviewed and corrected."),
+    O("Monitor the client for effects of the extra dose this shift.", true, "Monitoring continues after reporting, since many drug effects peak later than one hour. The client is watched for the specific effects of the drug that was doubled."),
+    O("Document in the chart that an incident report was completed.", false, "The incident report is a separate quality document and is not referenced in the clinical chart. The chart records the client's status and care, not the existence of the report."),
+    O("Wait to report until the client shows an effect from the dose.", false, "Reporting does not wait for harm to appear. Early reporting lets the provider direct monitoring or treatment before effects develop, which is the point of prompt disclosure."),
+    O("Ask the other nurse involved to document the event instead.", false, "The nurse who discovers an error owns the reporting and documentation duties for it. Handing the task to the other nurse delays the report and blurs accountability.")
+  ],
+  fw: "Safety - assess, report, monitor, and document through proper channels",
+  tp: "After an error: assess and report now, monitor for delayed effects, file the incident report per policy. The chart never mentions the incident report, and reporting never waits for symptoms." });
+
+BANK.push({ cat: "Safe Medication Administration & Pharmacokinetics", type: "single",
+  stem: "A nurse is teaching a client who is starting a medication that is broken down mainly by the liver. The client also takes an over-the-counter herbal product daily and asks whether it matters. Which response should the nurse give?",
+  opts: [
+    O("Herbal products can change how the liver handles this drug.", true, "Herbal products can speed up or slow down liver metabolism of prescription drugs, raising levels toward toxicity or dropping them below effect. The provider needs the full list to judge this client's risk."),
+    O("Herbal products are natural, so they cannot affect this drug.", false, "Natural origin does not mean inert. Several herbal products are well documented to alter liver enzyme activity and change prescription drug levels in either direction."),
+    O("Only grapefruit products interact with liver-metabolized drugs.", false, "Grapefruit is one example, not the only one. Limiting the warning to grapefruit would leave this client believing the daily herbal product is automatically safe with the new drug."),
+    O("It matters only if the herbal product is taken at the same hour.", false, "Enzyme changes from herbal products persist beyond the hour of ingestion. Separating the doses by the clock does not remove an interaction that works through liver metabolism.")
+  ],
+  fw: "Medication safety - metabolism interactions are not limited by the clock",
+  tp: "Anything that alters liver enzymes can raise or lower a metabolized drug's level, including herbal products taken at a different hour. The full product list goes to the provider." });
+
+BANK.push({ cat: "Safe Medication Administration & Pharmacokinetics", type: "dropdown",
+  stem: "A nurse is reviewing how two of a client's medications behave in the body.<br>Medication A reaches its highest blood level about 1 hour after an oral dose and its effect fades before the next dose:<br>[[0]]<br><br>Medication B is changed by the liver into an inactive form and then leaves the body in the urine. The phase in which the liver changes Medication B is:<br>[[1]]",
+  blanks: [
+    { o: [
+      O("its peak level point in the dosing cycle", true, "The highest blood level after a dose is the peak. For this oral drug it arrives about an hour after administration, then the level declines until the next dose."),
+      O("its trough level point in the dosing cycle", false, "The trough is the lowest level, reached just before the next dose. A level described as the highest, one hour after dosing, cannot be the trough point."),
+      O("its steady state point in the dosing cycle", false, "Steady state is a plateau reached after several consistent doses, not the single highest point measured after one dose in a cycle.")
+    ] },
+    { o: [
+      O("metabolism, mainly carried out in the liver", true, "Metabolism is the phase in which the body, chiefly through the liver, changes a drug into an inactive or more easily excreted form before elimination."),
+      O("absorption, mainly carried out in the stomach", false, "Absorption is the movement of drug from the administration site into the bloodstream. It happens before the liver changes the drug, not as the changing step itself."),
+      O("excretion, mainly carried out in the kidneys", false, "Excretion is the removal of drug and its products from the body, largely in urine. The liver's chemical change of the drug comes before that removal step.")
+    ] }
+  ],
+  fw: "Pharmacokinetics - name each phase by what happens in it",
+  tp: "Peak is the highest level after a dose; trough is the lowest before the next. The liver's chemical change of a drug is metabolism; kidneys removing it is excretion." });
+
+BANK.push({ cat: "Safe Medication Administration & Pharmacokinetics", type: "single",
+  stem: "A client with chronic liver disease is prescribed a standard dose of a medication that undergoes extensive first-pass metabolism. The nurse reviews the order before the first dose. Which concern should the nurse report to the provider?",
+  opts: [
+    O("Less drug is broken down first, so levels can run higher.", true, "A diseased liver performs less first-pass breakdown, so more active drug reaches the circulation from a standard oral dose. Levels can climb higher than intended and the dose may need adjustment."),
+    O("More drug is broken down first, so the dose will not work.", false, "Liver disease reduces, not increases, first-pass breakdown. Expecting the dose to fail points the monitoring in the wrong direction; the risk here is excess effect, not loss of effect."),
+    O("First-pass effect applies only to drugs given by injection.", false, "First-pass metabolism acts on oral drugs absorbed from the gut into the portal circulation. Injected drugs bypass that first liver pass, which is the opposite of this option."),
+    O("Liver disease changes only excretion, never drug activation.", false, "The liver's role is not limited to excretion, which is mainly renal. A failing liver changes metabolism and first-pass handling, both of which alter how much active drug circulates.")
+  ],
+  fw: "Pharmacokinetics - a failing liver raises levels of metabolized drugs",
+  tp: "First-pass: oral drug, gut to liver, part broken down before circulation. A diseased liver breaks down less, so standard doses can overshoot. Report before the first dose." });
+
+BANK.push({ cat: "Safe Medication Administration & Pharmacokinetics", type: "matrix",
+  stem: "A nurse is matching administration technique to route for four clients on the morning medication pass. For each route, choose the technique that belongs with it.",
+  cols: ["Correct technique", "Incorrect technique"],
+  rows: [
+    { t: "Eye drops: instill into the lower conjunctival sac, then press the inner corner of the eye", a: 0, r: "Correct. Drops go into the conjunctival sac, not onto the cornea, and gentle pressure at the inner corner keeps the drug from draining into the nose and reaching the circulation." },
+    { t: "Ear drops for a 2-year-old: pull the outer ear upward and backward before instilling", a: 1, r: "Incorrect for this age. In children younger than 3 years the ear is pulled downward and backward; upward and backward is the technique for adults and older children." },
+    { t: "Metered-dose inhaler: shake the canister, inhale slowly while pressing, then hold the breath", a: 0, r: "Correct. Shaking mixes the medication, a slow inhalation carries it into the airways, and holding the breath lets it settle instead of being exhaled immediately." },
+    { t: "Rectal suppository: insert just past the external opening and have the client get up at once", a: 1, r: "Incorrect. The suppository must pass the internal sphincter and the client stays lying down for several minutes so it is retained and can melt against the rectal wall." },
+    { t: "Intradermal injection: use a small volume at a shallow angle and expect a raised bleb", a: 0, r: "Correct. Intradermal doses are tiny volumes placed just under the skin surface at a shallow angle, and a small raised bleb confirms the drug landed in the right layer." }
+  ],
+  fw: "Medication safety - technique is matched to route and to age",
+  tp: "Route anchors: eye drops to the sac with inner-corner pressure; ear direction flips at age 3; inhaler shake, slow inhale, breath hold; suppository past the sphincter with the client staying down; intradermal shallow with a bleb." });
+
+BANK.push({ cat: "Safe Medication Administration & Pharmacokinetics", type: "order",
+  stem: "A nurse is preparing to give a first dose of a newly ordered oral medication to a client who is awake and able to swallow. Place the nurse's actions in the order they should be performed.",
+  items: [
+    { t: "Compare the medication label with the active order", r: "The label is matched to the order for drug, dose, route, and time before the nurse leaves the preparation area, catching any pulling error first." },
+    { t: "Confirm the client identity using two identifiers", r: "Identity is confirmed with the client present, using two identifiers, so the prepared dose goes to the client named in the order." },
+    { t: "Explain the purpose of the medication to the client", r: "The client hears what the drug is for before taking it, which also surfaces questions, concerns, or a refusal before the dose is in hand." },
+    { t: "Observe the client swallow the medication dose", r: "The nurse stays until the dose is swallowed, so it is not pocketed, dropped, or saved for later unsupervised taking." },
+    { t: "Document the dose given and the client response", r: "Charting comes after administration and observation, so the record reflects what was actually given and how the client responded." }
+  ],
+  fw: "Nursing process - verify, identify, teach, observe, then document",
+  tp: "Administration sequence: label against order, two identifiers, purpose explained, swallow observed, then document dose and response. Documentation never comes before the dose." });
+
+BANK.push({ cat: "Safe Medication Administration & Pharmacokinetics", type: "multi",
+  stem: "A nurse is reviewing the chart of an 84-year-old client before giving a newly ordered sedating medication. Which findings in this client's data increase the risk of an adverse drug effect and should be reported? Select all that apply.",
+  opts: [
+    O("Serum albumin is low on the most recent laboratory panel.", true, "Low albumin leaves fewer binding sites, so more free, active drug circulates from the same dose. In an older client starting a sedating drug, that raises the effect and the fall risk."),
+    O("Kidney function has declined steadily over the past year.", true, "Declining kidney function slows excretion, so drug and metabolites stay in the body longer. A standard dose in this client behaves like a larger, longer dose."),
+    O("The client takes nine other scheduled medications daily.", true, "Nine concurrent medications create many chances for interactions and additive sedation. Polypharmacy in an older adult is itself a reportable risk factor for adverse effects."),
+    O("The client's body weight has been stable for six months.", false, "Stable weight does not raise adverse-effect risk; it actually makes weight-based dosing more predictable. It is not a finding that needs reporting before this dose."),
+    O("The client walks the hallway twice daily without assistance.", false, "Independent ambulation lowers, rather than raises, the concern from a sedating drug compared with a client who is already unsteady. It is a reassuring finding, not a risk to report."),
+    O("The client's appetite and fluid intake are documented as good.", false, "Good intake supports normal drug handling and hydration. It does not increase adverse-effect risk and does not need to be reported as a concern before the dose.")
+  ],
+  fw: "Safety - age, binding, excretion, and drug count set the risk",
+  tp: "Older-adult risk set: low albumin frees more drug, declining kidneys slow excretion, nine other drugs multiply interactions. Stable weight, steady walking, and good intake are reassuring, not risks." });
+
+BANK.push({ cat: "Dosage Calculation & IV Therapy", type: "calc",
+  stem: "A nurse is preparing an oral antibiotic for a client who can swallow liquids safely. The order is amoxicillin 500 mg by mouth. The pharmacy sends a suspension labeled 250 mg per 5 mL. How many milliliters should the nurse administer for this dose? Record the number only.",
+  ans: 10, unit: "mL",
+  fw: "Medication safety - desired over have, times the volume",
+  tp: "Desired 500 mg divided by have 250 mg, times volume 5 mL, equals 10 mL. Run desired over have times volume for every liquid dose." });
+
+BANK.push({ cat: "Dosage Calculation & IV Therapy", type: "calc",
+  stem: "A nurse is setting an infusion pump for a client prescribed 1,000 mL of IV fluid to infuse over 8 hours. The client has no fluid restrictions and the line is patent. At what rate in milliliters per hour should the nurse set the pump? Record the number only.",
+  ans: 125, unit: "mL/hr",
+  fw: "Medication safety - total volume divided by total hours",
+  tp: "Pump rate: 1,000 mL divided by 8 hr equals 125 mL/hr. Volume over time is the whole calculation when a pump controls the rate." });
+
+BANK.push({ cat: "Dosage Calculation & IV Therapy", type: "calc",
+  stem: "A nurse must regulate an IV by gravity for a client prescribed 1,000 mL to infuse over 10 hours. The tubing package is labeled with a drop factor of 15 drops per milliliter. How many drops per minute should the nurse count to deliver the ordered rate? Record the number only.",
+  ans: 25, unit: "gtt/min",
+  fw: "Medication safety - volume times drop factor, over minutes",
+  tp: "Gravity rate: 1,000 mL times 15 gtt/mL equals 15,000 drops, divided by 600 minutes equals 25 gtt/min. Convert the hours to minutes before dividing." });
+
+BANK.push({ cat: "Dosage Calculation & IV Therapy", type: "calc",
+  stem: "A provider orders a weight-based oral medication at 15 mg per kilogram for a child who weighs 18 kg. The child can swallow liquid medication and has no drug allergies. How many milligrams should the nurse prepare for this dose? Record the number only.",
+  ans: 270, unit: "mg",
+  fw: "Medication safety - ordered amount per kilogram times weight",
+  tp: "Weight-based dose: 15 mg/kg times 18 kg equals 270 mg. The kilograms cancel, leaving the dose in milligrams to prepare." });
+
+BANK.push({ cat: "Dosage Calculation & IV Therapy", type: "calc",
+  stem: "A nurse is preparing a heparin dose of 750 units from a vial labeled 1,000 units per milliliter. The dose will be given by subcutaneous injection to a client with a normal platelet count. How many milliliters should the nurse draw up? Record the number only.",
+  ans: 0.75, unit: "mL",
+  fw: "Medication safety - desired over have, times the volume",
+  tp: "Desired 750 units divided by have 1,000 units, times volume 1 mL, equals 0.75 mL. Heparin is always measured carefully because small volume errors are large unit errors." });
+
+BANK.push({ cat: "Dosage Calculation & IV Therapy", type: "calc",
+  stem: "A nurse is programming a pump for an IV medication of 500 mg mixed in 100 mL, ordered to infuse over 30 minutes. The line is patent and the client tolerates IV fluids well. At what rate in milliliters per hour should the pump be set? Record the number only.",
+  ans: 200, unit: "mL/hr",
+  fw: "Medication safety - convert the minutes to a fraction of an hour",
+  tp: "Rate: 100 mL over 30 minutes is 100 mL per half hour, which doubles to 200 mL/hr. Short infusions still get expressed as an hourly pump rate." });
+
+BANK.push({ cat: "Dosage Calculation & IV Therapy", type: "calc",
+  stem: "A nurse is preparing a cardiac medication dose of 0.25 mg by mouth for a client whose pulse and blood pressure have been checked and are within the ordered parameters. The pharmacy sends scored tablets labeled 0.125 mg each. How many tablets should the nurse administer? Record the number only.",
+  ans: 2, unit: "tablets",
+  fw: "Medication safety - desired over have for solid doses",
+  tp: "Desired 0.25 mg divided by have 0.125 mg equals 2 tablets. Decimal doses are divided carefully; a misplaced decimal here would be a tenfold error." });
+
+BANK.push({ cat: "Dosage Calculation & IV Therapy", type: "single",
+  stem: "A nurse checks a client's IV site during an infusion and finds the area pale, cool to touch, and swollen, with fluid leaking at the insertion site and the rate slowed. The client denies pain and there is no redness. Which action should the nurse take?",
+  opts: [
+    O("Stop the infusion and report the site findings to the RN.", true, "Pale, cool, swollen tissue with leaking and a slowed rate fits fluid escaping into the tissue around the vein. The infusion stops so no more fluid enters the tissue, and the findings are reported."),
+    O("Apply a warm compress and restart the infusion above the site.", false, "Restarting above a site where fluid is already leaking into tissue sends more fluid into the same compromised area. Warmth may be used later per orders, but the infusion itself must stop first."),
+    O("Slow the rate and recheck the site again in one hour.", false, "Even a slowed infusion keeps adding fluid to tissue that is already swollen with leaked fluid. An hour of continued leaking enlarges the swelling and can injure the tissue further."),
+    O("Flush the catheter firmly to push the fluid through the vein.", false, "Forceful flushing against a catheter that is no longer fully in the vein pushes fluid into the tissue under pressure. It worsens the swelling instead of restoring the line.")
+  ],
+  fw: "Safety - stop the infusion before treating the site",
+  tp: "Pale, cool, swollen, leaking, slowed: that is infiltration. Stop the infusion and report. Never flush it through, slow it down, or restart above the same leaking site." });
+
+BANK.push({ cat: "Dosage Calculation & IV Therapy", type: "single",
+  stem: "A nurse is collecting data on a client whose IV site is red, warm, and tender, with a red line tracking up the vein and a temperature of 100.6 F (38.1 C). The infusion is still running at the ordered rate. Which action should the nurse take first?",
+  opts: [
+    O("Stop the infusion and report the findings to the RN now.", true, "Redness, warmth, tenderness, a streak along the vein, and fever fit vein inflammation with possible infection. The infusion stops and the findings are reported before the process advances further."),
+    O("Apply a cool compress and continue the infusion slowly.", false, "Continuing any infusion through an inflamed, possibly infected vein keeps irritating it and can carry infection forward. A compress does not substitute for stopping the infusion."),
+    O("Change the dressing and recheck the site on the next round.", false, "A fresh dressing hides the findings without treating them. Fever plus a red streak is reported the round it is found, not observed quietly until the next scheduled check."),
+    O("Flush the line gently to confirm the catheter is still patent.", false, "Flushing an inflamed vein adds pressure and can push clot or infected material onward. Patency is not the question when the vein itself shows inflammation and the client has a fever.")
+  ],
+  fw: "Safety - an inflamed vein ends the infusion, then gets reported",
+  tp: "Warm, red, tender, streaking vein plus fever: phlebitis picture. Stop and report first. Compresses, dressings, and patency flushes all leave the real problem running." });
+
+BANK.push({ cat: "Dosage Calculation & IV Therapy", type: "order",
+  stem: "A nurse is preparing to hang a new bag of IV fluid for a client whose current bag is nearly empty. Place the nurse's actions in the order they should be performed.",
+  items: [
+    { t: "Verify the new bag against the current IV order", r: "Solution, additives, and rate are matched to the active order before the bag leaves the preparation area, so a wrong solution never reaches the pole." },
+    { t: "Check the bag for leaks, cloudiness, and expiration", r: "The bag itself is inspected before spiking; a leaking, cloudy, or expired bag is discarded rather than hung and discovered mid-infusion." },
+    { t: "Close the roller clamp before spiking the new bag", r: "Clamping first prevents air from entering the tubing and fluid from running uncontrolled while the spike is transferred to the new bag." },
+    { t: "Hang the bag and open the clamp to resume flow", r: "Only after the bag is verified, inspected, and spiked with the line clamped does the nurse restore flow at the ordered rate." },
+    { t: "Confirm the rate and document the bag change", r: "The running rate is confirmed against the order and the change is charted, closing the loop on what is now infusing." }
+  ],
+  fw: "Nursing process - verify and inspect before anything flows",
+  tp: "Bag change order: verify against the order, inspect the bag, clamp before spiking, hang and resume, then confirm rate and document. The clamp closes before the spike moves." });
+
+BANK.push({ cat: "Dosage Calculation & IV Therapy", type: "dropdown",
+  stem: "A nurse is reviewing IV orders and site data for two clients.<br>Client A is prescribed a vesicant medication and the only available access is a small hand vein placed 3 days ago. The safest plan for Client A is:<br>[[0]]<br><br>Client B's IV site is puffy and the fluid will not flow freely when the bag is lowered below the site. The finding the nurse should report for Client B is:<br>[[1]]",
+  blanks: [
+    { o: [
+      O("request a larger, newer access site before the dose runs", true, "A vesicant can destroy tissue if it leaks, so it needs reliable access in a suitable vein. Asking for appropriate access before the dose is the safe plan for this client."),
+      O("run the dose slowly through the hand vein and watch closely", false, "Slow running and close watching do not change what a vesicant does to tissue if it escapes from a small, aging hand vein. The access itself is the problem to fix first."),
+      O("dilute the dose in a larger bag and use the same hand vein", false, "Dilution lowers concentration but the drug remains a vesicant in a fragile site. A bigger bag through the same vein leaves the tissue-damage risk in place.")
+    ] },
+    { o: [
+      O("the catheter may be out of the vein with fluid in tissue", true, "A puffy site that will not flow freely when the bag is lowered fits a catheter no longer seated in the vein, with fluid collecting in the tissue instead of the vessel."),
+      O("the tubing is kinked somewhere between bag and pump", false, "A kink stops flow but does not make the site puffy. Swelling at the site points to fluid going into tissue, not to a mechanical block upstream in the tubing."),
+      O("the vein is inflamed from the catheter and the solution", false, "Vein inflammation presents with redness, warmth, and tenderness along the vein. Puffiness with failed flow is a position and placement problem, not inflammation.")
+    ] }
+  ],
+  fw: "Safety - match the access and the finding to the actual risk",
+  tp: "Vesicants demand reliable access before the dose, not slower running through a fragile vein. A puffy, non-flowing site means the catheter is likely out of the vein." });
+
+/* Part 2 - items 26-50: Dosage (1), Cardiovascular & Hematologic (12 + 6 NGN case), Endocrine (6) */
+
+BANK.push({ cat: "Dosage Calculation & IV Therapy", type: "single",
+  stem: "A nurse receives an order that reads: give 2.5 mL of a liquid medication by mouth. The only measuring device at the medication cart is a medicine cup marked in tablespoons and teaspoons, and the dose is due now. Which action should the nurse take?",
+  opts: [
+    O("Measure the dose with a calibrated oral syringe instead.", true, "Milliliter doses are measured with a device marked in milliliters. An oral syringe gives the exact 2.5 mL and is the standard tool when household measures are too coarse for the ordered amount."),
+    O("Pour half a teaspoon into the cup as the closest measure.", false, "Half a teaspoon is an estimate, not a measurement of 2.5 mL. Household spoons vary in size, and estimating a decimal dose invites underdosing or overdosing the client."),
+    O("Convert the dose to drops and count them into the cup.", false, "Drop size varies with the liquid and the dropper, so drops cannot reliably reproduce a 2.5 mL dose. Drops are not a substitute for a calibrated milliliter device."),
+    O("Round the dose up to the nearest full teaspoon to give it.", false, "Rounding a dose up changes the prescribed amount without an order. A full teaspoon is roughly double this dose, which is a medication error, not a convenience.")
+  ],
+  fw: "Medication safety - measure in the unit the order is written",
+  tp: "Milliliter orders get milliliter devices. Never estimate with household spoons, count drops as milliliters, or round a dose to fit the cup at hand." });
+
+BANK.push({ cat: "Cardiovascular & Hematologic Drugs", type: "single",
+  stem: "A nurse counts an apical pulse of 54/min for a full minute in a client due for a morning dose of digoxin for heart failure. The client feels well, blood pressure is 118/74, and there are no other new findings. Which action should the nurse take?",
+  opts: [
+    O("Hold the dose and report the pulse finding to the provider.", true, "Digoxin slows the heart, and the standing safety rule is to hold it and report when the adult apical pulse is below 60. A comfortable client can still be pushed into symptomatic bradycardia by another dose."),
+    O("Give the dose because the client reports feeling well today.", false, "Feeling well does not change the hold parameter. The pulse threshold exists precisely to catch risk before symptoms start, not after the client feels the effect of a low rate."),
+    O("Recheck the pulse by radial palpation and give if it is higher.", false, "Shopping for a higher number at another site defeats the check. The apical count for a full minute is the measurement the hold parameter is based on for this drug."),
+    O("Give the dose with breakfast and recheck the pulse at noon.", false, "A noon recheck documents a lower rate after the dose instead of preventing it. The finding that triggers the hold is present now, before the dose is due.")
+  ],
+  fw: "Safety - pre-dose parameters are checked before, not after, the dose",
+  tp: "Digoxin hold rule: apical pulse below 60 in an adult means hold and report, even in a client who feels fine. Do not re-measure at another site hunting for a passing number." });
+
+BANK.push({ cat: "Cardiovascular & Hematologic Drugs", type: "single",
+  stem: "A client taking furosemide twice daily for heart failure reports new muscle weakness and leg cramps. Laboratory results show potassium 3.1 mEq/L, and the client also takes digoxin. Which action should the nurse take?",
+  opts: [
+    O("Report the potassium with the symptoms before the next doses.", true, "Furosemide wastes potassium, and a level of 3.1 with weakness and cramps shows the loss is already affecting muscle. Low potassium also makes the heart far more sensitive to digoxin, so both drugs are in question."),
+    O("Encourage the client to eat a banana and continue both drugs.", false, "Food sources help maintain potassium in a stable client, but a symptomatic 3.1 in a client also taking digoxin needs provider direction, not dietary advice alone at the bedside."),
+    O("Hold the digoxin only and give the furosemide as scheduled.", false, "Holding digoxin addresses only half the problem. Another furosemide dose removes more potassium and deepens the very deficit that creates the digoxin risk in the first place."),
+    O("Document the findings and recheck the level again next week.", false, "Weakness and cramps mean the low level is already symptomatic. A week of continued potassium loss on both drugs risks dysrhythmia long before the recheck date arrives.")
+  ],
+  fw: "Safety - electrolyte loss plus a narrow-range drug multiplies risk",
+  tp: "Loop diuretic chain: potassium falls, symptoms appear, and digoxin turns dangerous at low potassium. Report the level with symptoms before the next doses; a banana is not the treatment." });
+
+BANK.push({ cat: "Cardiovascular & Hematologic Drugs", type: "single",
+  stem: "A client who started lisinopril 3 weeks ago reports swelling of the lips and tongue that began this morning, with a hoarse voice but no itching or rash. The client can still breathe and speak. Which action should the nurse take first?",
+  opts: [
+    O("Report the swelling at once as a possible airway emergency.", true, "Lip and tongue swelling on an ACE inhibitor fits angioedema, which can close the airway without warning. Hoarseness suggests swelling is already near the airway, so this is reported immediately."),
+    O("Reassure the client that a dry cough is the usual side effect.", false, "A dry cough is the common, benign ACE inhibitor effect. Swelling of lips and tongue with hoarseness is a different and dangerous finding that must not be reassured away as the expected cough."),
+    O("Give the morning dose and monitor the swelling this shift.", false, "Another dose of the drug causing the swelling can enlarge it. Monitoring a progressing airway finding while continuing its cause is the opposite of the safe sequence."),
+    O("Suggest an over-the-counter antihistamine and recheck at lunch.", false, "Angioedema from an ACE inhibitor does not reliably respond to antihistamines, and waiting until lunch gambles with an airway that is already producing hoarseness this morning.")
+  ],
+  fw: "ABCs - airway swelling outranks every routine task",
+  tp: "ACE inhibitor plus lip and tongue swelling plus hoarseness equals angioedema until proven otherwise: report immediately. The expected dry cough is the near-miss distractor here." });
+
+BANK.push({ cat: "Cardiovascular & Hematologic Drugs", type: "multi",
+  stem: "A nurse is reinforcing teaching for a client newly prescribed warfarin after a mechanical valve replacement. The client's INR today is 2.6. Which statements by the client indicate an understanding of the teaching? Select all that apply.",
+  opts: [
+    O("I will report any unusual bruising or bleeding right away.", true, "Bleeding is the central risk of warfarin therapy, and early reporting of bruising, bleeding gums, or dark stools lets the dose be adjusted before a serious hemorrhage develops."),
+    O("I will keep my intake of green leafy vegetables consistent.", true, "Leafy greens contain vitamin K, which opposes warfarin. Keeping intake steady, rather than swinging between none and large amounts, keeps the INR from swinging with the diet."),
+    O("I will have my blood tested on the schedule I was given.", true, "Warfarin dosing is steered by scheduled PT and INR results. Skipping the draws removes the only reliable guide to whether this narrow-range drug is in its therapeutic zone."),
+    O("I can stop the warfarin once my INR reaches the target range.", false, "Reaching the target range means the drug is working, not that it is finished. A mechanical valve needs continuous anticoagulation, and stopping invites clot formation on the valve."),
+    O("I will take an extra dose if I notice a bruise on my arm.", false, "A bruise is a possible bleeding sign, and extra warfarin would worsen bleeding risk. Bruising is reported to the provider, never treated by increasing the anticoagulant at home."),
+    O("I can use ibuprofen freely because it is sold without a prescription.", false, "Ibuprofen adds bleeding risk on top of warfarin and can injure the stomach lining. Over-the-counter status does not make an anti-inflammatory safe for a client on anticoagulation.")
+  ],
+  fw: "Medication safety - bleeding risk, diet consistency, and lab steering",
+  tp: "Warfarin understanding set: report bleeding, keep vitamin K intake consistent, keep INR appointments. Stopping at target, doubling for a bruise, and free ibuprofen use all fail." });
+
+BANK.push({ cat: "Cardiovascular & Hematologic Drugs", type: "single",
+  stem: "A client on a heparin infusion has an aPTT result of 118 seconds, with the expected reference range of 30 to 40 seconds and a therapeutic goal of 1.5 to 2 times that range. The client now has blood in the urine. Which action should the nurse take?",
+  opts: [
+    O("Stop the infusion and report the level and bleeding at once.", true, "An aPTT of 118 is well above the therapeutic ceiling of about 80 seconds, and new hematuria shows bleeding has begun. The infusion stops and both findings are reported immediately."),
+    O("Slow the infusion by half and repeat the aPTT in the morning.", false, "Halving the rate still delivers heparin to a client who is already supratherapeutic and bleeding. A morning recheck leaves hours of continued anticoagulation in a bleeding client."),
+    O("Continue the infusion because high aPTT prevents clot growth.", false, "Preventing clot growth is the goal within the therapeutic range, not beyond it. At 118 seconds with visible bleeding, the balance has tipped from treatment into hemorrhage risk."),
+    O("Encourage fluids to flush the blood from the urinary tract.", false, "Fluids do not reverse heparin or stop the bleeding source. The drug causing the bleeding must be stopped and reported; hydration is not a treatment for anticoagulant excess.")
+  ],
+  fw: "Safety - supratherapeutic level plus bleeding ends the infusion",
+  tp: "Heparin math: goal aPTT is 1.5 to 2 times the 30 to 40 second range, so roughly 45 to 80. At 118 with hematuria, stop and report; protamine is the antidote the provider may order." });
+
+BANK.push({ cat: "Cardiovascular & Hematologic Drugs", type: "single",
+  stem: "A client receiving IV heparin for 6 days has a platelet count that has fallen from 240,000 to 92,000/mm3, and the nurse notes a new swollen, painful calf. The heparin is still infusing. Which action should the nurse take?",
+  opts: [
+    O("Stop the infusion and report the platelet drop and calf finding.", true, "A platelet fall of more than half during heparin therapy, with a new painful swollen calf, fits heparin-induced thrombocytopenia with clot formation. All heparin stops and the findings are reported at once."),
+    O("Continue the infusion because the platelet count is still present.", false, "The danger signal is the proportion of the fall and the new clot finding, not whether platelets remain detectable. Continuing heparin feeds the immune reaction that is consuming them."),
+    O("Apply a warm compress to the calf and recheck platelets tomorrow.", false, "A compress treats comfort while the suspected clot and the platelet-consuming reaction continue. Tomorrow's recheck delays the report of a time-critical drug reaction by a full day."),
+    O("Switch the infusion to the other arm and document the calf pain.", false, "Moving the line changes nothing about a systemic reaction to heparin. The drug itself is the problem in every vein, and documentation without stopping it leaves the client exposed.")
+  ],
+  fw: "Safety - a halved platelet count on heparin is a stop-and-report event",
+  tp: "Platelets down by more than half on heparin plus a new clot sign: stop all heparin and report. The trigger is the size of the drop, not the count reaching zero." });
+
+BANK.push({ cat: "Cardiovascular & Hematologic Drugs", type: "dropdown",
+  stem: "A nurse is reviewing antidotes and reversal facts for two clients.<br>Client A is bleeding on a heparin infusion and the provider is expected to order the reversal agent:<br>[[0]]<br><br>Client B takes warfarin and asks which vitamin directly opposes the drug's effect and must stay consistent in the diet:<br>[[1]]",
+  blanks: [
+    { o: [
+      O("protamine sulfate, which binds heparin and inactivates it", true, "Protamine binds heparin to form a complex with no anticoagulant activity, which is why it is the reversal agent for heparin excess and heparin-related bleeding."),
+      O("vitamin K, which restores clotting factor production in the liver", false, "Vitamin K reverses warfarin by restoring factor production over hours. It does nothing to bind or inactivate heparin already circulating in this client."),
+      O("naloxone, which blocks the drug at its receptor sites in the body", false, "Naloxone reverses opioids at opioid receptors. Heparin does not act through those receptors, so naloxone cannot reverse this client's anticoagulation.")
+    ] },
+    { o: [
+      O("vitamin K, found heavily in green leafy vegetables", true, "Warfarin works by reducing vitamin K dependent clotting factors, so vitamin K intake directly opposes it. Consistent intake of leafy greens keeps that opposition steady."),
+      O("vitamin D, found heavily in fortified dairy products", false, "Vitamin D supports calcium balance and bone health and is not part of the clotting factor pathway warfarin targets. Dairy intake does not swing the INR."),
+      O("vitamin B12, found heavily in meat and animal products", false, "Vitamin B12 supports red cell production and nerve function. It plays no role in the vitamin K dependent factors that warfarin suppresses.")
+    ] }
+  ],
+  fw: "Medication safety - each anticoagulant has its own reversal logic",
+  tp: "Heparin reversal is protamine, which binds the drug directly. Warfarin opposition is vitamin K, which is also why leafy green intake must stay consistent, not eliminated." });
+
+BANK.push({ cat: "Cardiovascular & Hematologic Drugs", type: "single",
+  stem: "A client prescribed sublingual nitroglycerin for angina reports a headache after a dose that relieved the chest pain in 5 minutes. The client asks whether the headache means the medication is harming them. Which response should the nurse give?",
+  opts: [
+    O("A headache is an expected effect from the widened blood vessels.", true, "Nitroglycerin dilates vessels throughout the body, not only in the heart, and the headache that follows a working dose is a common, expected effect. The relieved pain plus headache fits the drug doing its job."),
+    O("A headache means the dose was too strong and should be halved.", false, "The headache accompanies effective doses and is not a dosing signal. Halving a prescribed angina dose on that basis could leave the next episode of chest pain undertreated."),
+    O("A headache means the chest pain was not really from the heart.", false, "The headache says nothing about the source of the pain. The pain relieved within minutes of the dose, which supports, rather than refutes, that the medication treated angina."),
+    O("A headache after the dose means an allergy is developing now.", false, "Allergy presents with findings such as rash, swelling, or breathing difficulty. An isolated headache after a vasodilator, with pain relieved, is a pharmacologic effect, not an allergic one.")
+  ],
+  fw: "Medication safety - separate expected effects from warning signs",
+  tp: "Nitroglycerin dilates vessels everywhere, so headache is expected when the dose works. It is not a reason to halve the dose, doubt the angina, or call it an allergy." });
+
+BANK.push({ cat: "Cardiovascular & Hematologic Drugs", type: "single",
+  stem: "A client taking atorvastatin reports new, unexplained muscle pain in both thighs with unusual tiredness, 2 months after starting the drug. The client has not exercised more than usual. Which action should the nurse take?",
+  opts: [
+    O("Report the muscle symptoms before the next scheduled dose.", true, "New unexplained muscle pain with fatigue on a statin can signal muscle injury, which can progress to breakdown products that damage the kidneys. The report goes in before more drug is taken."),
+    O("Advise the client to stretch and use a heating pad this week.", false, "Stretching and heat suit ordinary muscle soreness after exertion, which this client denies. Treating possible drug-induced muscle injury as a strain delays the report that protects the kidneys."),
+    O("Reassure the client that muscle pain is expected and harmless.", false, "Mild aches can occur, but new bilateral thigh pain with unusual tiredness is the pattern nurses are taught to report, not dismiss. Reassurance without reporting risks missing muscle breakdown."),
+    O("Suggest the client stop the drug permanently and tell no one.", false, "The client should not silently abandon a prescribed cardiac drug. The safe path is a prompt report so the provider can check muscle enzymes and decide about the drug with data in hand.")
+  ],
+  fw: "Safety - bilateral muscle pain on a statin is a report, not reassurance",
+  tp: "Statin red flag: new unexplained muscle pain plus fatigue. Report before the next dose so muscle enzymes can be checked; do not treat it as a strain or stop the drug silently." });
+
+BANK.push({ cat: "Cardiovascular & Hematologic Drugs", type: "matrix",
+  stem: "A nurse is reviewing morning data for five clients on cardiovascular medications. For each client, choose whether the nurse should hold the dose and report, or administer the dose as scheduled.",
+  cols: ["Hold and report", "Administer as scheduled"],
+  rows: [
+    { t: "Digoxin due; apical pulse counted at 57/min for a full minute", a: 0, r: "Hold and report. Digoxin is held when the adult apical pulse is below 60, because the drug slows the rate further and can produce symptomatic bradycardia." },
+    { t: "Warfarin due; INR returned at 2.7 with no bleeding noted", a: 1, r: "Administer as scheduled. An INR of 2.7 sits inside the usual therapeutic range of 2 to 3, and no bleeding findings are described for this client." },
+    { t: "Spironolactone due; potassium returned at 5.6 mEq/L today", a: 0, r: "Hold and report. Spironolactone spares potassium, and a level of 5.6 is already above range; another dose pushes it higher and risks cardiac conduction problems." },
+    { t: "Amlodipine due; mild ankle swelling noted, pressure controlled", a: 1, r: "Administer as scheduled. Mild ankle swelling is a well-known expected effect of this calcium channel blocker and is reported routinely, not treated as a hold trigger when pressure is controlled." },
+    { t: "Furosemide due; client lost 1 kg overnight and feels dizzy standing", a: 0, r: "Hold and report. Rapid weight loss with dizziness on standing suggests volume depletion; another diuretic dose deepens it and risks a fall or kidney injury." }
+  ],
+  fw: "Matrix judgment - match each value to the drug it can harm",
+  tp: "Hold triggers: digoxin at pulse 57, spironolactone at potassium 5.6, furosemide with depletion signs. Give-as-scheduled anchors: warfarin at INR 2.7 and amlodipine with its expected ankle swelling." });
+
+BANK.push({ cat: "Cardiovascular & Hematologic Drugs", type: "order",
+  stem: "A nurse finds a client on a heparin infusion with new gum bleeding and a large, spreading bruise at the IV site. Place the nurse's actions in the order they should be performed.",
+  items: [
+    { t: "Stop the heparin infusion running into the client", r: "Stopping the drug removes the ongoing cause of the bleeding before any other step, because every minute of infusion adds anticoagulant effect." },
+    { t: "Collect data on vital signs and the bleeding sites", r: "With the drug stopped, the nurse measures the impact: vital signs, the extent of the bruise, and the gum bleeding, which the provider needs to judge severity." },
+    { t: "Report the findings and the latest aPTT result", r: "The provider receives the bleeding findings together with the most recent aPTT, the pair of facts that drive decisions about reversal and further testing." },
+    { t: "Apply pressure and protect the client from injury", r: "Direct pressure to bleeding points and fall and injury precautions limit further blood loss while provider orders are awaited." },
+    { t: "Document the event and recheck the bleeding sites", r: "Documentation and scheduled rechecks close the loop, showing whether bleeding stopped after the infusion ended and what was reported and done." }
+  ],
+  fw: "ABCs and safety - stop the cause, assess, report, protect, document",
+  tp: "Bleeding on heparin order: stop the infusion, assess, report with the aPTT, protect with pressure and precautions, then document and recheck. Assessment never precedes stopping the drug." });
+
+BANK.push({ cat: "Cardiovascular & Hematologic Drugs", type: "multi",
+  stem: "A nurse is reinforcing teaching for a client starting potassium chloride tablets after a loop diuretic lowered the client's potassium. Which statements by the client indicate an understanding of the teaching? Select all that apply.",
+  opts: [
+    O("I will take the tablet with food and a full glass of water.", true, "Potassium chloride irritates the stomach and esophagus, so taking it with food and a full glass of water, while sitting up, protects the GI tract from direct contact injury."),
+    O("I will report muscle weakness or an irregular heartbeat feeling.", true, "Weakness and palpitations can signal potassium swinging too low or too high during replacement. Both directions are reportable while the dose is being adjusted."),
+    O("I will not crush the extended-release tablet before swallowing it.", true, "Crushing an extended-release tablet dumps the whole dose at once, irritating the gut and spiking the level. The tablet is swallowed whole unless the pharmacist directs otherwise."),
+    O("I can double a dose the next day if I forget to take one.", false, "Doubling potassium is dangerous because excess potassium disrupts cardiac conduction. A missed dose is taken when remembered the same day or skipped, never doubled."),
+    O("I will use a salt substitute freely to season my food now.", false, "Many salt substitutes are potassium based, which stacks extra potassium on top of the supplement and the diet. They are used only with provider approval during replacement."),
+    O("I can stop the tablets once my cramps go away this week.", false, "Symptoms easing does not prove the level is corrected or that the diuretic has stopped wasting potassium. Stopping early is decided by a repeat level, not by cramps resolving.")
+  ],
+  fw: "Medication safety - replacement therapy is steered by levels, not symptoms",
+  tp: "Potassium understanding set: take with food and water, report weakness or palpitations, never crush the extended-release form. Doubling doses, potassium salt substitutes, and stopping when cramps fade all fail." });
+
+/* ===== NGN CASE STUDY (items 38-43, grp NGN1) - Digoxin toxicity ===== */
+var NGN_SCEN = "<b>NGN Case - Client: 78-year-old with heart failure, day 3 of admission for fluid overload</b><br>Medications: digoxin 0.25 mg by mouth daily, furosemide 40 mg IV twice daily. Admission potassium 3.8 mEq/L. Today: the client reports nausea, poor appetite, and seeing yellow halos around the lights. Apical pulse 54/min and irregular, blood pressure 104/62 mm Hg. Laboratory results this morning: potassium 3.1 mEq/L, digoxin level 2.6 ng/mL (expected range 0.5 to 2 ng/mL), creatinine rising. Urine output has been good from the diuretic. The morning digoxin dose has not yet been given.";
+
+BANK.push({ cat: "Cardiovascular & Hematologic Drugs", type: "multi", grp: "NGN1",
+  scen: NGN_SCEN,
+  stem: "Case 1 of 6 - Recognize cues: Which of the following findings in this client's data should the nurse identify as concerning and requiring follow-up? Select all that apply.",
+  opts: [
+    O("Digoxin level of 2.6 ng/mL against the stated expected range.", true, "The level sits above the expected range of 0.5 to 2 ng/mL printed with the result. A supratherapeutic level in a client with matching symptoms is the central cue of this case."),
+    O("Yellow halos around lights reported by the client today.", true, "Yellow-tinged vision and halos are classic visual effects of digoxin toxicity. Paired with the high level, this report strongly supports that the drug is harming the client."),
+    O("Apical pulse of 54/min that is irregular on auscultation.", true, "Digoxin toxicity disturbs cardiac conduction, producing slow and irregular rhythms. A pulse of 54 and irregular in this client is a cardiac cue that cannot wait."),
+    O("Potassium of 3.1 mEq/L after 3 days of IV furosemide.", true, "The diuretic has driven potassium below range, and low potassium makes the heart muscle far more sensitive to digoxin. This value helps explain why toxicity developed now."),
+    O("Good urine output maintained since the diuretic was started.", false, "Good urine output is the intended effect of furosemide for fluid overload and is reassuring, not concerning. It shows the diuretic is working on the fluid problem."),
+    O("Blood pressure of 104/62 mm Hg recorded this morning.", false, "This pressure is acceptable for a client being diuresed for heart failure and shows no distress pattern by itself. It is not one of the toxicity cues in this data set.")
+  ],
+  fw: "Clinical judgment - recognizing cues before acting on them",
+  tp: "Case cue set: level 2.6, yellow halos, pulse 54 and irregular, potassium 3.1, plus nausea and poor appetite. Good urine output and an acceptable pressure are the reassuring distractors." });
+
+BANK.push({ cat: "Cardiovascular & Hematologic Drugs", type: "single", grp: "NGN1",
+  scen: NGN_SCEN,
+  stem: "Case 2 of 6 - Analyze cues: Which explanation best accounts for this client's new findings today?",
+  opts: [
+    O("Furosemide lowered potassium, which made digoxin turn toxic.", true, "Chain: furosemide wastes potassium in the urine, potassium fell to 3.1, low potassium lets digoxin bind the heart more strongly, and the level of 2.6 with visual and cardiac signs completes the toxicity picture."),
+    O("The heart failure is worsening and raising the digoxin level.", false, "Worsening failure would show fluid signs such as weight gain, crackles, and falling urine output. This client's output is good; the data point to drug toxicity, not decompensation."),
+    O("The digoxin dose was doubled by mistake on the previous shift.", false, "No medication error is described in the record. The documented mechanism is present without inventing an error: potassium loss from the diuretic plus a level above range."),
+    O("The yellow vision is an eye problem unrelated to the medications.", false, "Yellow halos arriving together with nausea, a slow irregular pulse, and a level of 2.6 form one drug pattern. Splitting the visual cue off as an eye problem ignores the cluster.")
+  ],
+  fw: "Clinical judgment - link the interacting drugs to the cue cluster",
+  tp: "Analyze by mechanism: the diuretic dropped the potassium, low potassium potentiated digoxin, and the level plus vision, gut, and rhythm cues confirm toxicity. No invented error is needed." });
+
+BANK.push({ cat: "Cardiovascular & Hematologic Drugs", type: "dropdown", grp: "NGN1",
+  scen: NGN_SCEN,
+  stem: "Case 3 of 6 - Prioritize hypotheses and generate solutions: Complete the plan for this client.<br>The priority problem the nurse should address is:<br>[[0]]<br><br>The first nursing action for that problem is:<br>[[1]]",
+  blanks: [
+    { o: [
+      O("digoxin toxicity that threatens the heart rhythm now", true, "A toxic level with a slow, irregular pulse means the immediate threat is a dangerous rhythm. That threat outranks the fluid and appetite issues in this client's data."),
+      O("fluid overload that still needs stronger diuresis today", false, "Urine output has been good and the overload is responding. Stronger diuresis would waste more potassium and worsen the toxicity that is the real emergency."),
+      O("poor appetite that needs a nutrition consult this week", false, "The poor appetite here is a symptom of the toxicity itself. A nutrition consult later does not address the drug level threatening the heart this morning.")
+    ] },
+    { o: [
+      O("hold the morning digoxin dose and report the findings", true, "The dose has not been given yet, so holding it prevents adding drug to a toxic level. The level, potassium, pulse, and vision findings go to the provider together."),
+      O("give the morning digoxin dose and recheck the pulse at noon", false, "Giving more digoxin to a client at 2.6 ng/mL with an irregular pulse of 54 can precipitate a lethal rhythm. A noon recheck only documents the harm."),
+      O("give an extra furosemide dose to clear the digoxin faster", false, "Digoxin is not cleared by pushing more diuretic, and more furosemide wastes more potassium, which is one of the drivers of this toxicity.")
+    ] }
+  ],
+  fw: "Clinical judgment - the rhythm threat sets the priority",
+  tp: "Prioritize the toxicity, not the fluid or the appetite. First move: hold the ungiven dose and report the cluster. More digoxin or more diuretic both make this client worse." });
+
+BANK.push({ cat: "Cardiovascular & Hematologic Drugs", type: "matrix", grp: "NGN1",
+  scen: NGN_SCEN,
+  stem: "Case 4 of 6 - Generate solutions: For each planned action, choose whether it is indicated or contraindicated for this client at this time.",
+  cols: ["Indicated", "Contraindicated"],
+  rows: [
+    { t: "Place the client on continuous cardiac monitoring", a: 0, r: "Indicated. Toxicity produces changing and potentially lethal rhythms, and continuous monitoring is how a deterioration is caught the moment it happens." },
+    { t: "Report the potassium of 3.1 with the digoxin level", a: 0, r: "Indicated. The two values together explain the toxicity and drive treatment; the provider needs both, because correcting potassium is part of correcting the danger." },
+    { t: "Anticipate an order for the digoxin antidote if rhythms worsen", a: 0, r: "Indicated. Digoxin immune fab is the antidote for serious toxicity, and anticipating it readies the team if the rhythm deteriorates or the level climbs." },
+    { t: "Administer the scheduled furosemide dose without new orders", a: 1, r: "Contraindicated. More furosemide wastes more potassium in a client whose low potassium is fueling the toxicity. This dose waits for provider direction." },
+    { t: "Encourage the client to ambulate to the bathroom unassisted", a: 1, r: "Contraindicated. A slow, irregular pulse with toxicity risks dizziness and collapse. Unassisted ambulation trades a convenience for a fall with injury." }
+  ],
+  fw: "Clinical judgment - monitor the rhythm, correct the driver, refuse harm",
+  tp: "Indicated set: cardiac monitoring, reporting potassium with the level, anticipating the antidote. Contraindicated: more furosemide and unassisted ambulation in a bradycardic, toxic client." });
+
+BANK.push({ cat: "Cardiovascular & Hematologic Drugs", type: "single", grp: "NGN1",
+  scen: NGN_SCEN,
+  stem: "Case 5 of 6 - Take action: The provider orders the digoxin held, potassium replacement, and continuous cardiac monitoring. Which action should the nurse carry out first?",
+  opts: [
+    O("Confirm the digoxin is held and place the client on the monitor.", true, "Two immediate protections come first: no more drug enters the client, and the rhythm is watched continuously. Potassium replacement follows on the provider's order as the next step in the same plan."),
+    O("Give the potassium replacement before attaching the monitor leads.", false, "Potassium correction matters, but it infuses over time while a lethal rhythm can occur in seconds. Monitoring starts first so any rhythm change during replacement is seen instantly."),
+    O("Repeat the digoxin level to confirm the result before acting.", false, "The level already matches the client's symptoms, pulse, and vision changes. Waiting on a repeat draw delays the hold and monitoring that the clinical picture already justifies."),
+    O("Sit the client up for breakfast to improve the poor appetite.", false, "The poor appetite is a toxicity symptom, and feeding does nothing for the rhythm risk. Breakfast positioning is a comfort task that belongs after the safety actions are running.")
+  ],
+  fw: "ABCs - stop the drug and watch the rhythm before slower fixes",
+  tp: "Action order in toxicity: hold confirmed, monitor on, then potassium replacement under observation. Never delay protection for a repeat level or a meal." });
+
+BANK.push({ cat: "Cardiovascular & Hematologic Drugs", type: "single", grp: "NGN1",
+  scen: NGN_SCEN,
+  stem: "Case 6 of 6 - Evaluate outcomes: By the next morning the digoxin remains held and potassium has been replaced. Which finding best shows the client is improving?",
+  opts: [
+    O("Apical pulse is 72/min and regular, and the halos are gone.", true, "A regular pulse in the normal range with the visual effect resolved shows the toxicity receding on both fronts that defined it: the cardiac conduction and the drug's effect on vision."),
+    O("The client gained 1 kg overnight and reports a better appetite.", false, "Weight gain in a heart failure client signals fluid returning, which is movement in the wrong direction. Appetite alone, paired with fluid gain, is not evidence toxicity is resolving."),
+    O("Urine output doubled after an extra dose of furosemide was given.", false, "More diuresis was part of the problem, not the goal, and output volume says nothing about the digoxin level or rhythm. This finding could actually renew the potassium problem."),
+    O("The digoxin level is unchanged but the client slept well overnight.", false, "An unchanged toxic level means the core problem persists regardless of sleep quality. Evaluation must track the level, the rhythm, and the symptoms that defined the toxicity.")
+  ],
+  fw: "Clinical judgment - evaluate against the cues that defined the problem",
+  tp: "Improvement is measured on the toxicity's own terms: regular pulse at a normal rate, vision cleared, level falling. Weight gain and big urine output are heart failure numbers moving the wrong way." });
+
+BANK.push({ cat: "Endocrine Drugs", type: "single",
+  stem: "A client takes insulin lispro before meals and insulin glargine at bedtime. Lunch was delayed by 90 minutes today, and the client took the lispro at the usual time. At 1:30 PM the client is shaky and sweaty. Which explanation should guide the nurse's action?",
+  opts: [
+    O("Lispro peaks within a few hours, and no food covered it.", true, "Rapid-acting lispro peaks about 0.5 to 3 hours after injection. Taken on schedule without the meal, its peak arrives with no incoming glucose, producing the shakiness and sweating seen now."),
+    O("Glargine peaks sharply at midday and caused these symptoms.", false, "Glargine has a minimal peak and works evenly across the day from the bedtime dose. A sharp midday low does not fit glargine's profile; it fits the mealtime lispro that peaked unfed."),
+    O("The symptoms mean the lispro dose was too weak at breakfast.", false, "Too little insulin raises glucose, producing thirst and urination, not shakiness and sweating. The symptom direction itself rules out underdosing as the explanation here."),
+    O("Shakiness at midday is unrelated to insulin timing or meals.", false, "The timing is the whole story: a rapid insulin peak landing on an empty stomach is the classic setup for this picture. Dismissing the timing misses the cause and the fix.")
+  ],
+  fw: "Medication safety - match the symptom clock to the insulin peak",
+  tp: "Insulin peaks: lispro 0.5 to 3 hr, regular 2 to 4 hr, NPH 4 to 12 hr, glargine minimal. A delayed meal under a rapid peak is the hypoglycemia setup; ensure glucose is available at peak times." });
+
+BANK.push({ cat: "Endocrine Drugs", type: "single",
+  stem: "A nurse is preparing a client's insulins and finds the order includes glargine at bedtime and lispro before supper, both due within the same hour tonight. The client asks for them in one syringe to save a stick. Which action should the nurse take?",
+  opts: [
+    O("Give the two insulins as separate injections at separate sites.", true, "Glargine is never mixed with other insulins in a syringe; mixing changes its long, even action profile. Separate injections at separate sites preserve both drugs' intended timing."),
+    O("Draw the glargine first, then add the lispro to the syringe.", false, "Drawing order rules apply to insulins that may be mixed, such as regular and NPH. Glargine is excluded from mixing altogether, so no drawing order makes this combination acceptable."),
+    O("Mix them because both are clear solutions in appearance.", false, "Appearance is not the criterion; both are clear, yet glargine's action depends on its formulation staying unmixed. A clear look does not predict what mixing does to its duration."),
+    O("Hold the glargine tonight since the lispro covers the evening.", false, "Lispro lasts a few hours and cannot replace the day-long basal coverage glargine provides. Holding basal insulin on that reasoning leaves the client uncovered overnight.")
+  ],
+  fw: "Medication safety - glargine is never mixed, regardless of appearance",
+  tp: "Glargine rule: separate syringe, separate site, never mixed. Clear-before-cloudy drawing order belongs to the regular-and-NPH pairing, not to glargine." });
+
+BANK.push({ cat: "Endocrine Drugs", type: "single",
+  stem: "A client taking metformin for type 2 diabetes reports increasing muscle pain, unusual sleepiness, and rapid breathing over 2 days, and is scheduled tomorrow for a scan with iodine contrast. Which action should the nurse take?",
+  opts: [
+    O("Report the symptoms and the contrast plan before the scan.", true, "Muscle pain, somnolence, and rapid breathing fit lactic acidosis, the serious metformin complication, and iodine contrast can injure the kidneys of a client on metformin. Both facts reach the provider before the scan."),
+    O("Reassure the client that sleepiness is common with diabetes.", false, "Sleepiness paired with muscle pain and rapid breathing is the printed pattern of lactic acidosis on metformin, not ordinary diabetes fatigue. Reassurance delays the one report that matters here."),
+    O("Advise the client to skip breakfast before the scan tomorrow.", false, "Fasting instructions do not address lactic acidosis symptoms or the contrast and kidney interaction. The symptoms themselves, today, are what require reporting."),
+    O("Suggest an extra metformin dose tonight to improve control.", false, "More metformin in a client showing lactic acidosis findings deepens the problem. Dose increases are also provider decisions, never bedside suggestions for a symptomatic client.")
+  ],
+  fw: "Safety - lactic acidosis findings plus contrast is a double report",
+  tp: "Metformin red flags: myalgia, sluggishness or somnolence, and hyperventilation mean withhold and report. Iodine contrast adds acute kidney failure risk, so the scan plan is reported too." });
+
+BANK.push({ cat: "Endocrine Drugs", type: "multi",
+  stem: "A nurse is reinforcing teaching for a client starting levothyroxine for hypothyroidism. Which statements by the client indicate an understanding of the teaching? Select all that apply.",
+  opts: [
+    O("I will take it on an empty stomach before breakfast each day.", true, "Levothyroxine absorption drops with food, so it is taken on an empty stomach, 30 to 60 minutes before breakfast, at the same time daily to keep levels steady."),
+    O("I will take it at the same time every day without skipping doses.", true, "Thyroid replacement works by maintaining a steady level. Same-time daily dosing without gaps is what lets the provider judge the dose from follow-up levels accurately."),
+    O("I will report a racing pulse, tremors, or feeling overheated.", true, "A racing pulse, tremor, and heat intolerance signal the dose is pushing the client toward excess thyroid effect. Reporting them lets the dose be checked before cardiac strain builds."),
+    O("I should feel fully better within the first few days of therapy.", false, "Levothyroxine builds effect over weeks, not days. Expecting full relief in days sets the client up to abandon or self-adjust a drug that is working on a slower clock."),
+    O("I can stop it once my energy returns to how it used to feel.", false, "Hypothyroidism replacement is generally lifelong. Feeling better means the replacement is working; stopping returns the client to the untreated state that caused the symptoms."),
+    O("I will take it with my iron tablet to keep my mornings simple.", false, "Iron binds levothyroxine in the gut and blocks its absorption. The two are separated by hours, so morning convenience cannot come at the cost of an unabsorbed dose.")
+  ],
+  fw: "Medication safety - absorption, steadiness, and excess-effect reporting",
+  tp: "Levothyroxine set: empty stomach before breakfast, same time daily, report racing pulse, tremor, and heat intolerance. Full effect takes weeks, therapy is not stopped when energy returns, and iron is kept hours away." });
+
+BANK.push({ cat: "Endocrine Drugs", type: "single",
+  stem: "An older client taking glyburide has eaten very little for 2 days during a stomach illness. The client is now confused, sweaty, and shaky, with a glucose reading of 58 mg/dL. A family member offers a diet soda. Which action should the nurse take?",
+  opts: [
+    O("Give a fast-acting glucose source and report the reading.", true, "Confusion, sweating, and shakiness at 58 mg/dL is hypoglycemia, and a sulfonylurea in a client who is barely eating keeps driving glucose down. Fast glucose now, then report, is the sequence."),
+    O("Accept the diet soda since any fluid helps the client recover.", false, "Diet soda contains no sugar and cannot raise glucose. Offering it wastes the treatment window while the sulfonylurea continues pulling the level lower."),
+    O("Give the next glyburide dose early so the schedule stays even.", false, "More glyburide in a client at 58 mg/dL who is not eating deepens and prolongs the low. The scheduled dose itself is part of what must be reported, not advanced."),
+    O("Let the client sleep and recheck the glucose again in an hour.", false, "A confused client at 58 can progress to seizures or unconsciousness well within an hour, and sleep masks that decline. Treatment and reporting happen now, not after a nap.")
+  ],
+  fw: "ABCs - treat the low glucose before investigating further",
+  tp: "Sulfonylurea plus poor intake is a prolonged hypoglycemia setup. Diet drinks have no glucose to give; the answer is fast-acting glucose and a report, never more drug or sleep." });
+
+BANK.push({ cat: "Endocrine Drugs", type: "calc",
+  stem: "A provider orders levothyroxine 0.075 mg by mouth daily for a client with hypothyroidism. The pharmacy label expresses the tablet strength in micrograms, and the nurse must confirm the tablet sent matches the order. How many micrograms is the ordered dose? Record the number only.",
+  ans: 75, unit: "mcg",
+  fw: "Medication safety - milligrams to micrograms moves the decimal three places",
+  tp: "Conversion: 0.075 mg times 1,000 equals 75 mcg. Milligram-to-microgram errors are a classic thousand-fold trap; convert before comparing the label." });
+
+/* Part 3 - items 51-75: Endocrine (5), Anti-Infective (13), Respiratory & GI (7) */
+
+BANK.push({ cat: "Endocrine Drugs", type: "single",
+  stem: "A client with diabetes who received morning insulin is found drowsy and unable to swallow safely, with a glucose reading of 49 mg/dL. Oral glucose gel and juice are at the bedside. Which action should the nurse take?",
+  opts: [
+    O("Give glucagon as ordered and report the reading at once.", true, "A client who cannot swallow cannot safely take oral glucose, so the prescribed rescue is glucagon by injection, which raises glucose from liver stores. The reading and the client's state are reported immediately."),
+    O("Place glucose gel inside the cheek and watch it absorb slowly.", false, "Gel in the cheek of a drowsy client who cannot swallow can pool and enter the airway. The inability to swallow is exactly the condition that moves treatment from the mouth to an injection."),
+    O("Give small sips of juice with the head of the bed raised fully.", false, "Raising the bed does not restore a safe swallow. Even small sips can be aspirated by a drowsy client, trading a treatable low glucose for an airway emergency."),
+    O("Wait for the lunch tray and recheck the glucose after eating.", false, "A client at 49 who cannot swallow will not recover by eating, and waiting lets the brain's glucose shortage deepen toward seizure or coma. Rescue treatment is due now.")
+  ],
+  fw: "ABCs - swallow status chooses the rescue route",
+  tp: "Cannot swallow plus glucose 49: glucagon injection, not gel, juice, or waiting. Oral treatment of any form requires a client who is awake and swallowing safely." });
+
+BANK.push({ cat: "Endocrine Drugs", type: "single",
+  stem: "A client has taken prednisone daily for 3 months for an inflammatory condition and asks to stop it today because the symptoms are gone and the client feels well. The prescription has several refills left. Which response should the nurse give?",
+  opts: [
+    O("Stopping suddenly can be dangerous, so contact the provider first.", true, "Months of corticosteroid therapy suppress the body's own cortisol production. Stopping abruptly can trigger adrenal insufficiency, so the dose is tapered under provider direction even when symptoms have resolved."),
+    O("Feeling well means the body no longer needs the medication now.", false, "Feeling well reflects the drug's effect, not recovered adrenal function. The gland suppression built over 3 months persists after symptoms clear, which is why the taper exists."),
+    O("Cutting the dose in half each day for a week is a safe taper.", false, "A taper schedule is a provider order based on dose and duration, not a bedside formula. Inventing a halving schedule can still drop support faster than the adrenals can resume."),
+    O("Stopping is fine as long as the client rests for several days.", false, "Rest does not replace cortisol during a crisis. An abrupt stop can produce weakness, low pressure, and collapse that rest at home cannot treat once it starts.")
+  ],
+  fw: "Safety - long steroid courses end by taper, never by stopping",
+  tp: "Steroid rule: prolonged therapy suppresses the adrenals, so discontinuation is tapered by the provider. Feeling well, self-designed tapers, and rest are all unsafe substitutes." });
+
+BANK.push({ cat: "Endocrine Drugs", type: "single",
+  stem: "A client taking methimazole for hyperthyroidism reports a new sore throat, fever of 101.2 F (38.4 C), and mouth sores that started yesterday. The client otherwise feels unchanged. Which action should the nurse take?",
+  opts: [
+    O("Report the findings before the next dose is given today.", true, "Sore throat, fever, and mouth sores on methimazole can signal a dangerous drop in white blood cells, the drug's serious blood complication. The cluster is reported before another dose is taken."),
+    O("Advise salt-water gargles and recheck the temperature tomorrow.", false, "Gargles soothe an ordinary sore throat, but this cluster on this drug can mean the infection-fighting cells are gone. A day of home remedies delays the blood count that settles the question."),
+    O("Reassure the client that throat irritation is an expected effect.", false, "Throat irritation is not the expected-effect profile that matters here. Fever plus mouth sores on an antithyroid drug is a reportable pattern, and reassurance buries it."),
+    O("Suggest an over-the-counter cold medicine and continue the dose.", false, "Cold medicine masks the fever that is part of the warning cluster while the possible white cell problem continues untreated. Continuing the dose adds drug to a suspected serious reaction.")
+  ],
+  fw: "Safety - fever plus sore throat on methimazole is a blood warning",
+  tp: "Antithyroid red flag: sore throat, fever, and mouth sores can mean agranulocytosis. Report before the next dose; do not gargle it, mask it, or call it expected." });
+
+BANK.push({ cat: "Endocrine Drugs", type: "multi",
+  stem: "A nurse is reinforcing teaching for a client who will self-administer insulin at home with a vial and syringe. Which statements by the client indicate an understanding of the teaching? Select all that apply.",
+  opts: [
+    O("I will rotate sites within one body area to keep absorption steady.", true, "Rotating within the same general area prevents tissue damage from repeated sticks in one spot while keeping absorption speed consistent, which day-to-day site hopping between regions would disturb."),
+    O("I will check the expiration date and inspect the vial each time.", true, "Expired or damaged insulin loses potency, and inspecting for clumps, frosting, or discoloration before drawing up catches a bad vial before it becomes a week of unexplained high readings."),
+    O("I will store the vial I am using away from heat and freezing.", true, "Heat and freezing both damage insulin protein. Room storage away from extremes protects the open vial for its in-use life, unlike a car glove box or a freezer shelf."),
+    O("I will reuse my syringes until the needle feels dull to save money.", false, "Reused needles carry infection risk, bend and barb with use, and damage tissue. Cost concerns are raised with the care team; they are never solved by reusing sharps at home."),
+    O("I can inject into the firm lump where I usually give my shots.", false, "Firm lumps are damaged tissue that absorbs insulin unpredictably, causing swings between highs and lows. Injections go into healthy tissue, rotated away from lumps and scars."),
+    O("I will shake the cloudy vial hard so the insulin mixes evenly.", false, "Cloudy insulin is rolled gently between the palms. Hard shaking creates bubbles and froth that make the drawn dose inaccurate and can damage the suspension's evenness.")
+  ],
+  fw: "Medication safety - technique, storage, and tissue health at home",
+  tp: "Insulin home set: rotate within one area, inspect and date-check the vial, protect it from heat and freezing. Reusing syringes, injecting into lumps, and shaking the cloudy vial all fail." });
+
+BANK.push({ cat: "Endocrine Drugs", type: "dropdown",
+  stem: "A nurse is reviewing data for two clients with thyroid disorders.<br>Client A has lost weight, feels hot and restless, and has a racing pulse and fine hand tremors. Client A is most likely being treated with:<br>[[0]]<br><br>Client B has gained weight, feels cold and sluggish, and has a slow pulse and dry skin. The finding the nurse should expect the provider to follow for Client B's drug dose is:<br>[[1]]",
+  blanks: [
+    { o: [
+      O("an antithyroid drug that reduces hormone production", true, "Weight loss, heat intolerance, restlessness, racing pulse, and tremor are excess thyroid hormone findings. Treatment reduces hormone production, which is what antithyroid drugs such as methimazole do."),
+      O("a thyroid replacement hormone given every morning", false, "Replacement hormone treats a gland producing too little. Giving more hormone to a client already showing excess hormone effects would intensify the racing pulse and tremor."),
+      O("a beta blocker alone as the complete long-term treatment", false, "A beta blocker can blunt the racing pulse, but it does not reduce hormone production. Alone it leaves the underlying excess untouched as a long-term plan.")
+    ] },
+    { o: [
+      O("thyroid hormone levels checked on a regular schedule", true, "Client B's picture is underactive thyroid, treated with replacement hormone. Scheduled thyroid levels are how the provider judges whether the replacement dose is right, too low, or too high."),
+      O("daily weights compared against the fluid intake record", false, "Weights and intake track fluid status, which matters in heart failure care. They do not tell the provider whether a thyroid replacement dose is correct for this client."),
+      O("blood glucose readings taken before each morning dose", false, "Glucose monitoring steers diabetes therapy. Client B's dose question is thyroid replacement, and glucose values cannot answer whether that dose is adequate.")
+    ] }
+  ],
+  fw: "Clinical judgment - read the direction of the findings first",
+  tp: "Direction check: hot, racing, losing weight is excess hormone, treated by reducing production. Cold, slow, gaining weight is deficiency, treated with replacement steered by thyroid levels." });
+
+BANK.push({ cat: "Anti-Infective Drugs", type: "single",
+  stem: "Eight minutes into a first IV dose of penicillin, a client reports throat tightness and widespread hives, and the nurse hears wheezing. Blood pressure is falling. Which action should the nurse take first?",
+  opts: [
+    O("Stop the infusion and report an emergency response at once.", true, "Throat tightness, hives, wheezing, and falling pressure minutes into a first penicillin dose is anaphylaxis. Stopping the drug and summoning emergency help come before any other step."),
+    O("Slow the infusion and give the ordered oral antihistamine dose.", false, "An oral antihistamine acts too slowly and the slowed infusion keeps delivering the allergen. Anaphylaxis with airway and pressure involvement outruns that plan within minutes."),
+    O("Finish the dose quickly so the full antibiotic amount is in.", false, "Completing the dose maximizes allergen exposure in a client whose airway is already tightening. Speed of the antibiotic course is irrelevant against a closing airway."),
+    O("Take a full set of vital signs and document before reporting.", false, "Documentation and full vitals delay the emergency call while pressure falls and wheezing progresses. The infusion stops and help is summoned first; charting follows stabilization.")
+  ],
+  fw: "ABCs - anaphylaxis is airway and circulation before documentation",
+  tp: "First-dose penicillin plus throat tightness, hives, wheeze, and falling pressure: stop and summon emergency help. Epinephrine is the anticipated treatment; slow oral antihistamines are not." });
+
+BANK.push({ cat: "Anti-Infective Drugs", type: "single",
+  stem: "Thirty minutes into a vancomycin infusion, a client's face, neck, and upper chest turn red and flushed, and the client reports itching on the neck. Vital signs are stable and there is no swelling or breathing difficulty. Which action should the nurse take?",
+  opts: [
+    O("Slow the infusion rate and report the flushing findings.", true, "Flushing of the face, neck, and torso during vancomycin fits the rate-related reaction from rapid infusion. Slowing the infusion and reporting addresses the cause while the client remains stable."),
+    O("Stop the drug permanently and label the client allergic today.", false, "This flushing pattern is an infusion-rate reaction, not a true allergy. Labeling it an allergy removes a needed antibiotic class from the client's future care without cause."),
+    O("Speed up the infusion so the dose finishes before it worsens.", false, "The reaction is driven by infusion speed; going faster intensifies the flushing and can push it toward a blood pressure drop. Faster is the exact opposite of the correction needed."),
+    O("Give the next dose on schedule at the same rate and document it.", false, "Repeating the same rate reproduces the reaction. The finding must change the plan, with a slower rate and a report, rather than being charted and repeated unchanged.")
+  ],
+  fw: "Medication safety - match the reaction pattern to its mechanism",
+  tp: "Vancomycin flushing of face, neck, and torso with stable vitals is the rate reaction: slow the infusion and report. It is not an allergy label, and it is never answered by speeding up." });
+
+BANK.push({ cat: "Anti-Infective Drugs", type: "single",
+  stem: "A client on day 5 of gentamicin reports new ringing in both ears and feeling off balance when walking to the bathroom. The client's urine output and creatinine have been stable. Which action should the nurse take?",
+  opts: [
+    O("Report the ear and balance findings before the next dose.", true, "Ringing in the ears and balance disturbance on an aminoglycoside fit ear toxicity, which can become permanent. The findings are reported before more drug reaches the inner ear."),
+    O("Advise the client to walk slowly and hold the hallway rails.", false, "Rails reduce fall risk but do nothing about ongoing inner ear damage from the drug. Safety advice accompanies the report; it never replaces reporting a toxicity finding."),
+    O("Reassure the client that ringing is common and usually ignored.", false, "Ringing on gentamicin is common precisely because the drug is ototoxic; common does not mean ignorable. It is one of the specific findings nurses are taught to report promptly."),
+    O("Check the client's ears for wax buildup at the next visit.", false, "Wax does not explain new bilateral ringing plus balance loss arriving on day 5 of an ototoxic drug. The drug explanation must be reported now, not investigated as wax later.")
+  ],
+  fw: "Safety - ear findings on an aminoglycoside are toxicity until cleared",
+  tp: "Aminoglycoside ear rule: tinnitus and balance problems mean report before the next dose, because the damage can be permanent. Kidney numbers being stable does not clear the ears." });
+
+BANK.push({ cat: "Anti-Infective Drugs", type: "multi",
+  stem: "A nurse is reinforcing teaching for a client prescribed doxycycline for a respiratory infection. Which statements by the client indicate an understanding of the teaching? Select all that apply.",
+  opts: [
+    O("I will use sunscreen and cover up because my skin may burn easily.", true, "Tetracyclines increase sensitivity to sunlight, and burns can be severe. Sun protection during the course is standard teaching for this drug class."),
+    O("I will keep taking it until the prescription is completely finished.", true, "Finishing the full course ensures the infection is cleared and reduces the chance that surviving bacteria become resistant. Stopping early because symptoms fade is a classic teaching failure."),
+    O("I will separate it from my antacid and my iron tablet by hours.", true, "Antacids, iron, and dairy bind tetracyclines in the gut and block absorption. Separating them by a few hours keeps the antibiotic available to be absorbed."),
+    O("I will give my leftover tablets to my 6-year-old for a cough.", false, "Tetracyclines stain and damage developing teeth and are avoided in young children. Sharing any antibiotic is also unsafe; leftovers are never another person's prescription."),
+    O("I will take each dose with a large glass of milk for my stomach.", false, "Milk's calcium binds the drug and sharply reduces absorption, which can fail the treatment. Stomach comfort is managed by timing and food guidance that does not include dairy at dose time."),
+    O("I can stop it once my fever is gone for a full day.", false, "Fever resolving means the drug is working, not that the bacteria are eradicated. Stopping at the first good day invites relapse and resistance, the same error as quitting any course early.")
+  ],
+  fw: "Medication safety - absorption blockers and course completion",
+  tp: "Doxycycline set: sun protection, finish the course, separate antacids, iron, and dairy by hours. Never share it with a young child, never take it with milk, never stop when the fever breaks." });
+
+BANK.push({ cat: "Anti-Infective Drugs", type: "single",
+  stem: "A client taking ciprofloxacin for a urinary infection reports new pain in the back of the ankle that began during a morning walk, and the area feels tender to touch. The client wants to jog this afternoon. Which action should the nurse take?",
+  opts: [
+    O("Advise rest of the leg and report the tendon pain promptly.", true, "Fluoroquinolones can inflame and even rupture tendons, and new Achilles pain during therapy is the warning finding. Resting the tendon and reporting before more activity protects it from rupture."),
+    O("Encourage the jog because staying active speeds drug excretion.", false, "Loading an inflamed Achilles tendon with jogging is the activity most likely to rupture it. Activity does not meaningfully speed this drug's excretion, and the tendon risk governs the advice."),
+    O("Suggest stretching the ankle well before the jog this afternoon.", false, "Stretching does not make a drug-inflamed tendon safe to run on. The pain is a drug warning to report, not a flexibility problem to warm up through."),
+    O("Reassure the client that joint aches are expected and harmless.", false, "Tendon pain on a fluoroquinolone is a boxed warning finding, not a harmless ache. Dismissing it risks the client rupturing the tendon during the very activity being discussed.")
+  ],
+  fw: "Safety - tendon pain on a fluoroquinolone stops the activity",
+  tp: "Fluoroquinolone red flag: new tendon pain, especially the Achilles, means rest it and report it. Never stretch through it, jog on it, or call it expected." });
+
+BANK.push({ cat: "Anti-Infective Drugs", type: "single",
+  stem: "A client in month 2 of isoniazid therapy for tuberculosis reports new tingling and numbness in both feet and hands. The client takes no other new medications. Which action should the nurse take?",
+  opts: [
+    O("Report the tingling as a possible nerve effect of the drug.", true, "Isoniazid commonly causes peripheral nerve damage by interfering with vitamin B6, producing exactly this glove-and-stocking tingling. Reporting leads to B6 supplementation and dose review before damage advances."),
+    O("Advise the client to wear warmer socks and gloves this week.", false, "Warmth treats cold discomfort, not drug-induced nerve injury. The tingling pattern arriving in month 2 of this therapy is a drug effect to report, not a circulation comfort issue."),
+    O("Reassure the client that numbness means the drug is working well.", false, "Nerve symptoms are not a sign of therapeutic success against tuberculosis. They are an adverse effect, and reassurance delays the vitamin treatment that can reverse them early."),
+    O("Suggest the client stop the drug until the tingling goes away.", false, "Stopping tuberculosis therapy unilaterally risks treatment failure and resistance. The nurse reports the effect so the provider can add B6 or adjust therapy while treatment continues safely.")
+  ],
+  fw: "Safety - report the adverse effect; never stop TB therapy at the bedside",
+  tp: "Isoniazid nerve rule: tingling in hands and feet means report for vitamin B6. Warm socks do not treat it, and the TB drug is never stopped on the nurse's or client's own call." });
+
+BANK.push({ cat: "Anti-Infective Drugs", type: "single",
+  stem: "A client taking metronidazole for an intestinal infection asks whether a beer at a family dinner tonight is acceptable, saying the dose was taken hours ago. The client feels well. Which response should the nurse give?",
+  opts: [
+    O("Alcohol must be avoided during therapy and shortly after it.", true, "Alcohol combined with metronidazole produces a disulfiram-like reaction with severe nausea, vomiting, flushing, and headache. The separation of hours does not make it safe while the drug remains in the body."),
+    O("One beer is fine because the dose was taken hours ago today.", false, "The reaction depends on the drug being in the system, not on the clock since the last tablet. Hours of separation still leaves active drug available to react with alcohol tonight."),
+    O("Beer is acceptable if the client eats a full meal with it.", false, "Food does not block the reaction between alcohol and this drug. A full stomach may slow absorption slightly, but the flushing and vomiting reaction can still occur in full."),
+    O("Only hard liquor causes a problem, so beer is a safe choice.", false, "The alcohol content is the trigger, and beer contains alcohol. Wine, beer, liquor, and even alcohol in sauces or mouthwash can all provoke the reaction during therapy.")
+  ],
+  fw: "Medication safety - the interaction outlasts the dosing interval",
+  tp: "Metronidazole plus alcohol in any form, at any hour of the course, risks a severe reaction. The rule covers beer, wine, liquor, and hidden alcohol in products." });
+
+BANK.push({ cat: "Anti-Infective Drugs", type: "multi",
+  stem: "A nurse is preparing the first dose of a newly ordered IV antibiotic for a client with a suspected infection. Blood cultures have not yet been drawn, and the dose is due. Which actions should the nurse complete in connection with this dose? Select all that apply.",
+  opts: [
+    O("Ensure the cultures are collected before the antibiotic starts.", true, "Antibiotics given before cultures can sterilize the sample and hide the organism. Collecting cultures first preserves the information that steers the whole course of therapy."),
+    O("Review the client's documented drug allergies before hanging it.", true, "Allergy review before a first dose is the checkpoint that prevents giving a drug from a family the client has reacted to. It happens before the bag is hung, not after symptoms appear."),
+    O("Verify the dose timing against the client's kidney function data.", true, "Many antibiotics are cleared by the kidneys, and the interval may need provider adjustment when function is poor. Checking the data before the first dose surfaces that question early."),
+    O("Give the dose first so treatment is not delayed by the culture draw.", false, "The culture draw takes minutes and determines whether the chosen drug even matches the organism. Speed bought by skipping it costs the diagnostic value of the entire course."),
+    O("Ask the client to name any drug allergies from memory at the bedside.", false, "Client memory supplements, but never replaces, the documented allergy record. A sedated or forgetful moment at the bedside is not the verification standard for a first dose."),
+    O("Delegate the allergy check to the assistant collecting the supplies.", false, "Allergy verification for a medication is a licensed nursing responsibility tied to administration. It cannot be delegated to unlicensed personnel gathering equipment.")
+  ],
+  fw: "Medication safety - cultures and allergy checks precede the first dose",
+  tp: "First-dose set: cultures before the drug, documented allergies reviewed, kidney data checked for timing. Never dose first for speed, rely on bedside memory, or delegate the allergy check." });
+
+BANK.push({ cat: "Anti-Infective Drugs", type: "matrix",
+  stem: "A nurse is matching clients on antimicrobials to the finding that must be reported for each drug. For each client, choose whether the finding is a reportable drug effect or an expected, non-urgent effect.",
+  cols: ["Report promptly", "Expected effect"],
+  rows: [
+    { t: "Gentamicin client reports ringing in the ears this morning", a: 0, r: "Report promptly. Tinnitus on an aminoglycoside signals ear toxicity that can become permanent, and it is reported before further doses." },
+    { t: "Vancomycin client has mild flushing that fades as the rate slows", a: 1, r: "Expected effect. Rate-related flushing that resolves when the infusion slows is the known infusion reaction, managed by rate adjustment and routine reporting." },
+    { t: "Ciprofloxacin client reports new pain behind the ankle joint", a: 0, r: "Report promptly. Tendon pain on a fluoroquinolone is a warning of possible rupture and is reported the day it appears, with the limb rested." },
+    { t: "Doxycycline client reports mild nausea after the morning dose", a: 1, r: "Expected effect. Mild nausea is a common GI effect of tetracyclines and is managed with administration guidance, not treated as a toxicity alarm by itself." },
+    { t: "Isoniazid client reports yellow eyes and dark urine today", a: 0, r: "Report promptly. Jaundice and dark urine on isoniazid point to liver injury, a serious effect of TB therapy that requires same-day reporting." }
+  ],
+  fw: "Matrix judgment - separate organ toxicity from nuisance effects",
+  tp: "Report set: aminoglycoside tinnitus, fluoroquinolone tendon pain, isoniazid jaundice. Expected set: rate-related vancomycin flushing and mild doxycycline nausea." });
+
+BANK.push({ cat: "Anti-Infective Drugs", type: "order",
+  stem: "A nurse is starting a first dose of an IV antibiotic for a client with a new suspected infection and no drug allergies on file. Place the nurse's actions in the order they should be performed.",
+  items: [
+    { t: "Verify the order and the client allergy record", r: "The drug, dose, and timing are matched to the order and the allergy record is reviewed before anything is collected or drawn, so a wrong drug or allergen stops here." },
+    { t: "Collect the ordered cultures from the client", r: "Cultures are drawn before the antibiotic reaches the bloodstream, preserving the organism for identification and sensitivity testing." },
+    { t: "Prepare the dose using the verified label", r: "Preparation follows verification, using the label that was matched to the order, with the dose checked as it is made." },
+    { t: "Administer the dose at the ordered rate and time", r: "The dose is given by the ordered route and rate once cultures are secured and the checks are complete." },
+    { t: "Monitor the client for a reaction after the dose", r: "The client is observed after a first dose for reaction findings, and the response is documented to guide the rest of the course." }
+  ],
+  fw: "Nursing process - verify, culture, prepare, give, then monitor",
+  tp: "First-dose order: verify order and allergies, collect cultures, prepare, administer, monitor. Cultures always precede the antibiotic, and monitoring always follows it." });
+
+BANK.push({ cat: "Anti-Infective Drugs", type: "single",
+  stem: "A client on day 8 of a broad-spectrum antibiotic develops frequent watery diarrhea with cramping and a low-grade fever. The client asks for an over-the-counter antidiarrheal from home. Which action should the nurse take?",
+  opts: [
+    O("Report the diarrhea pattern before any antidiarrheal is used.", true, "Watery diarrhea with cramps and fever during broad-spectrum therapy fits antibiotic-associated colitis from C. difficile, which needs testing and specific treatment. Slowing the gut first can worsen the toxin problem."),
+    O("Give the antidiarrheal because diarrhea is expected on antibiotics.", false, "Loose stools can occur, but frequent watery diarrhea with fever on day 8 is the colitis pattern, not a nuisance effect. An antidiarrheal also traps toxin in the colon longer."),
+    O("Encourage extra fluids and recheck the stool pattern tomorrow.", false, "Fluids support the client but do not test or treat a possible C. difficile infection. A day of watching lets dehydration and colitis advance in a client already cramping and febrile."),
+    O("Stop the antibiotic and document the diarrhea as the reason.", false, "The nurse reports rather than unilaterally stopping prescribed therapy. The provider may change the antibiotic, but that decision follows the report and testing, not a bedside cancellation.")
+  ],
+  fw: "Safety - fever plus watery diarrhea on antibiotics is a report",
+  tp: "Day-8 watery diarrhea with cramps and fever on a broad-spectrum antibiotic: think C. difficile, report before any antidiarrheal, and let testing drive the antibiotic decision." });
+
+BANK.push({ cat: "Anti-Infective Drugs", type: "multi",
+  stem: "A nurse is reinforcing teaching for a client starting antiretroviral therapy for HIV. Which statements by the client indicate an understanding of the teaching? Select all that apply.",
+  opts: [
+    O("I will take every dose on schedule even when I feel healthy.", true, "Antiretrovirals suppress the virus only while levels stay steady. Feeling healthy is the therapy working, and missed doses let the virus rebound and develop resistance."),
+    O("I will tell every provider and dentist about all of these drugs.", true, "Antiretrovirals interact with many common medications. Full disclosure at every visit lets each prescriber check interactions before adding anything new to the regimen."),
+    O("I will keep my follow-up appointments for viral load testing.", true, "Viral load results are how the team knows the regimen is working. Skipping the monitoring removes the evidence that would trigger a regimen change if suppression failed."),
+    O("I can skip doses on days when the nausea is worse than usual.", false, "Skipping for side effects creates exactly the low levels that breed resistance. Nausea is reported to the team for management, not solved by self-directed drug holidays."),
+    O("Once my viral load is undetectable I can stop the medications.", false, "Undetectable means suppressed, not cured. The virus remains in reservoirs and rebounds when therapy stops, so treatment continues even at the best possible result."),
+    O("I will double the next dose whenever I forget the previous one.", false, "Doubling raises toxicity without restoring the missed coverage. A forgotten dose is handled by the plan the team provided, never by self-prescribed double dosing.")
+  ],
+  fw: "Medication safety - adherence is the treatment in viral suppression",
+  tp: "Antiretroviral set: every dose on schedule, full disclosure to all providers, keep viral load monitoring. Skipping for nausea, stopping at undetectable, and doubling after a miss all breed failure." });
+
+BANK.push({ cat: "Respiratory & GI Drugs", type: "single",
+  stem: "A client with asthma has both an albuterol inhaler and a salmeterol inhaler. The client wakes at night wheezing and short of breath and reaches for an inhaler. Which teaching should the nurse reinforce for this moment?",
+  opts: [
+    O("Use the albuterol now because it opens the airways quickly.", true, "Albuterol is the short-acting rescue inhaler whose effect begins within minutes, which is what an acute wheezing episode needs. Salmeterol is a scheduled controller and cannot rescue an attack in progress."),
+    O("Use the salmeterol now because it lasts longer through the night.", false, "Duration is not the need in an acute episode; onset is. Salmeterol begins too slowly to open airways during active wheezing, and using it as a rescue delays effective treatment."),
+    O("Use both inhalers together now to combine speed and duration.", false, "Stacking both beta agonists in an attack adds tremor and racing pulse without adding rescue speed beyond albuterol. The controller keeps its schedule; the rescue does the acute work."),
+    O("Skip the inhalers and use slow breathing until the morning dose.", false, "Night wheezing with shortness of breath is an attack requiring rescue medication, not endurance. Waiting for a morning controller dose leaves obstructed airways untreated for hours.")
+  ],
+  fw: "ABCs - rescue speed outranks controller duration in an attack",
+  tp: "Asthma inhaler split: albuterol rescues because it is fast; salmeterol controls because it is long. In an attack, onset wins. Night symptoms are treated, never endured until morning." });
+
+BANK.push({ cat: "Respiratory & GI Drugs", type: "single",
+  stem: "A client taking theophylline for chronic lung disease has a level drawn at 24 mcg/mL, against a therapeutic range of 10 to 15 mcg/mL. The client reports nausea, restlessness, and a racing pulse. Which action should the nurse take?",
+  opts: [
+    O("Hold the next dose and report the level with the symptoms.", true, "A level of 24 is well above the therapeutic range, and nausea, restlessness, and tachycardia are toxicity findings for this narrow-range drug. More drug now risks seizures and dysrhythmias."),
+    O("Give the dose because the client still has some wheezing today.", false, "Residual wheezing does not outweigh a toxic level with matching symptoms. The wheeze is managed with other therapy while the toxic drug is held and reported."),
+    O("Recheck the level in a week to see whether it settles down.", false, "A symptomatic level of 24 cannot wait a week. Theophylline toxicity escalates, and the report belongs to today, with the dose held in the meantime."),
+    O("Advise the client to drink extra coffee to offset the nausea.", false, "Coffee adds caffeine, a chemical cousin of theophylline, which can intensify the restlessness and racing pulse. It worsens the toxicity picture instead of settling the stomach.")
+  ],
+  fw: "Safety - a narrow-range drug at 24 with symptoms is toxicity",
+  tp: "Theophylline range is 10 to 15 mcg/mL. At 24 with nausea, restlessness, and tachycardia: hold and report. Extra caffeine compounds the problem; a week-later recheck ignores it." });
+
+BANK.push({ cat: "Respiratory & GI Drugs", type: "single",
+  stem: "A client using a beclomethasone inhaler twice daily develops white patches on the tongue and inner cheeks with mild soreness. The client has been using the inhaler exactly as scheduled. Which action should the nurse take?",
+  opts: [
+    O("Report the patches and reinforce rinsing after each use.", true, "White patches in a client on an inhaled corticosteroid fit oral fungal infection, a known local effect of the drug depositing in the mouth. Reporting gets treatment started, and rinsing after doses prevents recurrence."),
+    O("Advise the client to stop the inhaler until the patches clear.", false, "Stopping a controller inhaler removes daily asthma control and invites an attack. The mouth problem is treated and prevented with rinsing while the controller continues as the provider directs."),
+    O("Reassure the client that white patches are dried medication only.", false, "Dried residue wipes away and does not cause soreness on the tongue and cheeks. Dismissing a fungal infection as residue delays treatment while the patches spread."),
+    O("Suggest the client switch the inhaler to only when wheezing.", false, "A corticosteroid controller works by daily scheduled use, not by symptoms. Using it only when wheezing converts it into a rescue role it cannot perform with its slow onset.")
+  ],
+  fw: "Medication safety - local steroid effects are treated, not stopped",
+  tp: "Inhaled steroid plus white, sore mouth patches: oral candidiasis. Report it, and teach rinse-and-spit after every dose. The controller is never stopped or demoted to rescue use over this." });
+
+BANK.push({ cat: "Respiratory & GI Drugs", type: "multi",
+  stem: "A nurse is reinforcing inhaler teaching for a client with a new metered-dose inhaler prescription. Which statements by the client indicate an understanding of the teaching? Select all that apply.",
+  opts: [
+    O("I will shake the inhaler well before I take each puff dose.", true, "Shaking mixes the medication evenly in the canister so each puff delivers the intended dose. An unshaken canister can deliver mostly propellant with too little drug."),
+    O("I will breathe in slowly while I press the canister down once.", true, "A slow, deep inhalation timed with the press carries the mist into the lower airways. Fast or mistimed breathing deposits most of the dose in the mouth and throat."),
+    O("I will hold my breath briefly after the puff before breathing out.", true, "Holding the breath for several seconds lets the medication settle onto the airway surfaces instead of being exhaled immediately with the next breath out."),
+    O("I will wait only a few seconds between puffs to save time daily.", false, "Puffs are spaced about a minute apart so the first dose begins opening the airways and the second penetrates deeper. Rapid-fire puffs waste the second dose on closed airways."),
+    O("I will exhale fully into the mouthpiece right before each puff.", false, "The client exhales away from the mouthpiece, then inhales the dose. Blowing into the device wastes the moment and can introduce moisture into the mechanism."),
+    O("I can stop tracking doses because the canister feels full enough.", false, "A canister can feel and sound full of propellant after the medication is exhausted. Dose counting, not shaking and listening, tells the client when to replace it.")
+  ],
+  fw: "Medication safety - technique decides how much drug reaches the lungs",
+  tp: "MDI set: shake, slow inhalation with the press, brief breath hold, about a minute between puffs. Exhaling into the mouthpiece and judging fullness by feel both fail." });
+
+BANK.push({ cat: "Respiratory & GI Drugs", type: "single",
+  stem: "A client taking omeprazole for peptic ulcer disease also takes phenytoin for seizures. The client's latest phenytoin level has risen above range, with new unsteadiness noted. Which action should the nurse take?",
+  opts: [
+    O("Report the level and the unsteadiness to the provider promptly.", true, "Omeprazole can raise phenytoin levels, and a supratherapeutic level with new unsteadiness fits early phenytoin toxicity. The interaction and the findings are reported together before more doses accumulate."),
+    O("Advise the client to take the omeprazole at a different hour.", false, "Separating the doses by the clock does not remove an interaction that works through drug metabolism. The level is already high with symptoms, which requires a provider decision, not a schedule shuffle."),
+    O("Reassure the client that unsteadiness is common with ulcers.", false, "Unsteadiness is not an ulcer symptom pattern; paired with a high phenytoin level it is a toxicity cue. Attributing it to the ulcer delays the report that protects this client."),
+    O("Suggest the client stop the phenytoin until the level falls.", false, "Stopping a seizure medication on bedside advice risks seizures. The nurse reports the interaction; any holding or dose change of either drug is the provider's call.")
+  ],
+  fw: "Safety - a metabolic interaction plus symptoms is reported, not rescheduled",
+  tp: "Omeprazole raises phenytoin levels. High level plus unsteadiness means report the pair. Clock separation does not fix a metabolism interaction, and seizure drugs are never stopped at the bedside." });
+
+BANK.push({ cat: "Respiratory & GI Drugs", type: "single",
+  stem: "A client is prescribed sucralfate four times daily for a duodenal ulcer and also takes several other oral medications at the same hours. The client asks how to fit everything in. Which teaching should the nurse reinforce?",
+  opts: [
+    O("Take the other medications at least an hour apart from sucralfate.", true, "Sucralfate coats the stomach lining and binds other drugs in the gut, blocking their absorption when they are swallowed together. Separating other medications by at least an hour protects both therapies."),
+    O("Take everything together with breakfast to keep the routine simple.", false, "Swallowing the other drugs with sucralfate lets the coating agent bind them before absorption. A simple routine that neutralizes several prescriptions is not a safe routine."),
+    O("Crush the sucralfate and mix it with the other tablets in applesauce.", false, "Mixing guarantees the contact that blocks absorption, and crushing changes how the coating agent spreads. The fix is separation in time, not combination in food."),
+    O("Skip the other medications on days the ulcer pain is worse.", false, "Skipping prescribed drugs on painful days trades ulcer comfort for uncontrolled other conditions. Pain changes are reported; the schedule problem is solved by spacing, not skipping.")
+  ],
+  fw: "Medication safety - binding interactions are solved by separation",
+  tp: "Sucralfate coats and binds: other oral drugs go at least an hour away from it. Taking everything together, mixing in food, or skipping the other drugs all defeat the plan." });
+
+BANK.push({ cat: "Respiratory & GI Drugs", type: "dropdown",
+  stem: "A nurse is reviewing respiratory drug plans for two clients.<br>Client A takes montelukast for asthma prevention and asks when to take the daily dose for best effect:<br>[[0]]<br><br>Client B uses an ipratropium inhaler and reports a persistently dry mouth and difficulty starting urination. The nurse should recognize these findings as:<br>[[1]]",
+  blanks: [
+    { o: [
+      O("in the evening, as a scheduled preventive dose", true, "Montelukast is a once-daily controller taken in the evening for asthma prevention. Its role is reducing airway inflammation over time, not relieving symptoms already present."),
+      O("at the first sign of wheezing, as a rescue dose", false, "Montelukast has a slow onset and no rescue role. Using it at the first wheeze delays the fast-acting inhaler that an acute episode actually requires."),
+      O("only on days when symptoms were present at school", false, "Controllers work by continuous scheduled use, not by symptom days. Skipping quiet days removes the prevention that keeps the airways calm between episodes.")
+    ] },
+    { o: [
+      O("anticholinergic effects of the inhaler to report", true, "Ipratropium blocks cholinergic activity, and dry mouth with urinary hesitancy fits that drug's effect pattern beyond the lungs. The pair of findings is reported as a drug effect cluster."),
+      O("signs that the asthma is progressing despite therapy", false, "Asthma progression shows in breathing findings such as wheeze, cough, and reduced peak flow. Dry mouth and urinary hesitancy point to the drug's anticholinergic action, not the disease."),
+      O("normal findings that need no mention to the provider", false, "Difficulty starting urination is never a finding to silently file away, especially paired with dry mouth on an anticholinergic drug. The cluster deserves a report.")
+    ] }
+  ],
+  fw: "Medication safety - controllers are scheduled; drug effects cluster",
+  tp: "Montelukast is an evening controller, never a rescue. Dry mouth plus urinary hesitancy on ipratropium is the anticholinergic cluster to report, not disease progression." });
+
+BANK.push({ cat: "Anti-Infective Drugs", type: "single",
+  stem: "A client receiving IV acyclovir for a herpes infection has a urine output that has fallen to 25 mL/hr over the last 4 hours, and the latest creatinine has risen from baseline. The infusion is running at the ordered rate. Which action should the nurse take?",
+  opts: [
+    O("Report the output and creatinine change to the provider promptly.", true, "Acyclovir can crystallize in the kidneys and injure them, and falling output with a rising creatinine is that injury declaring itself. The trend is reported so hydration and dosing can be addressed before damage deepens."),
+    O("Slow the infusion and push the client to drink more water tonight.", false, "Slowing the rate and oral encouragement do not match a kidney injury already visible in output and creatinine. The findings need provider direction on IV hydration and the drug itself."),
+    O("Document the values because low output is expected with this drug.", false, "Falling output is a complication to report with acyclovir, not an expected effect to file away. Expecting it and watching it are how a reversible injury becomes a lasting one."),
+    O("Give the next dose early so the antiviral course finishes sooner.", false, "More drug delivered sooner adds load to kidneys that are already struggling to clear it. Course speed never outranks a rising creatinine on a nephrotoxic antiviral.")
+  ],
+  fw: "Safety - kidney trends on a nephrotoxic drug are reported early",
+  tp: "Acyclovir kidney rule: falling urine output plus rising creatinine means report promptly. Hydration protects this drug's kidneys, but the injured trend belongs to the provider, not to watchful charting." });
+
+/* Part 4 - items 76-100: Respiratory & GI (1), CNS Psych & Neurologic (14), Pain (10) */
+
+BANK.push({ cat: "Respiratory & GI Drugs", type: "single",
+  stem: "A client has taken metoclopramide for 8 months for gastroparesis. The nurse notes the client repeatedly smacks the lips and puffs the cheeks, movements the client says cannot be controlled. Which action should the nurse take?",
+  opts: [
+    O("Report the movements as a possible long-term drug effect.", true, "Repetitive lip smacking and cheek puffing after months of metoclopramide fits tardive dyskinesia, a potentially permanent movement disorder from this drug. Early reporting is the only chance to stop it progressing."),
+    O("Document the movements and review them again at the next visit.", false, "Tardive dyskinesia can become irreversible while it is being watched. A next-visit review trades the window for intervention for a note in the chart."),
+    O("Reassure the client that the movements are a nervous habit forming.", false, "The movements are involuntary, new, and timed to months of a drug known for this exact effect. Calling them a habit dismisses a drug injury the client cannot control."),
+    O("Advise the client to chew gum during the day to occupy the mouth.", false, "Gum masks the appearance without addressing the cause and may even be documented later as voluntary movement. The drug effect must be reported, not camouflaged.")
+  ],
+  fw: "Safety - involuntary movements on metoclopramide are reported early",
+  tp: "Metoclopramide plus lip smacking and cheek puffing after months of use: tardive dyskinesia until cleared. Report now; it can become permanent while being observed." });
+
+BANK.push({ cat: "CNS, Psych & Neurologic Drugs", type: "single",
+  stem: "A client taking fluoxetine for depression started an herbal product for mood last week. The client now has a temperature of 102.4 F (39.1 C), agitation, muscle twitching, and profuse sweating. Which action should the nurse take first?",
+  opts: [
+    O("Report the findings at once as a possible serotonin emergency.", true, "High fever, agitation, muscle twitching, and sweating in a client combining an SSRI with a serotonergic herbal product fits serotonin syndrome, which can be fatal. This cluster is reported as an emergency immediately."),
+    O("Give the scheduled fluoxetine dose and recheck the temperature later.", false, "More SSRI adds serotonin activity to a client already showing toxicity from excess serotonin. A later recheck only documents the syndrome advancing toward seizure or coma."),
+    O("Advise the client to stop the herbal product and rest at home today.", false, "Stopping the herbal product is reasonable but insufficient as the whole response. Fever at this level with twitching and agitation needs emergency evaluation, not home rest."),
+    O("Reassure the client that sweating and restlessness are expected effects.", false, "Mild sweating can occur with SSRIs, but fever of 102.4 with agitation and muscle twitching is the toxicity pattern. Reassurance mislabels an emergency as an adjustment effect.")
+  ],
+  fw: "ABCs - fever plus agitation plus twitching on serotonergic drugs is an emergency",
+  tp: "Serotonin syndrome cluster: high fever, agitation, muscle twitching or rigidity, sweating after serotonergic drugs are combined, including herbal products like St. John's wort. Report as an emergency." });
+
+BANK.push({ cat: "CNS, Psych & Neurologic Drugs", type: "single",
+  stem: "A client who started haloperidol 3 days ago has a temperature of 103.8 F (39.9 C), stiff, rigid muscles, confusion, and a rapid pulse. The client is sweating heavily. Which action should the nurse take first?",
+  opts: [
+    O("Report the findings at once as a possible neuroleptic emergency.", true, "Very high fever, lead-pipe rigidity, confusion, and rapid pulse days after starting an antipsychotic fit neuroleptic malignant syndrome, a life-threatening reaction. This is reported as an emergency without delay."),
+    O("Give the next haloperidol dose early to control the agitation signs.", false, "The suspected cause is the antipsychotic itself. An early extra dose adds drug to a client whose temperature and rigidity are already at dangerous levels."),
+    O("Apply a cooling blanket and recheck the temperature in the morning.", false, "Cooling supports the client but cannot be the whole response to a syndrome that also destroys muscle and strains the kidneys. A morning recheck abandons an emergency for half a day."),
+    O("Document the fever as a likely infection and request an antibiotic.", false, "Infection is a possibility, but rigidity with confusion days after a new antipsychotic is the drug syndrome pattern. Framing it only as infection delays the drug-specific emergency response.")
+  ],
+  fw: "ABCs - rigidity plus very high fever on an antipsychotic is an emergency",
+  tp: "Neuroleptic malignant syndrome: fever near 104, rigid muscles, confusion, rapid pulse after starting an antipsychotic. Report as an emergency; never give an early extra dose of the suspected drug." });
+
+BANK.push({ cat: "CNS, Psych & Neurologic Drugs", type: "single",
+  stem: "A client taking lithium for bipolar disorder has had vomiting and diarrhea for 2 days during a stomach illness. Today the client has coarse hand tremors, marked weakness, and difficulty walking steadily. A lithium level is pending. Which action should the nurse take?",
+  opts: [
+    O("Hold the lithium and report the findings before the next dose.", true, "Vomiting and diarrhea drain fluid and sodium, which makes the kidneys retain lithium, and coarse tremor, weakness, and unsteady gait are toxicity findings. The dose is held and the cluster reported even before the level returns."),
+    O("Give the lithium with extra water to replace the lost fluids.", false, "Extra water with the dose does not correct the sodium and volume problem driving retention, and it delivers more lithium to a client already showing toxicity signs."),
+    O("Wait for the level result before deciding whether to report.", false, "The clinical picture already justifies holding and reporting. Levels confirm toxicity; they are not a permission slip required before acting on coarse tremor and gait failure."),
+    O("Advise a salty meal tonight and reassess the tremor tomorrow.", false, "Food advice does not treat developing toxicity, and tomorrow is too late for a client who cannot walk steadily today. Sodium manipulation is also a provider decision, not a meal suggestion.")
+  ],
+  fw: "Safety - fluid loss plus coarse tremor on lithium means hold and report",
+  tp: "Lithium toxicity setup: GI illness drains fluid and sodium, levels climb, and coarse tremor with weakness and unsteady gait announces it. Hold and report on the findings, not on the pending number." });
+
+BANK.push({ cat: "CNS, Psych & Neurologic Drugs", type: "multi",
+  stem: "A nurse is reinforcing teaching for a client who has taken lithium for 6 months with stable levels. Which statements by the client indicate an understanding of the teaching? Select all that apply.",
+  opts: [
+    O("I will drink a steady amount of fluid every day as directed.", true, "Lithium levels track fluid and sodium balance closely. A steady daily intake keeps the level from climbing during dry spells or dropping during high-intake periods."),
+    O("I will keep my salt intake about the same from day to day.", true, "The kidneys handle lithium much like sodium, so a sudden drop in salt intake raises lithium retention. Consistent salt intake is a core stability rule for this drug."),
+    O("I will report vomiting or diarrhea the same day they start.", true, "GI illness is the classic route into lithium toxicity because it drains fluid and sodium. Same-day reporting lets the team check a level before toxicity findings appear."),
+    O("I can skip doses during a stomach illness to protect my kidneys.", false, "Self-directed skipping destabilizes the mood disorder and is not the safety plan. Illness is reported so the provider can decide about doses and levels with data."),
+    O("I will double my fluids after exercise to keep my level lower.", false, "Swinging intake sharply in either direction destabilizes the level. The teaching is steady, consistent intake, not deliberate dilution after workouts."),
+    O("I no longer need level checks now that I feel stable and well.", false, "Feeling stable does not measure a narrow-range drug. Scheduled levels continue for as long as lithium is taken, because toxicity can build before symptoms announce it.")
+  ],
+  fw: "Medication safety - lithium stability is fluid, salt, and monitoring",
+  tp: "Lithium set: steady fluids, steady salt, report GI illness the same day. Skipping during illness, flooding fluids after exercise, and abandoning level checks all destabilize a narrow-range drug." });
+
+BANK.push({ cat: "CNS, Psych & Neurologic Drugs", type: "single",
+  stem: "A client has taken alprazolam daily for 14 months for anxiety and ran out of tablets 2 days ago. The client now reports severe anxiety, tremors, sweating, and a racing pulse, and says the symptoms are far worse than the original anxiety. Which action should the nurse take?",
+  opts: [
+    O("Report the findings as possible withdrawal from the medication.", true, "Daily benzodiazepine use for over a year creates dependence, and abrupt stopping produces rebound symptoms worse than the original anxiety, with tremor, sweating, and tachycardia. Withdrawal from this class can progress to seizures and is reported promptly."),
+    O("Reassure the client that the original anxiety is simply returning.", false, "Symptoms far exceeding the original anxiety, with physical signs like tremor and racing pulse, fit withdrawal physiology rather than simple relapse. The distinction changes the urgency completely."),
+    O("Advise the client to borrow a tablet from a family member tonight.", false, "Taking another person's controlled medication is unsafe and illegal, and one borrowed tablet only postpones withdrawal by a day. The client needs a provider-directed plan, not a borrowed dose."),
+    O("Suggest an herbal sedative until the prescription can be refilled.", false, "Herbal sedatives do not prevent benzodiazepine withdrawal seizures and can add interactions. A refill gap after 14 months of daily use is a medical problem, not a supplement problem.")
+  ],
+  fw: "Safety - abrupt benzodiazepine stopping after long use is withdrawal",
+  tp: "Long daily benzodiazepine use plus abrupt stop plus symptoms worse than baseline with tremor and tachycardia: withdrawal, which can seize. Report it; never solve it with borrowed tablets." });
+
+BANK.push({ cat: "CNS, Psych & Neurologic Drugs", type: "single",
+  stem: "A client taking clozapine for schizophrenia reports a sore throat and fever, and the client's latest white blood cell count has fallen sharply from the previous month. The client is due for the next dose tonight. Which action should the nurse take?",
+  opts: [
+    O("Report the count and symptoms before the dose is dispensed.", true, "Clozapine can suppress white blood cell production, which is why counts are monitored on a schedule. A sharp fall with sore throat and fever suggests the infection-fighting cells are failing, and the dose waits for provider direction."),
+    O("Give the dose because stopping suddenly can worsen psychosis.", false, "Psychosis relapse is a real concern, but a collapsing white count with fever is an immediate infection risk that can be fatal. The report and provider decision come before tonight's dose."),
+    O("Advise the client to gargle and take a fever reducer tonight.", false, "Symptomatic care masks the fever that is part of the warning pattern while the cell problem continues. Gargles do not address a drug that is suppressing the marrow."),
+    O("Recheck the count next month at the regularly scheduled draw.", false, "A sharp fall is a change from the client's own baseline, not a routine value. Waiting a month on schedule ignores the drop that the monitoring program exists to catch.")
+  ],
+  fw: "Safety - clozapine counts are a dispensing gate, not a formality",
+  tp: "Clozapine rule: falling white count plus sore throat and fever means report before dispensing. The monitoring schedule exists to catch exactly this drop." });
+
+BANK.push({ cat: "CNS, Psych & Neurologic Drugs", type: "single",
+  stem: "A client taking levodopa-carbidopa for Parkinson's disease reports that the medication seems to wear off suddenly, leaving the client frozen and unable to start walking, then works again later. Doses have not been missed. Which response should the nurse give?",
+  opts: [
+    O("Report the wearing-off pattern so the schedule can be reviewed.", true, "Sudden wearing-off episodes are a known pattern as Parkinson's therapy continues, and the treatment answer is a provider review of timing, dose, or added therapy. Reporting the pattern with its timing starts that adjustment."),
+    O("Advise the client to take an extra dose whenever freezing occurs.", false, "Extra doses taken at will raise total daily drug and can produce involuntary movements and confusion. Freezing episodes are reported for a planned adjustment, not self-treated with extra tablets."),
+    O("Suggest taking each dose with a high-protein meal for strength.", false, "Protein competes with levodopa for absorption and transport, so high-protein meals around doses can cause exactly this wearing-off picture. The suggestion can worsen the reported problem."),
+    O("Reassure the client that freezing means the drug has stopped working.", false, "The drug still works part of the day, which is a fluctuation pattern, not total failure. Mislabeling it as failure can push the client to abandon a therapy that needs adjustment instead.")
+  ],
+  fw: "Medication safety - fluctuations are reported patterns, not self-dosed",
+  tp: "Levodopa wearing-off: report the timing pattern for a schedule review. Extra self-doses and high-protein meals at dose time both make control worse, protein by blocking absorption." });
+
+BANK.push({ cat: "CNS, Psych & Neurologic Drugs", type: "single",
+  stem: "A client takes sumatriptan for migraine and reports that the last dose caused a heavy, tight feeling across the chest that faded after 20 minutes. The client plans to take another dose for tonight's headache. Which action should the nurse take?",
+  opts: [
+    O("Advise holding the dose and report the chest symptom promptly.", true, "Triptans constrict blood vessels, including coronary vessels, and new chest tightness after a dose is a warning that must be reported before the drug is taken again. Tonight's dose waits for provider direction."),
+    O("Reassure the client that chest tightness is a harmless effect.", false, "A tight, heavy chest feeling is never filed as harmless on a vasoconstricting drug. It can signal coronary spasm, and dismissing it invites a repeat dose into the same risk."),
+    O("Suggest taking half a dose tonight to test whether it recurs.", false, "Testing a possible cardiac symptom with a half dose is still an exposure to the suspect drug. Suspected cardiac effects are reported and evaluated, never re-challenged at home."),
+    O("Advise taking the dose with an antacid to reduce chest discomfort.", false, "An antacid treats stomach acid, which is not the mechanism of triptan chest tightness. The suggestion misidentifies a vascular symptom as a digestive one and delays the report.")
+  ],
+  fw: "ABCs - chest symptoms on a vasoconstrictor are reported, not retested",
+  tp: "Sumatriptan plus chest tightness: hold and report before any further dose. Never halve it as a test, soothe it as reflux, or wave it off as harmless." });
+
+BANK.push({ cat: "CNS, Psych & Neurologic Drugs", type: "multi",
+  stem: "A nurse is reinforcing teaching for a client who has taken phenytoin for 2 years for a seizure disorder. Which statements by the client indicate an understanding of the teaching? Select all that apply.",
+  opts: [
+    O("I will brush and floss carefully and keep my dental appointments.", true, "Phenytoin commonly overgrows the gum tissue, and careful oral hygiene with regular dental care is the standing defense against that effect over years of therapy."),
+    O("I will take the dose at the same time every day without skipping.", true, "Phenytoin has a narrow range, and consistent timing keeps the level from dipping into seizure risk or climbing into toxicity. Skipped doses are a leading cause of breakthrough seizures."),
+    O("I will report unusual bruising or a sore throat that will not heal.", true, "Bruising and persistent sore throat can signal blood problems from long-term phenytoin. Reporting them lets the team check counts before a serious problem develops."),
+    O("I can stop the medication once I reach a full year seizure-free.", false, "A seizure-free year is the therapy succeeding, not proof the disorder is cured. Stopping seizure medication is a provider decision made with tapering, never a self-directed milestone reward."),
+    O("I will take my antacid at the same time to protect my stomach.", false, "Antacids reduce phenytoin absorption when taken together, lowering the level toward seizure risk. The two are separated in time, not combined for stomach comfort."),
+    O("A generic refill that looks different means I should skip that dose.", false, "Tablet appearance changes with manufacturers and is not a reason to skip. Questions about a different-looking refill go to the pharmacist while doses continue on schedule.")
+  ],
+  fw: "Medication safety - narrow range, oral effects, and blood warnings",
+  tp: "Phenytoin set: dental care for gum overgrowth, same-time daily dosing, report bruising or stubborn sore throat. Stopping after a seizure-free year, co-timing antacids, and skipping odd-looking refills all fail." });
+
+BANK.push({ cat: "CNS, Psych & Neurologic Drugs", type: "matrix",
+  stem: "A nurse is sorting movement and reaction findings for clients on long-term antipsychotic therapy. For each finding, choose whether it is an early, reversible-type effect or a late, potentially persistent effect.",
+  cols: ["Early effect", "Late effect"],
+  rows: [
+    { t: "Restlessness with an urge to keep moving days after a dose increase", a: 0, r: "Early effect. Akathisia appears early in therapy or after dose increases and usually responds to dose adjustment or added treatment when reported promptly." },
+    { t: "Repetitive lip smacking and tongue movements after years of therapy", a: 1, r: "Late effect. Tardive dyskinesia emerges after long exposure and can persist after the drug stops, which is why its earliest signs are reported immediately." },
+    { t: "Stiff, slowed movements resembling Parkinson's in the first weeks", a: 0, r: "Early effect. Drug-induced parkinsonism typically appears in the first weeks of therapy and is managed with dose review or antiparkinsonian treatment." },
+    { t: "Sudden twisting spasm of the neck muscles shortly after a first dose", a: 0, r: "Early effect. Acute dystonia strikes early, often within days of starting or raising a dose, and is treated promptly when recognized." },
+    { t: "Involuntary facial grimacing that continued after the drug was stopped", a: 1, r: "Late effect. Movements that persist after discontinuation fit tardive dyskinesia, the late complication whose defining feature is that it may not reverse." }
+  ],
+  fw: "Matrix judgment - timing separates reversible from persistent effects",
+  tp: "Early set: akathisia, drug-induced parkinsonism, acute dystonia. Late set: tardive dyskinesia patterns, including movements that outlast the drug itself." });
+
+BANK.push({ cat: "CNS, Psych & Neurologic Drugs", type: "order",
+  stem: "A nurse witnesses a client begin a generalized tonic-clonic seizure on the unit. Place the nurse's actions in the order they should be performed.",
+  items: [
+    { t: "Protect the client head and move objects away", r: "Preventing injury comes first: the head is cushioned and hard or sharp objects are cleared while the seizure runs its course." },
+    { t: "Turn the client onto one side if it can be done safely", r: "Side positioning lets saliva and secretions drain from the mouth instead of pooling in the airway during and after the convulsion." },
+    { t: "Time the seizure and observe its pattern of movement", r: "Duration and pattern are the data the provider needs, and timing also flags a seizure that is running long enough to need medication." },
+    { t: "Loosen restrictive clothing around the client neck", r: "Loosening collars and ties protects breathing once the immediate injury risks are handled and the client is positioned." },
+    { t: "Stay and assess the client through the recovery phase", r: "After the movements stop, the nurse stays to assess breathing, responsiveness, and injury through the confused recovery period." }
+  ],
+  fw: "Safety - protect, position, time, loosen, then assess recovery",
+  tp: "Seizure order: protect the head and clear objects, side position, time and observe, loosen the neck, then stay through recovery. Nothing goes in the mouth at any step." });
+
+BANK.push({ cat: "CNS, Psych & Neurologic Drugs", type: "single",
+  stem: "A client started donepezil for Alzheimer's disease 2 weeks ago. The family reports the client has fainted once and now has a pulse of 48/min at a home check, down from the usual 70s. Which action should the nurse take?",
+  opts: [
+    O("Report the fainting and the slowed pulse to the provider promptly.", true, "Donepezil can slow the heart, and a pulse of 48 with a fainting episode shows that effect is already harming this client. Bradycardia with syncope on this drug is reported the day it is found."),
+    O("Advise the family to give the dose at bedtime to sleep through it.", false, "Bedtime dosing is used for the nausea some clients feel, but fainting is not a comfort problem. Sleeping through bradycardia does not protect a client who may faint again unobserved."),
+    O("Reassure the family that a slower pulse means the drug is working.", false, "Memory benefit does not present as fainting and a pulse in the 40s. That pairing is an adverse cardiac effect, and reassurance leaves the client at risk of another fall."),
+    O("Suggest the family skip doses until the pulse returns to the 70s.", false, "Families do not titrate this drug by home pulse checks. The finding is reported so the provider can decide about the dose with the full picture, including the faint.")
+  ],
+  fw: "Safety - bradycardia with syncope is an adverse effect, not a benefit",
+  tp: "Donepezil can slow conduction: pulse 48 plus a faint means report promptly. It is never reframed as the drug working, slept through, or self-titrated by the family." });
+
+BANK.push({ cat: "CNS, Psych & Neurologic Drugs", type: "single",
+  stem: "A client taking carbamazepine for seizures reports a widespread rash with blistering and sores in the mouth that began this week. The client also has a low-grade fever. Which action should the nurse take?",
+  opts: [
+    O("Report the rash at once as a possible serious skin reaction.", true, "Blistering rash with mouth sores and fever on carbamazepine fits a severe skin reaction that can be life-threatening. It is reported immediately, before more doses worsen the peeling and mucosal injury."),
+    O("Advise an oatmeal bath and moisturizing cream for the rash.", false, "Comfort measures suit a mild, flat drug rash. Blistering with mouth involvement is a different category of reaction, and home skin care delays the emergency evaluation it requires."),
+    O("Reassure the client that rashes in the first weeks usually fade.", false, "Some mild rashes do fade, but blistering, mouth sores, and fever are the features that separate a dangerous reaction from a mild one. Reassurance here risks a catastrophic delay."),
+    O("Suggest an antihistamine tonight and a call if it spreads further.", false, "Antihistamines do not arrest a blistering mucosal reaction, and waiting for spread uses progression as the trigger. The findings already present are sufficient to report now.")
+  ],
+  fw: "Safety - blistering plus mouth sores is never a watch-and-wait rash",
+  tp: "Carbamazepine skin rule: rash with blistering, mouth sores, or fever is reported at once as a possible severe reaction. Baths, creams, and antihistamines belong to mild rashes only." });
+
+BANK.push({ cat: "Pain, Inflammation & Musculoskeletal Drugs", type: "single",
+  stem: "A client who received IV morphine 20 minutes ago now has respirations of 7/min, shallow breathing, and is difficult to arouse, with pinpoint pupils noted. Which action should the nurse take first?",
+  opts: [
+    O("Report an emergency and prepare naloxone as ordered for reversal.", true, "Respirations of 7 with shallow effort, unarousability, and pinpoint pupils after morphine is opioid toxicity threatening the airway and breathing. Emergency reporting and the opioid antidote naloxone are the immediate response."),
+    O("Encourage the client to take deep breaths and recheck in an hour.", false, "A client who is difficult to arouse cannot cooperate with deep breathing, and an hour at this rate risks respiratory arrest. Coaching is for a sleepy client, not an unarousable one."),
+    O("Lower the head of the bed so the client can rest undisturbed.", false, "Rest is the opposite of what failing respiration needs. Positioning for sleep deepens the problem while the opioid effect continues unopposed and unreported."),
+    O("Document the findings as expected sedation after IV morphine.", false, "Sedation after morphine is drowsiness with a normal respiratory rate and easy arousal. A rate of 7 with pinpoint pupils and difficult arousal is toxicity, and labeling it expected delays reversal.")
+  ],
+  fw: "ABCs - breathing failure after an opioid is reversed, not observed",
+  tp: "Opioid toxicity triad: very slow shallow respirations, unarousable, pinpoint pupils. Naloxone is the antidote; IV opioids are given slowly with naloxone and resuscitation equipment available." });
+
+BANK.push({ cat: "Pain, Inflammation & Musculoskeletal Drugs", type: "single",
+  stem: "A client with chronic back pain takes acetaminophen tablets at home and a combination pain tablet that also contains acetaminophen. The client's total from all sources today is about 5,200 mg. The client weighs 70 kg and reports no symptoms. Which action should the nurse take?",
+  opts: [
+    O("Report the total and teach that the daily limit is 4 g for this client.", true, "For a client over 50 kg, the daily acetaminophen limit is 4 g from all sources combined. Hidden acetaminophen in combination products is the classic route past that limit, and liver injury can build before symptoms appear."),
+    O("Reassure the client because no symptoms means no harm has occurred.", false, "Liver injury from acetaminophen is famously silent at first. Absence of symptoms at 5,200 mg does not clear the client; it is exactly why the total must be reported and corrected now."),
+    O("Advise the client to drink extra water to flush the drug out faster.", false, "Water does not meaningfully speed acetaminophen clearance or protect the liver. The corrective actions are stopping the excess, reporting the total, and fixing the regimen."),
+    O("Suggest switching one product to a stronger dose taken less often.", false, "Rearranging the same total into fewer, larger doses keeps the liver exposure above the limit. The problem is the combined daily amount, not the spacing of the tablets.")
+  ],
+  fw: "Medication safety - total daily dose counts every source",
+  tp: "Acetaminophen cap: 4 g per day for clients over 50 kg, counted across every product, including combination tablets. Injury is silent early, so the number, not symptoms, triggers the report." });
+
+BANK.push({ cat: "Pain, Inflammation & Musculoskeletal Drugs", type: "multi",
+  stem: "A nurse is reinforcing teaching for a client starting scheduled ibuprofen for arthritis. The client is 71 years old and takes a daily blood pressure medication. Which statements by the client indicate an understanding of the teaching? Select all that apply.",
+  opts: [
+    O("I will take each dose with food or a full glass of water.", true, "NSAIDs irritate the stomach lining, and taking them with food or water reduces direct irritation. This habit matters more in an older client whose stomach is more vulnerable."),
+    O("I will report black stools or vomiting that looks like coffee grounds.", true, "Black stools and coffee-ground vomit signal bleeding in the GI tract, the major serious risk of NSAID therapy. Both are reported the day they appear, not watched at home."),
+    O("I will tell the provider if my blood pressure readings climb at home.", true, "NSAIDs can raise blood pressure and blunt pressure medications, a real concern in a client already treated for hypertension. A climbing trend at home is reportable information."),
+    O("I can add a second anti-inflammatory from the store for bad days.", false, "Stacking two NSAIDs multiplies stomach, kidney, and bleeding risk without adding proportionate relief. Bad days are reported for a plan change, not self-treated with a duplicate class."),
+    O("I will stop my blood pressure pill on days the pain is controlled.", false, "Pain control and blood pressure control are separate therapies. Dropping the pressure medication because the joints feel better trades one managed condition for an unmanaged one."),
+    O("Wine with dinner is fine because this drug is not a prescription.", false, "Alcohol adds stomach bleeding risk on top of an NSAID, and ibuprofen's over-the-counter status does not lower that risk. The combination is specifically discouraged in teaching.")
+  ],
+  fw: "Medication safety - stomach, pressure, and duplication risks in older adults",
+  tp: "NSAID set: take with food or water, report black stools or coffee-ground vomit, report climbing blood pressure. Never stack a second NSAID, drop the pressure pill, or add alcohol freely." });
+
+BANK.push({ cat: "Pain, Inflammation & Musculoskeletal Drugs", type: "single",
+  stem: "A parent asks whether to give aspirin to a 9-year-old with fever and body aches during a flu-like illness, saying aspirin is what the family uses for fevers. Which response should the nurse give?",
+  opts: [
+    O("Aspirin is avoided in children with viral illness; ask the provider.", true, "Aspirin given to children during viral illness is linked to Reye's syndrome, a rare but devastating liver and brain condition. Fever in a child with flu symptoms is treated with the alternatives the provider recommends."),
+    O("Aspirin is fine at half the adult dose for a child this age.", false, "The Reye's risk is tied to aspirin use during viral illness, not solved by halving the dose. A smaller amount of the wrong drug for this situation is still the wrong drug."),
+    O("Aspirin is safe if the fever stays below 102 degrees at home.", false, "The temperature height does not change the aspirin and virus combination risk. The illness type, not the thermometer reading, is what makes aspirin a poor choice here."),
+    O("Aspirin works faster, so it is preferred when a child is aching.", false, "Speed of fever relief does not outweigh a risk of liver and brain injury. Acetaminophen or ibuprofen dosed for children treat the same symptoms without that association.")
+  ],
+  fw: "Safety - aspirin plus childhood viral illness is the Reye's pairing",
+  tp: "Children and viral illness never get aspirin, at any dose or fever height, because of Reye's syndrome. Weight-based acetaminophen or ibuprofen is the family teaching." });
+
+BANK.push({ cat: "Pain, Inflammation & Musculoskeletal Drugs", type: "multi",
+  stem: "A nurse is reinforcing teaching for a client discharged with a prescription opioid after surgery. Which statements by the client indicate an understanding of the teaching? Select all that apply.",
+  opts: [
+    O("I will take a stool softener and fluids to prevent constipation.", true, "Constipation is the opioid effect that does not fade with tolerance, so a bowel plan starting with the first doses is standard discharge teaching for opioid therapy."),
+    O("I will store the tablets locked away from children and visitors.", true, "Opioids are dangerous in even small amounts to children and are a target for diversion. Locked storage is a safety requirement of having this drug in the home."),
+    O("I will avoid alcohol while I am taking this pain medication.", true, "Alcohol adds sedation and respiratory depression on top of an opioid. The combination is a leading pattern in accidental opioid deaths at home."),
+    O("I can drive once the pain is better, even if I feel drowsy.", false, "Drowsiness, not pain level, decides driving safety on an opioid. A drowsy driver on a sedating drug endangers the client and everyone else on the road."),
+    O("I will share a few tablets with my spouse for a back strain.", false, "Sharing a controlled prescription is illegal and unsafe; the spouse has no assessed dose, allergy check, or interaction review. Unused tablets are disposed of, not shared."),
+    O("I will crush the extended-release tablet if swallowing is hard.", false, "Crushing an extended-release opioid releases the whole dose at once, which can be fatal. Swallowing difficulty is reported for a formulation change, never solved by crushing.")
+  ],
+  fw: "Medication safety - bowel plan, locked storage, and no alcohol",
+  tp: "Opioid home set: bowel regimen from the start, locked storage, no alcohol. Driving while drowsy, sharing tablets, and crushing extended-release forms are the three classic failures." });
+
+BANK.push({ cat: "Pain, Inflammation & Musculoskeletal Drugs", type: "dropdown",
+  stem: "A nurse is reviewing a client-controlled analgesia pump with a postoperative client.<br>The person who should press the delivery button on the pump is:<br>[[0]]<br><br>The client presses the button several times but reports the pain is unchanged an hour later, and the client is alert with normal respirations. The nurse's next step is:<br>[[1]]",
+  blanks: [
+    { o: [
+      O("only the client, whenever pain is felt", true, "The pump is programmed with a lockout and is designed for the client alone to press. A sleepy client naturally stops pressing, which is the built-in safety logic of the system."),
+      O("the spouse, whenever the client is sleeping", false, "Pressing for a sleeping client defeats the safety design, because sedation is the signal to stop dosing. Family pressing is a recognized cause of oversedation events."),
+      O("the nurse, at the start of each shift round", false, "Scheduled nurse pressing converts the pump into ordinary timed dosing and removes the client's control that defines the therapy. The nurse manages the pump, not the button.")
+    ] },
+    { o: [
+      O("collect pain data and report the unrelieved pain promptly", true, "Unrelieved pain despite correct pump use is clinical data the provider needs for a regimen change. The nurse assesses the pain fully and reports it rather than letting the client press on without effect."),
+      O("press the button for the client to deliver extra doses now", false, "Nurse pressing breaks the client-only rule and can stack doses beyond the intended pattern. The lockout limits harm, but the practice itself is outside the therapy's design."),
+      O("tell the client to keep pressing until the pain finally fades", false, "Repeated pressing against a lockout delivers nothing extra and teaches the client the therapy is failing silently. Unrelieved pain is reported, not endured by button pressing.")
+    ] }
+  ],
+  fw: "Medication safety - the client-only rule is the safety mechanism",
+  tp: "PCA rule: only the client presses, ever. Unrelieved pain with an alert client and normal respirations is assessed and reported for a regimen change." });
+
+BANK.push({ cat: "Pain, Inflammation & Musculoskeletal Drugs", type: "single",
+  stem: "A client using a fentanyl patch for chronic cancer pain reports the patch was placed this morning and asks to soak in a hot bath tonight to relax the sore muscles. The client's pain is currently controlled. Which teaching should the nurse reinforce?",
+  opts: [
+    O("Heat over the patch speeds absorption and must be avoided.", true, "Heat dilates skin vessels and increases fentanyl absorption from the patch, which can push levels into respiratory depression. Hot baths, heating pads, and fever all carry this warning for patch users."),
+    O("A hot bath is fine because the patch is waterproof by design.", false, "Waterproof refers to the patch staying attached, not to heat safety. The danger is the temperature driving drug into the circulation faster, which waterproofing does nothing to prevent."),
+    O("The bath is safe if the patch is moved to the upper arm first.", false, "Site changes do not remove the heat effect; any patched skin in hot water absorbs faster. The variable that matters is temperature, not which body area carries the patch."),
+    O("A short hot bath is safe because the dose is released slowly.", false, "Slow release assumes normal skin temperature. Heat overrides that design by accelerating release, so even a short soak can deliver an unintended surge of a potent opioid.")
+  ],
+  fw: "Medication safety - heat defeats the patch's controlled release",
+  tp: "Fentanyl patch rule: no heat over the site, from baths, pads, or fever, because heat accelerates absorption of a high-potency opioid. Waterproof never meant heat-proof." });
+
+BANK.push({ cat: "Pain, Inflammation & Musculoskeletal Drugs", type: "single",
+  stem: "A client taking gabapentin for nerve pain has increased the dose over 3 months and now wants to stop it today because the pain has improved. The client has several weeks of tablets left. Which response should the nurse give?",
+  opts: [
+    O("Stopping suddenly can cause withdrawal, so contact the provider.", true, "Gabapentin stopped abruptly after sustained use can produce withdrawal symptoms and, in clients treated for seizures, provoke seizure activity. Improvement is the reason to discuss a taper, not to stop outright."),
+    O("Improved pain means the nerves have healed and the drug can stop.", false, "Pain improvement reflects the drug suppressing nerve pain signals, not proof the nerve damage healed. Removing the drug suddenly reveals both the pain and a withdrawal risk."),
+    O("Cutting the dose in half for two days is a safe way to stop it.", false, "A two-day halving is an invented taper with no basis in this client's dose or duration. Taper schedules are provider orders built on how much and how long."),
+    O("Leftover tablets can be kept for the next pain flare at home.", false, "Saving controlled therapy for self-directed future use bypasses reassessment of dose, interactions, and kidney function at that later time. Leftovers are returned or disposed of properly.")
+  ],
+  fw: "Safety - sustained gabapentin ends by taper, not by decision",
+  tp: "Gabapentin rule mirrors the steroid rule: after months of use, stopping is tapered by the provider because abrupt stops risk withdrawal. Improvement starts the conversation; it does not end the drug." });
+
+BANK.push({ cat: "Pain, Inflammation & Musculoskeletal Drugs", type: "matrix",
+  stem: "A nurse is matching pain and inflammation medications to the client finding that fits each drug's main caution. For each client, choose whether the finding matches the drug's main caution or belongs to a different drug.",
+  cols: ["Matches the caution", "Belongs to another drug"],
+  rows: [
+    { t: "Client on morphine has respirations of 8/min and is hard to arouse", a: 0, r: "Matches. Respiratory depression with unarousability is the central caution of opioid therapy and the finding naloxone exists to reverse." },
+    { t: "Client on acetaminophen has a daily total above the limit and nausea", a: 0, r: "Matches. Liver injury is acetaminophen's main caution, and totals above the daily limit are the exposure that produces it, often before clear symptoms." },
+    { t: "Client on ibuprofen reports black, tarry stools after two weeks", a: 0, r: "Matches. GI bleeding is the leading serious caution of NSAIDs, and black tarry stools are its classic presentation to report immediately." },
+    { t: "Client on gabapentin reports ringing in the ears and balance loss", a: 1, r: "Belongs to another drug. Ringing ears and balance loss are aminoglycoside ear toxicity. Gabapentin's cautions center on sedation, dizziness, and withdrawal on stopping." },
+    { t: "Client on aspirin therapy reports yellow halos around the lights", a: 1, r: "Belongs to another drug. Yellow halos are a digoxin toxicity sign. Aspirin's cautions are bleeding, stomach injury, and the childhood viral illness pairing." }
+  ],
+  fw: "Matrix judgment - each drug owns its signature warning finding",
+  tp: "Match set: morphine with respiratory depression, acetaminophen with over-limit liver exposure, ibuprofen with black stools. Tinnitus belongs to aminoglycosides and yellow halos to digoxin." });
+
+BANK.push({ cat: "CNS, Psych & Neurologic Drugs", type: "single",
+  stem: "A client taking valproic acid for seizures reports severe upper abdominal pain radiating to the back, with nausea and vomiting that began today. The client has taken the drug for 8 months without problems. Which action should the nurse take?",
+  opts: [
+    O("Report the abdominal pain pattern to the provider promptly today.", true, "Severe upper abdominal pain radiating to the back with vomiting on valproic acid fits pancreatitis, a serious effect of this drug that can appear after months of uneventful use. It is reported the day it presents."),
+    O("Advise an antacid and a bland diet until the stomach settles down.", false, "Antacids treat acid irritation, not pancreatic inflammation. Pain radiating to the back with vomiting is anatomically beyond the stomach, and home treatment delays a serious evaluation."),
+    O("Reassure the client that GI upset is common and usually fades away.", false, "Mild nausea is common early with valproic acid. Severe radiating pain with vomiting after 8 stable months is a new pattern, and new severe patterns on this drug are reported, not normalized."),
+    O("Suggest holding the drug for a week and restarting it next Monday.", false, "A week-long self-directed hold of a seizure drug risks seizures, and restarting without evaluation ignores the possible pancreatitis. The nurse reports; the provider directs any hold.")
+  ],
+  fw: "Safety - new severe pain patterns on valproate are reported same-day",
+  tp: "Valproic acid red flags: liver injury and pancreatitis. Severe abdominal pain radiating to the back with vomiting is reported today, never antacid-treated or self-held for a week." });
+
+BANK.push({ cat: "Pain, Inflammation & Musculoskeletal Drugs", type: "single",
+  stem: "A client has received ketorolac for postoperative pain for 5 days and asks the nurse to request one more day of the same drug because it works better than the oral tablets. Pain is currently moderate. Which action should the nurse take?",
+  opts: [
+    O("Explain the 5-day limit and report the pain for a new plan.", true, "Ketorolac carries a hard limit of 5 days of use because GI, kidney, and cardiovascular risks climb sharply beyond it. The nurse explains the limit and reports the ongoing pain so the provider can transition the plan."),
+    O("Request the extra day because the client reports it works best.", false, "Client preference does not extend a safety limit written around organ injury. A sixth day of ketorolac trades proven pain relief for rising bleeding and kidney risk."),
+    O("Give the oral tablet and the ketorolac together for one last day.", false, "Combining an oral NSAID-class analgesic with ketorolac stacks the same stomach and kidney risks the limit exists to prevent. Overlap is not a loophole in the 5-day rule."),
+    O("Suggest the client save remaining oral tablets for future pain.", false, "Saving prescription pain medication for unassessed future episodes bypasses evaluation of dose, interactions, and kidney status at that time. The current pain report is the correct action.")
+  ],
+  fw: "Medication safety - duration limits are safety rules, not preferences",
+  tp: "Ketorolac is capped at 5 days in the ATI chapter because GI, renal, and cardiovascular complications rise with duration. At day 5 the job is explaining the limit and reporting pain for a transition plan." });
+
+
+/* ============ ENGINE (ES5) ============ */
+var Q = [];
+var S = { screen: "start", mode: "practice", shuf: true, cur: 0, resp: [], touched: [], checked: [], flag: [], review: false, onlyMissed: false };
+
+function $(id) { return document.getElementById(id); }
+function shuffle(a) { var i, j, t; for (i = a.length - 1; i > 0; i--) { j = Math.floor(Math.random() * (i + 1)); t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function copy(o) { return JSON.parse(JSON.stringify(o)); }
+function letter(i) { return String.fromCharCode(65 + i); }
+
+function build() {
+  var units = [], gmap = {}, i, k, q, flat = [];
+  for (i = 0; i < BANK.length; i++) {
+    q = copy(BANK[i]);
+    if (q.grp) {
+      if (!gmap[q.grp]) { gmap[q.grp] = []; units.push(gmap[q.grp]); }
+      gmap[q.grp].push(q);
+    } else { units.push([q]); }
+  }
+  if (S.shuf) { shuffle(units); }
+  for (i = 0; i < units.length; i++) { for (k = 0; k < units[i].length; k++) { flat.push(units[i][k]); } }
+  Q = flat;
+  S.resp = []; S.touched = []; S.checked = []; S.flag = [];
+  for (i = 0; i < Q.length; i++) {
+    q = Q[i];
+    S.touched.push(false); S.checked.push(false); S.flag.push(false);
+    if (q.type === "single") { shuffle(q.opts); S.resp.push(-1); }
+    else if (q.type === "multi") { shuffle(q.opts); S.resp.push(falseArr(q.opts.length)); }
+    else if (q.type === "order") {
+      var n = q.items.length, p = [], t, tries = 0, same;
+      for (k = 0; k < n; k++) { p.push(k); }
+      if (S.shuf) {
+        do { shuffle(p); same = true; for (k = 0; k < n; k++) { if (p[k] !== k) { same = false; } } tries++; } while (same && tries < 20);
+      } else { p.reverse(); }
+      S.resp.push(p);
+    }
+    else if (q.type === "calc") { S.resp.push(""); }
+    else if (q.type === "dropdown") {
+      var d = [];
+      for (k = 0; k < q.blanks.length; k++) { shuffle(q.blanks[k].o); d.push(-1); }
+      S.resp.push(d);
+    }
+    else { var m = []; for (k = 0; k < q.rows.length; k++) { m.push(-1); } S.resp.push(m); }
+  }
+}
+function falseArr(n) { var a = [], i; for (i = 0; i < n; i++) { a.push(false); } return a; }
+
+function isAnswered(i) {
+  var q = Q[i], r = S.resp[i], k;
+  if (q.type === "single") { return r >= 0; }
+  if (q.type === "calc") { return r !== "" && r !== null && r !== undefined; }
+  if (q.type === "multi") { for (k = 0; k < r.length; k++) { if (r[k]) { return true; } } return false; }
+  if (q.type === "order") { return S.touched[i]; }
+  for (k = 0; k < r.length; k++) { if (r[k] < 0) { return false; } }
+  return true;
+}
+function score(i) {
+  var q = Q[i], r = S.resp[i], k, s = 0, tot = 0, hit = 0, wr = 0;
+  if (q.type === "single") { return (r >= 0 && q.opts[r].c) ? 1 : 0; }
+  if (q.type === "calc") { var v = parseFloat(r); return (!isNaN(v) && Math.abs(v - q.ans) < 0.051) ? 1 : 0; }
+  if (q.type === "multi") {
+    for (k = 0; k < q.opts.length; k++) { if (q.opts[k].c) { tot++; } if (r[k]) { if (q.opts[k].c) { hit++; } else { wr++; } } }
+    return Math.max(0, (hit - wr) / tot);
+  }
+  if (q.type === "order") { for (k = 0; k < r.length; k++) { if (r[k] === k) { s++; } } return s / r.length; }
+  if (q.type === "dropdown") { for (k = 0; k < q.blanks.length; k++) { if (r[k] >= 0 && q.blanks[k].o[r[k]].c) { s++; } } return s / q.blanks.length; }
+  for (k = 0; k < q.rows.length; k++) { if (r[k] === q.rows[k].a) { s++; } }
+  return s / q.rows.length;
+}
+function isLocked() { return S.review || (S.mode === "practice" && S.checked[S.cur]); }
+function showFb() { return S.review || (S.mode === "practice" && S.checked[S.cur]); }
+
+/* ---------- screens ---------- */
+function renderStart() {
+  var counts = {}, i, k, h = "", kt = {};
+  for (i = 0; i < CATS.length; i++) { counts[CATS[i]] = 0; }
+  for (i = 0; i < BANK.length; i++) {
+    counts[BANK[i].cat]++;
+    if (BANK[i].kt) { for (k = 0; k < BANK[i].kt.length; k++) { kt[BANK[i].kt[k]] = (kt[BANK[i].kt[k]] || 0) + 1; } }
+  }
+  h += '<div class="wrap"><div class="card">';
+  h += '<h1>PN Pharmacology CMS Predicted — 100 Items (Term 2 + Term 3)</h1>';
+  h += '<div class="sub">Brutal mode | PN Pharmacology — original questions on the core PN Pharmacology CMS blueprint (proctored May 10, 2027) | ' + BANK.length + ' questions</div>';
+  h += '<h2>Question blueprint</h2><table class="bp"><tr><th>Content area</th><th>Questions</th></tr>';
+  for (i = 0; i < CATS.length; i++) { h += '<tr><td>' + CATS[i] + '</td><td>' + counts[CATS[i]] + '</td></tr>'; }
+  h += '<tr><td><b>Total</b></td><td><b>' + BANK.length + '</b></td></tr></table>';
+  h += '<div class="small" style="margin-top:6px"><b>Item formats:</b> single best answer, select all that apply, ordering, dropdown sentences, and matching tables. Select-all, ordering, dropdown, and matching items earn partial credit.</div>';
+  h += '<h2>Mode</h2>';
+  h += '<label class="modebox"><input type="radio" name="mode" value="practice" checked> <b>Practice mode</b><br><span class="small">Check each answer and see rationales right away.</span></label>';
+  h += '<label class="modebox"><input type="radio" name="mode" value="exam"> <b>Exam mode</b><br><span class="small">No feedback until you finish. Full review afterward.</span></label>';
+  h += '<label class="modebox"><input type="checkbox" id="shf" checked> <b>Shuffle</b> question order and answer choices<br><span class="small">Case-study questions stay together. Answer choices always shuffle, even when question shuffle is off.</span></label>';
+  h += '<button class="btn" onclick="startTest()">Start test</button>';
+  h += '</div></div>';
+  $("app").innerHTML = h;
+  window.scrollTo(0, 0);
+}
+
+function startTest() {
+  var ms = document.getElementsByName("mode"), i;
+  for (i = 0; i < ms.length; i++) { if (ms[i].checked) { S.mode = ms[i].value; } }
+  S.shuf = $("shf").checked;
+  build();
+  S.cur = 0; S.review = false; S.onlyMissed = false; S.screen = "quiz";
+  renderShell();
+  renderQ();
+}
+
+function renderShell() {
+  var h = '<div class="top"><div class="pb"><div class="pf" id="pf"></div></div><div id="pt"></div></div>';
+  h += '<div class="wrap"><div id="qarea"></div><div class="card"><div class="small" style="margin-bottom:6px">Question navigator</div><div class="nav" id="nav"></div></div></div>';
+  h += '<div class="bot" id="bot"></div>';
+  $("app").innerHTML = h;
+}
+
+function answeredCount() { var c = 0, i; for (i = 0; i < Q.length; i++) { if (isAnswered(i)) { c++; } } return c; }
+function flagCount() { var c = 0, i; for (i = 0; i < Q.length; i++) { if (S.flag[i]) { c++; } } return c; }
+
+function updateBars() {
+  var a = answeredCount(), n = Q.length, i, h = "", cls, pts = 0, cnt = 0, tot = 0;
+  $("pf").style.width = Math.round(a / n * 100) + "%";
+  $("pt").innerHTML = (S.review ? "Review mode" : (S.mode === "practice" ? "Practice mode" : "Exam mode")) + " | Question " + (S.cur + 1) + " of " + n + " | Answered " + a + " of " + n;
+  for (i = 0; i < n; i++) {
+    cls = "";
+    if (S.review) { var sc = score(i); cls = sc === 1 ? "ok" : (sc > 0 ? "part" : "bad"); }
+    else if (isAnswered(i)) { cls = "ans"; }
+    if (S.flag[i]) { cls += " fl"; }
+    if (i === S.cur) { cls += " cur"; }
+    h += '<button class="' + cls + '" onclick="goTo(' + i + ')">' + (i + 1) + '</button>';
+  }
+  $("nav").innerHTML = h;
+  var b = "";
+  if (S.review) {
+    for (i = 0; i < n; i++) { tot += score(i); }
+    b = 'Final score: ' + tot.toFixed(1) + ' / ' + n + ' (' + Math.round(tot / n * 100) + '%) &nbsp; <button class="btn ghost" style="padding:6px 12px;font-size:13px;margin:0" onclick="renderResult()">Results</button>';
+  } else if (S.mode === "practice") {
+    for (i = 0; i < n; i++) { if (S.checked[i]) { pts += score(i); cnt++; } }
+    b = cnt ? ('Running score: ' + pts.toFixed(1) + ' / ' + cnt + ' (' + Math.round(pts / cnt * 100) + '%) | Flagged ' + flagCount()) : ('Checked 0 | Flagged ' + flagCount());
+  } else {
+    b = 'Answered ' + a + ' of ' + n + ' | Flagged ' + flagCount();
+  }
+  $("bot").innerHTML = b;
+}
+
+function typeText(t) {
+  if (t === "single") { return "Select the best answer."; }
+  if (t === "multi") { return "Select all that apply."; }
+  if (t === "order") { return "Arrange the items in the correct order using the arrows."; }
+  if (t === "dropdown") { return "Choose the best option for each blank."; }
+  if (t === "calc") { return "Calculate and enter the number."; }
+  return "Choose the best match for each item.";
+}
+
+function renderQ() {
+  var i = S.cur, q = Q[i], r = S.resp[i], fb = showFb(), lock = isLocked(), h = "", k, o, cls;
+  h += '<div class="card"><div class="qh"><span class="qn">Question ' + (i + 1) + ' of ' + Q.length + '</span><span class="chip">' + q.cat + '</span>';
+  h += '<button class="flag' + (S.flag[i] ? ' on' : '') + '" onclick="toggleFlag()">' + (S.flag[i] ? 'Flagged' : 'Flag') + '</button></div>';
+  if (q.scen) { h += '<div class="scen">' + q.scen + '</div>'; }
+  h += '<div class="qt">' + typeText(q.type) + '</div>';
+
+  if (q.type === "single") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < q.opts.length; k++) {
+      o = q.opts[k]; cls = "opt" + (r === k ? " sel" : "");
+      if (fb) { if (o.c) { cls += " good"; } else if (r === k) { cls += " bad"; } }
+      h += '<div class="' + cls + '" onclick="pickS(' + k + ')"><span class="lt">' + letter(k) + '</span><span class="ot">' + o.t;
+      if (fb) { h += '<span class="rat">' + (o.c ? 'Correct. ' : (r === k ? 'Your answer. ' : '')) + o.r + '</span>'; }
+      h += '</span></div>';
+    }
+  } else if (q.type === "multi") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < q.opts.length; k++) {
+      o = q.opts[k]; cls = "opt" + (r[k] ? " sel" : "");
+      if (fb) { if (o.c && r[k]) { cls += " good"; } else if (o.c && !r[k]) { cls += " miss"; } else if (!o.c && r[k]) { cls += " bad"; } }
+      h += '<div class="' + cls + '" onclick="pickM(' + k + ')"><span class="lt">' + (r[k] ? '&#10003;' : letter(k)) + '</span><span class="ot">' + o.t;
+      if (fb) { h += '<span class="rat">' + (o.c ? (r[k] ? 'Correct. ' : 'Missed - this is correct. ') : (r[k] ? 'Incorrect choice. ' : 'Not correct. ')) + o.r + '</span>'; }
+      h += '</span></div>';
+    }
+  } else if (q.type === "order") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < r.length; k++) {
+      cls = "oi"; if (fb) { cls += (r[k] === k ? " good" : " bad"); }
+      h += '<div class="' + cls + '"><span class="num">' + (k + 1) + '</span><span class="ot">' + q.items[r[k]].t + '</span>';
+      if (!lock) { h += '<button onclick="mv(' + k + ',-1)">&#9650;</button><button onclick="mv(' + k + ',1)">&#9660;</button>'; }
+      h += '</div>';
+    }
+    if (fb) {
+      h += '<div class="small" style="margin:8px 0 4px"><b>Correct order:</b></div>';
+      for (k = 0; k < q.items.length; k++) { h += '<div class="fbx">' + (k + 1) + '. ' + q.items[k].t + ' - ' + q.items[k].r + '</div>'; }
+    }
+  } else if (q.type === "dropdown") {
+    var st = q.stem, b, sel, j, bo;
+    for (b = 0; b < q.blanks.length; b++) {
+      cls = ""; if (fb) { cls = (r[b] >= 0 && q.blanks[b].o[r[b]].c) ? "good" : "bad"; }
+      sel = '<select class="' + cls + '"' + (lock ? ' disabled' : '') + ' onchange="pickD(' + b + ',this.value)"><option value="-1">Select...</option>';
+      for (j = 0; j < q.blanks[b].o.length; j++) { sel += '<option value="' + j + '"' + (r[b] === j ? ' selected' : '') + '>' + q.blanks[b].o[j].t + '</option>'; }
+      sel += '</select>';
+      st = st.replace('[[' + b + ']]', sel);
+    }
+    h += '<div class="ddstem">' + st + '</div>';
+    if (fb) {
+      for (b = 0; b < q.blanks.length; b++) {
+        h += '<div class="small" style="margin-top:6px"><b>Blank ' + (b + 1) + '</b></div>';
+        for (j = 0; j < q.blanks[b].o.length; j++) {
+          bo = q.blanks[b].o[j];
+          h += '<div class="fbx">' + (bo.c ? 'Correct: ' : (r[b] === j ? 'Your choice: ' : '')) + bo.t + ' - ' + bo.r + '</div>';
+        }
+      }
+    }
+  } else if (q.type === "calc") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    h += '<div><input class="calcinput" type="number" step="any" inputmode="decimal" value="' + (r === "" || r === null ? "" : r) + '"' + (lock ? ' disabled' : '') + ' oninput="pickC(this.value)"> <span style="font-size:16px">' + q.unit + '</span></div>';
+    if (fb) { h += '<div class="fbx" style="margin-top:8px">Correct answer: ' + q.ans + ' ' + q.unit + '</div>'; }
+  } else {
+    h += '<div class="stem">' + q.stem + '</div><div class="leg">';
+    for (k = 0; k < q.cols.length; k++) { h += '<div><b>' + letter(k) + '.</b> ' + q.cols[k] + '</div>'; }
+    h += '</div>';
+    for (k = 0; k < q.rows.length; k++) {
+      cls = "mrow"; if (fb) { cls += (r[k] === q.rows[k].a ? " good" : " bad"); }
+      h += '<div class="' + cls + '"><span class="mt">' + q.rows[k].t + '</span><select' + (lock ? ' disabled' : '') + ' onchange="pickX(' + k + ',this.value)"><option value="-1">Select</option>';
+      for (j = 0; j < q.cols.length; j++) { h += '<option value="' + j + '"' + (r[k] === j ? ' selected' : '') + '>' + letter(j) + '</option>'; }
+      h += '</select></div>';
+      if (fb) { h += '<div class="fbx">Answer: ' + letter(q.rows[k].a) + ' - ' + q.rows[k].r + '</div>'; }
+    }
+  }
+
+  if (fb) {
+    var sc = score(i);
+    h += '<div class="res ' + (sc === 1 ? 'ok' : (sc > 0 ? 'part' : 'no')) + '">' + (sc === 1 ? 'Correct' : (sc > 0 ? 'Partial credit' : 'Incorrect')) + ' - ' + sc.toFixed(2) + ' / 1</div>';
+    h += '<div class="tp"><b>Teaching point:</b> ' + q.tp + '</div>';
+    h += '<div class="fw"><b>Priority framework:</b> ' + q.fw + '</div>';
+  }
+
+  h += '<div>';
+  h += '<button class="btn ghost" onclick="step(-1)">Back</button>';
+  if (!S.review && S.mode === "practice" && !S.checked[i]) { h += '<button class="btn alt" onclick="checkAns()">Check answer</button>'; }
+  if (!S.review && i === Q.length - 1) { h += '<button class="btn" onclick="finish()">Finish and score</button>'; }
+  else { h += '<button class="btn" onclick="step(1)">Next</button>'; }
+  h += '</div></div>';
+  $("qarea").innerHTML = h;
+  updateBars();
+}
+
+/* ---------- interactions ---------- */
+function pickC(v) { if (isLocked()) { return; } S.resp[S.cur] = v; updateBars(); }
+function pickS(k) { if (isLocked()) { return; } S.resp[S.cur] = k; renderQ(); }
+function pickM(k) { if (isLocked()) { return; } S.resp[S.cur][k] = !S.resp[S.cur][k]; renderQ(); }
+function pickD(b, v) { if (isLocked()) { return; } S.resp[S.cur][b] = parseInt(v, 10); renderQ(); }
+function pickX(rw, v) { if (isLocked()) { return; } S.resp[S.cur][rw] = parseInt(v, 10); renderQ(); }
+function mv(pos, d) {
+  var r = S.resp[S.cur], t, np = pos + d;
+  if (isLocked() || np < 0 || np >= r.length) { return; }
+  t = r[pos]; r[pos] = r[np]; r[np] = t; S.touched[S.cur] = true; renderQ();
+}
+function toggleFlag() { S.flag[S.cur] = !S.flag[S.cur]; renderQ(); }
+function checkAns() {
+  var i = S.cur;
+  if (Q[i].type === "order") { S.touched[i] = true; }
+  if (!isAnswered(i)) { alert("Select or complete your answer first."); return; }
+  S.checked[i] = true; renderQ();
+}
+function goTo(i) { S.cur = i; renderQ(); window.scrollTo(0, 0); }
+function step(d) {
+  var n = S.cur + d;
+  while (n >= 0 && n < Q.length && S.review && S.onlyMissed && score(n) === 1) { n += d; }
+  if (n < 0 || n >= Q.length) { return; }
+  S.cur = n; renderQ(); window.scrollTo(0, 0);
+}
+function finish() {
+  var un = Q.length - answeredCount();
+  if (un > 0 && !confirm(un + " question(s) are unanswered. Finish anyway?")) { return; }
+  renderResult();
+}
+
+function renderResult() {
+  var i, tot = 0, n = Q.length, cat = {}, h = "", c, fullyCorrect = 0;
+  S.screen = "result"; S.review = false;
+  for (i = 0; i < CATS.length; i++) { cat[CATS[i]] = { p: 0, n: 0 }; }
+  for (i = 0; i < n; i++) { var sc = score(i); tot += sc; cat[Q[i].cat].p += sc; cat[Q[i].cat].n++; if (sc === 1) { fullyCorrect++; } }
+  h += '<div class="wrap"><div class="card"><h1>Results</h1>';
+  h += '<div class="big">' + Math.round(tot / n * 100) + '%</div>';
+  h += '<div class="sub">' + tot.toFixed(1) + ' of ' + n + ' points (partial credit included) | ' + fullyCorrect + ' fully correct</div>';
+  h += '<h2>By content area</h2>';
+  for (i = 0; i < CATS.length; i++) {
+    c = cat[CATS[i]];
+    h += '<div class="small">' + CATS[i] + ': ' + c.p.toFixed(1) + ' / ' + c.n + ' (' + Math.round(c.p / c.n * 100) + '%)</div><div class="cb"><div style="width:' + Math.round(c.p / c.n * 100) + '%"></div></div>';
+  }
+  h += '<button class="btn" onclick="startReview(false)">Review all</button>';
+  h += '<button class="btn alt" onclick="startReview(true)">Review missed only</button>';
+  h += '<button class="btn ghost" onclick="renderStart()">Home</button>';
+  h += '</div></div>';
+  $("app").innerHTML = h;
+  window.scrollTo(0, 0);
+}
+function startReview(missed) {
+  var i, first = 0;
+  S.review = true; S.onlyMissed = missed; S.screen = "quiz";
+  if (missed) { for (i = 0; i < Q.length; i++) { if (score(i) < 1) { first = i; break; } } }
+  S.cur = first;
+  renderShell(); renderQ();
+}
+
+renderStart();
+</script>
+</body>
+</html>
