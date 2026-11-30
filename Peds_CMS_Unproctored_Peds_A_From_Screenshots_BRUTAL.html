@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unproctored Peds A - Original Remake - Practice Test (Brutal Mode)</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:#1f1b3a;background:#4c1d95;background:-webkit-linear-gradient(135deg,#4c1d95,#6d28d9 55%,#4338ca);background:linear-gradient(135deg,#4c1d95,#6d28d9 55%,#4338ca);background-attachment:fixed;min-height:100vh;padding-bottom:84px;line-height:1.45}
+.wrap{max-width:820px;margin:0 auto;padding:12px}
+.card{background:#fff;border-radius:16px;padding:18px;margin-bottom:14px;box-shadow:0 6px 24px rgba(30,10,80,.28)}
+h1{font-size:24px;margin:0 0 6px;color:#3b1a8a}
+h2{font-size:18px;margin:16px 0 8px;color:#3b1a8a}
+.sub{color:#5b5486;font-size:14px;margin-bottom:10px}
+table.bp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}
+table.bp td,table.bp th{border-bottom:1px solid #e6e1f7;padding:7px 6px;text-align:left}
+table.bp th{background:#efeafd;color:#3b1a8a}
+.btn{display:inline-block;border:0;border-radius:12px;padding:12px 18px;font-size:16px;font-weight:600;cursor:pointer;color:#fff;background:#6d28d9;margin:4px 6px 4px 0}
+.btn.alt{background:#4338ca}
+.btn.ghost{background:#ece7fb;color:#3b1a8a}
+.btn:disabled{opacity:.4}
+.modebox{border:2px solid #ddd5f7;border-radius:12px;padding:10px 12px;margin:8px 0;display:block;cursor:pointer;font-size:15px}
+.modebox b{color:#3b1a8a}
+.top{position:-webkit-sticky;position:sticky;top:0;z-index:20;background:#3b1a8a;padding:8px 12px;color:#fff;font-size:13px}
+.pb{height:8px;background:#7c5bd6;border-radius:6px;overflow:hidden;margin-bottom:5px}
+.pf{height:8px;background:#fbbf24;width:0%}
+.bot{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#2e1065;color:#fff;padding:10px 14px;font-size:14px;text-align:center;box-shadow:0 -4px 14px rgba(0,0,0,.3)}
+.qh{display:flex;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.qn{font-weight:700;color:#3b1a8a;margin-right:10px}
+.chip{background:#ece7fb;color:#4c1d95;border-radius:20px;padding:3px 10px;font-size:12px;margin-right:auto}
+.flag{border:1px solid #c9bdf0;background:#fff;border-radius:10px;padding:6px 10px;font-size:13px;color:#4c1d95;cursor:pointer}
+.flag.on{background:#fde68a;border-color:#f59e0b;color:#7c4a03}
+.scen{background:#f5f2ff;border-left:4px solid #6d28d9;padding:10px 12px;border-radius:8px;margin-bottom:10px;font-size:15px}
+.qt{font-size:12px;color:#6b64a0;margin-bottom:4px}
+.stem{font-size:17px;font-weight:600;margin-bottom:12px}
+.opt{display:flex;border:2px solid #ddd5f7;border-radius:12px;padding:10px;margin-bottom:8px;cursor:pointer;background:#fff}
+.opt .lt{min-width:28px;height:28px;border-radius:50%;background:#ece7fb;color:#4c1d95;font-weight:700;text-align:center;line-height:28px;margin-right:10px;font-size:14px;flex-shrink:0}
+.opt .ot{font-size:15px;flex:1}
+.opt.sel{border-color:#6d28d9;background:#f3eefe}
+.opt.sel .lt{background:#6d28d9;color:#fff}
+.opt.good{border-color:#16a34a;background:#ecfdf3}
+.opt.good .lt{background:#16a34a;color:#fff}
+.opt.bad{border-color:#dc2626;background:#fef2f2}
+.opt.bad .lt{background:#dc2626;color:#fff}
+.opt.miss{border-color:#16a34a;border-style:dashed}
+.rat{display:block;font-size:13px;color:#3d3a55;margin-top:5px}
+.oi{display:flex;align-items:center;border:2px solid #ddd5f7;border-radius:12px;padding:8px;margin-bottom:8px}
+.oi .num{min-width:28px;height:28px;border-radius:50%;background:#6d28d9;color:#fff;text-align:center;line-height:28px;font-weight:700;margin-right:10px;font-size:14px}
+.oi .ot{flex:1;font-size:15px}
+.oi button{border:1px solid #c9bdf0;background:#f5f2ff;border-radius:8px;font-size:16px;width:40px;height:40px;margin-left:6px;color:#4c1d95}
+.oi.good{border-color:#16a34a;background:#ecfdf3}
+.oi.bad{border-color:#dc2626;background:#fef2f2}
+select{font-size:15px;padding:6px 8px;border-radius:8px;border:2px solid #b9a8ee;background:#fff;color:#1f1b3a;max-width:100%}
+select.good{border-color:#16a34a;background:#ecfdf3}
+select.bad{border-color:#dc2626;background:#fef2f2}
+.ddstem{font-size:17px;line-height:2.1;margin-bottom:10px}
+.leg{background:#f5f2ff;border-radius:10px;padding:8px 12px;font-size:14px;margin-bottom:10px}
+.leg div{margin:3px 0}
+.mrow{display:flex;align-items:center;justify-content:space-between;border:2px solid #ddd5f7;border-radius:12px;padding:8px 10px;margin-bottom:8px;font-size:15px}
+.mrow.good{border-color:#16a34a;background:#ecfdf3}
+.mrow.bad{border-color:#dc2626;background:#fef2f2}
+.mrow span.mt{flex:1;margin-right:10px}
+.fbx{font-size:13px;color:#3d3a55;margin:-2px 0 8px 4px}
+.res{border-radius:10px;padding:8px 12px;font-weight:700;margin:10px 0 8px}
+.res.ok{background:#dcfce7;color:#14532d}
+.res.part{background:#fef3c7;color:#78350f}
+.res.no{background:#fee2e2;color:#7f1d1d}
+.tp{background:#eef2ff;border-left:4px solid #4338ca;border-radius:8px;padding:10px 12px;font-size:14px;margin-bottom:10px}
+.nav{display:flex;flex-wrap:wrap}
+.nav button{width:38px;height:38px;margin:3px;border-radius:9px;border:2px solid #ddd5f7;background:#fff;color:#3b1a8a;font-weight:700;font-size:13px}
+.nav button.ans{background:#ddd5f7}
+.nav button.fl{border-color:#f59e0b;box-shadow:inset 0 -4px 0 #f59e0b}
+.nav button.cur{background:#6d28d9;color:#fff;border-color:#6d28d9}
+.nav button.ok{background:#bbf7d0;border-color:#16a34a}
+.nav button.part{background:#fde68a;border-color:#f59e0b}
+.nav button.bad{background:#fecaca;border-color:#dc2626}
+.big{font-size:42px;font-weight:800;color:#4c1d95}
+.cb{height:12px;background:#e6e1f7;border-radius:6px;overflow:hidden;margin:3px 0 10px}
+.cb div{height:12px;background:#6d28d9}
+.small{font-size:13px;color:#5b5486}
+.calcinput{font-size:17px;padding:8px 10px;border-radius:8px;border:2px solid #b9a8ee;width:140px}
+.fw{background:#fdf2f8;border-left:4px solid #db2777;border-radius:8px;padding:10px 12px;font-size:14px;margin-bottom:10px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* ============ QUESTION BANK ============ */
+/* Unproctored Peds A - ORIGINAL remake: original questions on the same topics as the ATI screenshots Darlene sent. Not ATI questions, not the actual exam. */
+var BANK = [];
+function O(t, c, r) { return { t: t, c: c, r: r }; }
+var CATS = ["Procedures & Medications", "Endocrine & Labs", "Maltreatment & Safety", "GI & Nutrition", "Immunizations & Infection", "Cardiac & Hematology", "Respiratory", "Musculoskeletal", "Renal & Oncology", "Growth, Development & Sleep", "Neuro & Fluids"];
+var KEYTERMS = [];
+
+/* Part 1 — original items 1-20 (Peds CMS remake) */
+
+BANK.push({ cat: "Procedures & Medications", type: "single",
+  stem: "A 6-year-old is scheduled for surgery tomorrow, and the nurse is planning a one-time, in-and-out urinary catheterization to obtain a specimen beforehand. Which step should the nurse include in the plan?",
+  opts: [
+    O("Place a few drops of 2% lidocaine lubricant at the urinary opening before inserting the catheter.", true, "A small amount of anesthetic lubricant at the meatus numbs the area and makes the brief procedure much less uncomfortable for a young child."),
+    O("Scrub the urinary opening with alcohol wipes right before the catheter is inserted.", false, "Alcohol is irritating to this sensitive tissue and is not the cleansing agent used here; a povidone-iodine preparation is used to cleanse the area instead."),
+    O("Leave the catheter in the bladder for about 30 minutes so it can drain completely.", false, "An intermittent catheter is removed as soon as the bladder empties. Leaving it in place turns it into an indwelling catheter and raises infection risk."),
+    O("Ask the parent to wait in the hallway so the child is not distracted during the procedure.", false, "A familiar caregiver at the bedside usually calms and comforts a young child. There is no reason to send the parent out for this procedure.")
+  ],
+  tp: "Intermittent cath in kids: cleanse with povidone-iodine, lidocaine lubricant at the meatus for comfort, catheter comes straight back out, and keep the caregiver close.",
+  fw: "Nursing process — plan the comfort step for the catheterization before implementing the procedure" });
+
+BANK.push({ cat: "Endocrine & Labs", type: "single",
+  stem: "A 9-year-old with type 1 diabetes has worn an insulin pump for the past several months. The nurse reviews the lab orders to see which test best shows how well glucose has been controlled over the long term. Which test should the nurse expect?",
+  opts: [
+    O("A fasting blood glucose level drawn before breakfast.", false, "A fasting value shows glucose at only one moment on one morning. It cannot show the pattern of control over weeks or months."),
+    O("A glycosylated hemoglobin (A1C) level.", true, "A1C reflects the average blood glucose over roughly the past 2 to 3 months, which is exactly what is needed to judge long-term control in a child on insulin."),
+    O("A postprandial blood glucose level drawn after lunch.", false, "A single after-meal reading reflects that one meal and that one moment, not the child's overall control over time."),
+    O("A mean corpuscular hemoglobin level.", false, "This is a red blood cell index used when evaluating anemia. Despite the similar name, it has nothing to do with glucose control.")
+  ],
+  tp: "A1C = the 2-to-3-month glucose average. Single glucose readings, fasting or after meals, only capture one point in time.",
+  fw: "Data interpretation — match the laboratory test to the long-term time window the question asks about" });
+
+BANK.push({ cat: "Maltreatment & Safety", type: "single",
+  stem: "A nurse is reviewing risk factors while screening a group of elementary-school children for maltreatment. Which characteristic should the nurse recognize as raising a child's risk of being physically maltreated?",
+  opts: [
+    O("The child is overweight for height.", false, "Obesity by itself is not identified as a factor that increases a child's risk of physical maltreatment."),
+    O("The child has a diagnosis of ADHD.", true, "Children with ADHD are at higher risk because hyperactive and impulsive behavior can strain caregivers and provoke harsh physical responses."),
+    O("The child has had several ear infections this year.", false, "Repeated otitis media is a common childhood illness pattern and is not a risk factor for physical maltreatment."),
+    O("The child speaks up confidently in class.", false, "Assertiveness is a healthy social trait. It does not place a child at increased risk for physical maltreatment.")
+  ],
+  tp: "Behavior that challenges caregivers raises maltreatment risk: ADHD, with its hyperactivity and impulsivity, is the classic example on these questions.",
+  fw: "Safety — screen for the child characteristic that strains caregivers and raises maltreatment risk" });
+
+BANK.push({ cat: "GI & Nutrition", type: "single",
+  stem: "A 10-year-old comes to the clinic with belly pain that has been going on for two days. During data collection, which observation should the nurse connect with possible appendicitis?",
+  opts: [
+    O("The pain eases up right after the child eats a meal.", false, "Pain that improves with eating points more toward an acid-related problem. Appendicitis pain does not settle down after food."),
+    O("The child reports needing to urinate very often.", false, "Frequent urination suggests a urinary tract issue. It is not a characteristic finding of appendicitis in this age group."),
+    O("The child walks bent forward at the waist.", true, "A stooped, guarded posture while walking is a sign of appendicitis. The child bends forward to take tension off the irritated abdomen and ease the pain."),
+    O("The child complains of pain in the left hip.", false, "Appendicitis pain is centered in the abdomen, classically migrating toward the right lower quadrant, not the left hip.")
+  ],
+  tp: "Appendicitis clue: the guarded, stooped-over walk. The child is splinting the abdomen to keep pressure and movement from making the pain worse.",
+  fw: "Focused assessment — connect the guarded, stooped posture to the underlying abdominal problem" });
+
+BANK.push({ cat: "Immunizations & Infection", type: "single",
+  stem: "A nurse is getting ready to give the MMR vaccine to a 4-year-old at a well-child visit. Which statement from the parent should stop the nurse from giving the vaccine today?",
+  opts: [
+    O("She finished a course of amoxicillin a couple of weeks ago.", false, "Having taken an antibiotic recently is not a contraindication to MMR. Antibiotics do not interfere with this vaccine."),
+    O("She breaks out in a rash if she touches latex gloves.", false, "A latex allergy is a concern for certain other vaccines, but it is not a contraindication to the MMR vaccine."),
+    O("She is allergic to baker's yeast, so we avoid certain breads.", false, "A baker's yeast allergy is a contraindication for the HPV vaccine, not for MMR."),
+    O("She got an immunoglobulin treatment about a month ago.", true, "MMR contains live virus, and recently given immunoglobulin can block the vaccine from working. The child should wait at least 3 months after immunoglobulin before receiving it.")
+  ],
+  tp: "Live vaccine rule: recent immunoglobulin = hold MMR and wait at least 3 months, because the antibodies can neutralize the live vaccine virus.",
+  fw: "Safety — hold a live vaccine after antibody therapy because it can neutralize the vaccine" });
+
+BANK.push({ cat: "Cardiac & Hematology", type: "single",
+  stem: "An adolescent returned to the unit about an hour ago after a cardiac catheterization. The nurse is checking the catheterization site and vitals. Which finding must be reported to the provider right away?",
+  opts: [
+    O("The pulse below the insertion site feels weak at 1+.", false, "A diminished distal pulse is concerning and should be monitored closely, but it is not the most urgent finding listed here."),
+    O("The heart rate is 104 beats per minute.", false, "A rate of 104 in an adolescent shortly after a procedure can reflect anxiety or discomfort and is not, by itself, an emergency."),
+    O("There is fresh bleeding soaking the dressing over the site.", true, "Bleeding at the site after cardiac catheterization signals hemorrhage, which is the priority concern and must be reported to the provider immediately."),
+    O("The adolescent rates the pain as 4 out of 10.", false, "Moderate discomfort after the procedure is expected and is managed with comfort measures and prescribed analgesia; it is not the urgent finding.")
+  ],
+  tp: "Post-cath priority: bleeding at the insertion site = possible hemorrhage. Report it immediately; weak pulses and vitals are watched, but bleeding comes first.",
+  fw: "Urgent vs nonurgent — report bleeding at the catheterization site before expected post-procedure findings" });
+
+BANK.push({ cat: "Procedures & Medications", type: "single",
+  stem: "A child receiving an IV antibiotic suddenly starts breathing with difficulty, and the skin looks flushed and red. Which action should the nurse take first?",
+  opts: [
+    O("Raise the head of the child's bed.", false, "Sitting the child up may help breathing and can be done, but it is not the first move while the offending drug is still infusing."),
+    O("Stop the antibiotic infusion right away.", true, "The first step is to stop the drug from entering the child's body. Discontinuing the infusion limits how much more of the triggering medication the child receives."),
+    O("Take the child's blood pressure.", false, "Assessing vital signs matters and will follow, but assessment comes after stopping the infusion that is causing the reaction."),
+    O("Get ready to give intramuscular epinephrine.", false, "Epinephrine may well be needed for a serious reaction, but the infusion must be stopped first before preparing and giving other treatment.")
+  ],
+  tp: "Reaction while a drug is infusing: STOP the infusion first. Then assess, position, and treat — nothing else matters while the trigger keeps flowing in.",
+  fw: "ABCs — stop the infusion causing the breathing reaction before taking any other action" });
+
+BANK.push({ cat: "Cardiac & Hematology", type: "dropdown",
+  scen: "<b>Exhibit — School-age child, medical history: sickle cell anemia</b><br>Vital signs: Temperature 38.2 C (100.8 F), Heart rate 110/min, Respiratory rate 20/min, Blood pressure 90/60 mm Hg, Oxygen saturation 84% on room air<br>Notes: The child rates pain as 8 on a 0-to-10 scale and has visibly swollen joints.<br>Labs: Hemoglobin 8 g/dL (expected 10 to 15.5), Hematocrit 28% (expected 32% to 44%), RBC count 4.2 million/mm3 (expected 4.0 to 5.5)",
+  stem: "The nurse should plan to first address the child's [[0]], followed by the child's [[1]].",
+  blanks: [
+    { o: [
+      O("oxygen saturation", true, "An oxygen saturation of 84% is well below the expected 95% to 100%. Using an urgent-versus-nonurgent approach, the breathing problem is addressed before anything else."),
+      O("swelling of the joints", false, "Swollen joints are an expected finding during a sickle cell episode and are nonurgent compared with a dangerously low oxygen level."),
+      O("body temperature", false, "A mild temperature elevation is common in children with sickle cell anemia and is nonurgent next to the low oxygen saturation.")
+    ] },
+    { o: [
+      O("anemia", false, "The hemoglobin and hematocrit are low, but this child lives with chronic anemia from sickle cell disease. It is not the next most urgent problem to address."),
+      O("hydration", false, "Dehydration can trigger a vaso-occlusive crisis and fluids will matter, but pain control comes before hydration once oxygenation is being addressed."),
+      O("pain", true, "Pain rated 8 out of 10 is severe and is a hallmark of vaso-occlusive crisis. After oxygenation, relieving this pain is the next priority.")
+    ] }
+  ],
+  tp: "Sickle cell priorities in order: oxygen saturation first (84% is an airway/breathing problem), then the severe crisis pain. Chronic anemia and hydration are addressed after.",
+  fw: "ABCs — address the low oxygen saturation first, followed by the severe crisis pain" });
+
+BANK.push({ cat: "Respiratory", type: "single",
+  stem: "A nurse is teaching the guardian of a preschooler whose family has a strong history of asthma about factors that raise a child's chance of developing the disease. Which factor should the nurse name?",
+  opts: [
+    O("Having celiac disease.", false, "Celiac disease is an autoimmune reaction to gluten affecting the gut. It is not a recognized risk factor for asthma."),
+    O("Having jaundice treated as a newborn.", false, "Newborn hyperbilirubinemia is common and is managed with monitoring or phototherapy; it is not linked to later asthma development."),
+    O("Being born with a low birth weight.", true, "Low birth weight is an established risk factor for developing asthma, in part because the lungs of smaller newborns are less mature."),
+    O("Having diabetes mellitus.", false, "Diabetes is a disorder of glucose regulation. It is not listed among the risk factors for asthma in childhood.")
+  ],
+  tp: "Asthma risk factors include low birth weight and a family history of the disease. When a guardian asks what raises the odds, low birth weight is the answer here.",
+  fw: "Health promotion — identify the established risk factor for developing asthma in childhood" });
+
+BANK.push({ cat: "Musculoskeletal", type: "single",
+  stem: "A nurse is going over home care with the guardian of a child who has juvenile idiopathic arthritis. Which statement by the guardian shows the discharge teaching was understood?",
+  opts: [
+    O("I will rub hydrocortisone cream into the sore joints whenever they hurt.", false, "Topical hydrocortisone is used for skin irritation, not for inflamed arthritic joints. This statement would need correction."),
+    O("I will keep giving opioid pain medicine every day for the next few months.", false, "Long-term daily opioids are not the plan for managing this child's joint pain. Scheduled anti-inflammatory and non-drug measures are used instead."),
+    O("I will make sure she takes a long nap every afternoon so she rests.", false, "Children with arthritis need a balance of activity and rest, and daytime over-resting can worsen stiffness. The taught strategy in this list is night splinting, not long naps."),
+    O("I will put her knee, wrist, and hand splints on when she goes to sleep.", true, "Wearing splints at night holds the joints in good alignment while the child rests, which decreases pain and helps the child sleep more comfortably.")
+  ],
+  tp: "JIA home care: splints on at night while sleeping to rest and align the joints. Daytime care balances movement with rest — stiffness worsens with inactivity.",
+  fw: "Patient teaching — evaluate understanding by the guardian statement that matches JIA home care" });
+
+BANK.push({ cat: "Procedures & Medications", type: "single",
+  stem: "A nurse is about to instill prescribed eye drops for a young child. Which technique should the nurse use?",
+  opts: [
+    O("Press gently on the inner corner of the eye for a full minute after the drops go in.", true, "Pressure over the lacrimal punctum for about 1 minute keeps the medication in the eye and blocks it from draining into the nasolacrimal duct, where it could be absorbed systemically."),
+    O("Wipe any extra medication toward the inner corner of the eye with a cotton ball.", false, "Excess medication should be wiped away from the inner canthus, moving outward. Wiping toward it pushes medication toward the drainage duct."),
+    O("Hold the dropper about 2 inches above the eye so the drop falls straight in.", false, "The dropper should be held much closer, roughly 1 to 2 cm above the eye. Holding it 2 inches up makes aiming poor and risks the dropper touching the eye."),
+    O("Tip the child's head forward and flex the neck while giving the drops.", false, "The head should be tilted back, not flexed forward, so the drops fall into the lower conjunctival sac and stay there.")
+  ],
+  tp: "Eye drops in kids: head back, drop into the lower sac, then press the lacrimal punctum for 1 minute so the drug stays in the eye instead of draining away.",
+  fw: "Medication administration — use the eye-drop technique that keeps the drug in the lower sac" });
+
+BANK.push({ cat: "Cardiac & Hematology", type: "matrix",
+  scen: "<b>Exhibit — Toddler, medical history: hemophilia A</b><br>Nurses' notes: The guardians say the toddler fell while playing at home. Since the fall the toddler has been fussy and crying, and is not moving the left leg as much as usual.<br>Examination: Alert toddler. Extremities warm and dry. Decreased movement of the left leg. Bruising over the front of the left knee, and the left knee is swollen.<br>Vital signs: Temperature 36.9 C (98.4 F), Heart rate 110/min, Respiratory rate 28/min, Oxygen saturation 98% on room air",
+  stem: "For each possible provider prescription, choose whether it is anticipated or contraindicated for this toddler.",
+  cols: ["Anticipated", "Contraindicated"],
+  rows: [
+    { t: "Administer factor VIII", a: 0, r: "Anticipated. This toddler is having an acute bleeding episode after a fall, and factor VIII replaces the missing clotting factor to help stop the bleeding." },
+    { t: "Apply ice packs to the affected joint", a: 0, r: "Anticipated. Cold causes vasoconstriction, which helps slow bleeding into the swollen knee." },
+    { t: "Administer aspirin for pain", a: 1, r: "Contraindicated. Aspirin and NSAIDs interfere with platelet function and can make bleeding worse in a child with hemophilia." },
+    { t: "Perform passive range-of-motion exercises during the first 12 hr after the injury", a: 1, r: "Contraindicated. The joint should be rested and kept still for the first 12 hours; moving it can restart bleeding. Active movement is encouraged only after the bleeding has stopped." },
+    { t: "Elevate the affected joint", a: 0, r: "Anticipated. Raising the injured joint, together with ice, helps decrease bleeding and swelling." }
+  ],
+  tp: "Hemophilia joint bleed — think rest, ice, elevation, and factor VIII. Never aspirin or NSAIDs, and no moving the joint for the first 12 hours.",
+  fw: "Safety — judge each prescription against bleeding risk during a hemophilia joint bleed" });
+
+BANK.push({ cat: "Procedures & Medications", type: "calc",
+  stem: "A nurse is preparing a prescribed oral medication for a child who weighs 20 kg. The order is 0.2 mg/kg by mouth. The pharmacy sends a syrup labeled 2 mg per 5 mL. How many mL should the nurse give? (Round the answer to the nearest whole number. Use a leading zero if it applies. Do not use a trailing zero.)",
+  ans: 10, unit: "mL",
+  tp: "Step 1: dose needed = 0.2 mg/kg x 20 kg = 4 mg. Step 2: use the syrup strength — 4 mg divided by 2 mg, times 5 mL, equals 10 mL. Give 10 mL.",
+  fw: "Dosage calculation — find the weight-based dose first, then convert with the supplied concentration" });
+
+BANK.push({ cat: "Respiratory", type: "single",
+  stem: "A preschooler with croup is being seen in the provider's office. The nurse listens to the parent's update to decide which report is most concerning. Which report places this child at the greatest risk for complications?",
+  opts: [
+    O("He got over the flu a couple of weeks ago.", false, "A recent viral illness is part of the history, but it is not the report that signals the greatest immediate risk for this child."),
+    O("He has not had anything to drink for the past 8 hours.", true, "Refusing all fluids for 8 hours puts a young child with croup at real risk for dehydration and electrolyte imbalance, making this the most concerning report."),
+    O("His voice is hoarse and his temperature is 100.4 F.", false, "Hoarseness and a low-grade fever are expected features of croup and do not, on their own, signal the greatest risk."),
+    O("He coughed on and off all through the night.", false, "Nighttime coughing is characteristic of croup. It is uncomfortable but is not the finding that most threatens this child.")
+  ],
+  tp: "With croup, watch the intake. A child who will not drink for hours is heading toward dehydration — that report outranks the expected hoarseness, low fever, and night cough.",
+  fw: "Urgent vs nonurgent — a child with croup who will not drink is heading toward dehydration and outranks expected findings" });
+
+BANK.push({ cat: "GI & Nutrition", type: "single",
+  stem: "A nurse is helping give a tube feeding through a nasogastric tube to an infant. Which action should the nurse take as part of the feeding routine?",
+  opts: [
+    O("Listen over the infant's upper abdomen to confirm where the tube tip sits.", false, "Auscultating for injected air over the stomach is not a reliable way to verify tube placement and should not be used to confirm it."),
+    O("Heat the formula briefly in the microwave right before the feeding.", false, "Microwaving heats unevenly and can create hot spots that burn the infant. Formula should be at room temperature or warmed evenly in water."),
+    O("Run 30 mL of normal saline through the tube before each feeding.", false, "That is far too much fluid to flush an infant's small tube before a feeding, and normal saline is not the routine flush for this purpose."),
+    O("Keep the infant propped in a semi-upright position for an hour after the feeding.", true, "Holding the infant in semi-Fowler's position, head raised 30 to 45 degrees, for 30 minutes to an hour after the feeding uses gravity to move the feeding along and lowers the chance of it coming back up.")
+  ],
+  tp: "After an NG feeding: semi-Fowler's for up to 1 hour. And remember — listening for air over the stomach does not prove tube placement.",
+  fw: "Aspiration precautions — keep the infant semi-upright after the tube feeding to protect the airway" });
+
+BANK.push({ cat: "GI & Nutrition", type: "single",
+  stem: "A nurse is teaching the parent of a 2-year-old about everyday meals and snacks for a toddler. Which point should the nurse include in the teaching?",
+  opts: [
+    O("One tablespoon of food for each year of age is about one serving.", true, "A handy rule for toddlers: a serving size is roughly 1 tablespoon of food per year of age, so this 2-year-old's serving is about 2 tablespoons."),
+    O("Raw carrot and celery sticks make great finger foods at this age.", false, "Hard, raw vegetable sticks are a choking hazard for a toddler. Finger foods for this age should be soft and cut into small, safe pieces."),
+    O("Aim for about 5 cups of low-fat milk every day.", false, "Five cups is far more milk than a toddler needs. Excess milk fills the child up, crowds out iron-rich foods, and can contribute to anemia."),
+    O("Toddlers can have up to 12 ounces of fruit juice a day.", false, "Twelve ounces is more juice than recommended for a toddler. Juice adds sugar without the fiber of whole fruit and displaces more nutritious foods and drinks.")
+  ],
+  tp: "Toddler servings: 1 tablespoon per year of age. Keep milk and juice modest, and skip hard raw foods that are choking risks.",
+  fw: "Health promotion — teach age-appropriate toddler servings and foods that avoid choking risk" });
+
+BANK.push({ cat: "Maltreatment & Safety", type: "single",
+  stem: "A nurse is examining a school-age child during a clinic visit. Which skin finding should the nurse recognize as a sign of physical abuse?",
+  opts: [
+    O("A large number of untreated cavities in the teeth.", false, "Extensive dental caries point toward physical neglect — care that was not provided — rather than physical abuse."),
+    O("The child appears thin and poorly nourished.", false, "Malnutrition is a manifestation of physical neglect, not of physical abuse itself."),
+    O("Bruises that are in several different stages of healing.", true, "Bruises of different colors and ages mean injuries happened at different times, which is a classic manifestation of repeated physical abuse."),
+    O("The child has had repeated urinary tract infections.", false, "Recurrent urinary tract infections in a child are associated with sexual abuse, not physical abuse.")
+  ],
+  tp: "Sort the maltreatment findings: bruises at various healing stages = physical abuse; caries and malnutrition = neglect; recurrent UTIs = sexual abuse.",
+  fw: "Safety — recognize the skin finding pattern that signals physical abuse" });
+
+BANK.push({ cat: "Maltreatment & Safety", type: "single",
+  stem: "An infant is brought to the pediatric unit because nonaccidental (inflicted) head trauma is suspected. Which finding should the nurse expect with this kind of injury?",
+  opts: [
+    O("Bleeding in the retinas of the eyes.", true, "Shaking an infant can tear small vessels inside the head and eyes, so retinal hemorrhages, along with intracranial bleeding, are an expected finding in inflicted head trauma."),
+    O("A fast heart rate.", false, "Tachycardia is a nonspecific response to many problems and is not a characteristic expected finding of inflicted head trauma."),
+    O("Stiff, rigid muscle tone throughout the body.", false, "Generalized hypertonia is not the expected presentation the nurse watches for in suspected shaking injury."),
+    O("The infant settles down quickly when held.", false, "An infant with this injury is more likely to be irritable and difficult to console, not easily soothed.")
+  ],
+  tp: "Shaken infant = bleeding inside the skull AND retinal hemorrhages. That eye finding is the one these questions are fishing for.",
+  fw: "Focused assessment — expect retinal hemorrhages with inflicted head trauma in an infant" });
+
+BANK.push({ cat: "GI & Nutrition", type: "single",
+  stem: "A nurse is teaching the parent of a school-age child who has lactose intolerance about adjusting the child's diet. Because dairy foods are being removed, which supplement should the nurse expect to recommend adding?",
+  opts: [
+    O("Vitamin E.", false, "Vitamin E comes from vegetable oils, nuts, and seeds, and is not the nutrient lost when dairy leaves the diet."),
+    O("Folic acid.", false, "Folic acid is found in leafy greens and fortified grains. Cutting out dairy does not create a folate gap."),
+    O("Vitamin D.", true, "Removing dairy cuts the child's intake of calcium, certain amino acids, and vitamin D. Supplementing vitamin D, along with calcium, helps make up for what dairy used to provide."),
+    O("Thiamine.", false, "Thiamine comes mainly from whole grains and pork. It is not a nutrient of concern when dairy is eliminated.")
+  ],
+  tp: "No dairy means watching calcium and vitamin D. Lactose intolerance questions usually land on vitamin D supplementation.",
+  fw: "Nutrition — replace the key nutrient lost when dairy foods are removed from the diet" });
+
+BANK.push({ cat: "Immunizations & Infection", type: "single",
+  stem: "The parent of a 3-year-old with eczema asks the clinic nurse whether anything new might help the child's itchy, dry skin. Which response should the nurse give?",
+  opts: [
+    O("Cover the mattress with a plastic cover to protect the bed.", false, "A mattress cover may help with dust control, but it does nothing to add moisture to dry, eczematous skin and is not the helpful suggestion here."),
+    O("Use store-bought wipes to clean him up after each bowel movement.", false, "Commercial wipes often contain fragrances and chemicals that irritate eczema-prone skin. Plain water and gentle cleansing are kinder."),
+    O("Run a humidifier in his bedroom.", true, "A humidifier or vaporizer adds moisture to the room air, which helps keep the child's skin from drying out and can ease eczema symptoms."),
+    O("Let him soak in a bubble bath for 20 minutes every evening.", false, "Bubble baths and long soaks strip natural oils and irritate the skin further. Baths for eczema should be short and without bubbles.")
+  ],
+  tp: "Eczema likes moisture: humidified air and gentle skin care help. Bubble baths, scented wipes, and long soaks dry the skin out and make it worse.",
+  fw: "Patient teaching — choose the eczema measure that adds moisture rather than drying the skin" });
+
+BANK.push({ cat: "Renal & Oncology", type: "multi", grp: "WILMS",
+  scen: "<b>Exhibit — Nurses' Notes 0930:</b> Parents say they felt a firm lump on the right side of their 3-year-old's belly while getting the child dressed. Lately the child seems worn out, is eating less than usual, and says the belly hurts. No vomiting or diarrhea reported.<br><b>Vital Signs 0930:</b> Weight 14 kg, Temperature 38.8° C, Heart rate 138/min, Respiratory rate 28/min, Blood pressure 138/88 mmHg, Oxygen saturation 97% on room air.<br><b>Physical Examination 0930:</b> Pallor noted. Pupils equal and reactive. Lungs clear on both sides. Capillary refill under 2 seconds. Peripheral pulses 2+ in all extremities. A firm, nontender mass is felt in the right upper abdomen; it does not cross the midline. Bowel sounds are present in all quadrants.<br><b>Diagnostic Results 0930:</b> Hemoglobin 9.0 g/dL (9.5 to 14 g/dL), Hematocrit 29% (30% to 40%), WBC 8,400/mm3, Platelet count 340,000/mm3, BUN 19 mg/dL (5 to 18 mg/dL), Creatinine 0.7 mg/dL (0.2 to 0.5 mg/dL). Urinalysis: color red, RBC 5 per high-power field (2 or fewer), protein negative, specific gravity 1.004.",
+  stem: "A nurse is helping care for a newly admitted 3-year-old. Select the 4 findings that the nurse should report to the provider.",
+  opts: [
+    O("Heart rate and rhythm", false, "A heart rate of 138/min can be expected in a febrile, uncomfortable 3-year-old, so on its own it is not one of the four reportable findings here."),
+    O("Blood pressure", true, "138/88 mmHg is far above what is expected for a 3-year-old. Hypertension in this setting can be driven by a kidney tumor and must be reported."),
+    O("Respiratory findings", false, "The lungs are clear bilaterally and the saturation is 97% on room air, so there is no respiratory finding that needs reporting."),
+    O("Hematuria (RBCs in urine)", true, "Red urine with 5 RBCs per high-power field is blood in the urine. Paired with an abdominal mass, this points toward a kidney problem and needs reporting."),
+    O("Hemoglobin level", true, "A hemoglobin of 9.0 g/dL sits below the expected range for this age, indicating anemia that the provider needs to know about."),
+    O("Abdominal mass", true, "A firm, nontender lump that does not cross the midline is the classic presentation of a possible kidney tumor and is a priority to report."),
+    O("Capillary refill", false, "Capillary refill under 2 seconds shows adequate peripheral perfusion, so this is a reassuring finding, not a reportable one."),
+    O("Peripheral pulses", false, "Pulses graded 2+ in all extremities are within the expected range and do not require reporting.")
+  ],
+  tp: "For a toddler with a kidney tumor, report the set: high blood pressure, blood in the urine, a low hemoglobin, and the firm abdominal mass itself.",
+  fw: "Recognize cues — select the findings that should be reported to the provider" });
+
+BANK.push({ cat: "Renal & Oncology", type: "matrix", grp: "WILMS",
+  scen: "<b>Exhibit — Chart (same admission):</b> 3-year-old with a firm, nontender mass in the right upper abdomen that does not cross the midline, found by parents while dressing the child. Temperature 38.8° C, Blood pressure 138/88 mmHg, Hemoglobin 9.0 g/dL, urinalysis shows red urine with RBC 5 per high-power field. Parents report the child is tired and eating less.",
+  stem: "For each finding, click to specify whether it fits acute glomerulonephritis, Wilms tumor, or both conditions.",
+  cols: ["Acute glomerulonephritis only", "Wilms tumor only", "Both"],
+  rows: [
+    { t: "Hematuria", a: 2, r: "Both fit. In glomerulonephritis, inflamed glomeruli become leaky and let red cells pass into the urine. With Wilms tumor, the mass can press on or grow into urinary structures and also cause blood in the urine." },
+    { t: "Decreased appetite", a: 2, r: "Both fit. Feeling ill, inflamed, and metabolically stressed commonly blunts appetite in either condition, and nausea or taste changes from illness or treatment can add to it." },
+    { t: "Firm abdominal lump found while dressing", a: 1, r: "Wilms tumor only. This tumor typically shows up as a firm, nontender, one-sided abdominal mass that stays on its own side of the midline, often first noticed during dressing or bathing. Glomerulonephritis does not produce a mass." },
+    { t: "Elevated blood pressure", a: 2, r: "Both fit. In glomerulonephritis, a falling filtration rate leads to extra fluid volume, which raises pressure. With Wilms tumor, the mass can trigger extra renin release, which also raises pressure." }
+  ],
+  tp: "Blood in the urine, poor appetite, and high blood pressure occur in BOTH conditions — the one-sided firm mass is the finding that separates Wilms tumor from glomerulonephritis.",
+  fw: "Compare and contrast — sort each finding to acute glomerulonephritis, Wilms tumor, or both" });
+
+BANK.push({ cat: "Renal & Oncology", type: "dropdown", grp: "WILMS",
+  scen: "<b>Exhibit — Vital Signs 0930:</b> Temperature 38.8° C, Heart rate 138/min, Respiratory rate 28/min, Blood pressure 138/88 mmHg, Oxygen saturation 97% on room air. <b>Notes:</b> 3-year-old admitted with a firm right-sided abdominal mass; the child says the belly hurts, looks pale, capillary refill is under 2 seconds, pulses are 2+, and the lungs sound clear.",
+  stem: "Complete the following sentence by using the lists of options. The nurse should first address the child's [[0]], followed by the child's [[1]].",
+  blanks: [
+    { o: [
+      O("temperature", true, "A temperature of 38.8° C is a fever that needs addressing first in a child heading into a tumor workup, where infection and a rising temperature can complicate assessment and planned procedures."),
+      O("oral mucosa", false, "Nothing in the chart describes a mouth problem at admission, so the oral mucosa is not a priority here."),
+      O("respiratory rate", false, "The respiratory rate is in line with a febrile, uncomfortable preschooler, the lungs are clear, and the saturation is 97%, so breathing is not the first concern."),
+      O("skin turgor", false, "There are no charted signs of dehydration, so skin turgor does not outrank the fever.")
+    ] },
+    { o: [
+      O("abdominal pain", true, "The child reports that the belly hurts, and pain tied to an abdominal mass is the next thing to address once the fever is being managed."),
+      O("capillary refill", false, "Capillary refill under 2 seconds is reassuring and needs no intervention."),
+      O("peripheral pulses", false, "Pulses of 2+ throughout are an expected finding, so they are not the second priority."),
+      O("lung sounds", false, "The lungs are clear on both sides, so lung sounds require no action at this point.")
+    ] }
+  ],
+  tp: "In this case set, sequence matters: deal with the fever first, then the abdominal pain — the circulation and lung findings charted here are all reassuring.",
+  fw: "Urgent vs nonurgent — address the fever first, then the abdominal pain, while reassuring findings wait" });
+
+BANK.push({ cat: "Renal & Oncology", type: "dropdown", grp: "WILMS",
+  scen: "<b>Exhibit — Progress Note:</b> Imaging and laboratory work support a kidney tumor in the admitted 3-year-old, and surgery is being planned. The child will need intravenous therapy as part of the workup and treatment plan.",
+  stem: "Complete the following sentence by using the lists of options. The nurse should anticipate a provider prescription for [[0]] because the child needs [[1]].",
+  blanks: [
+    { o: [
+      O("IV access", true, "A child preparing for surgery and tumor treatment needs a working IV line so therapy can begin without delay."),
+      O("an indwelling urinary catheter", false, "A urinary catheter is not the anticipated first prescription here; nothing in the plan calls for continuous bladder drainage."),
+      O("a nasogastric tube", false, "There is no order-driven need for gastric drainage or tube feeding in this child's plan."),
+      O("a chest tube", false, "A chest tube drains the pleural space, and this child has no pleural problem described.")
+    ] },
+    { o: [
+      O("administration of fluids and medications", true, "IV access is placed so the child can receive fluids and medicines reliably, including around the time of surgery."),
+      O("hourly urine output monitoring", false, "Urine output is followed in this child, but hourly catheter-based monitoring is not the reason IV access is anticipated."),
+      O("decompression of the stomach", false, "Gastric decompression is what a nasogastric tube provides, and it is not part of this child's plan."),
+      O("drainage of pleural fluid", false, "Pleural drainage is the job of a chest tube, and no pleural fluid collection is described.")
+    ] }
+  ],
+  tp: "Anticipate IV access when a child is headed for surgery and IV treatment — match the device to its purpose: catheter drains the bladder, NG tube drains the stomach, chest tube drains the chest.",
+  fw: "Nursing process — anticipate IV access because the child needs fluids and medications around surgery" });
+
+BANK.push({ cat: "Renal & Oncology", type: "multi", grp: "WILMS",
+  scen: "<b>Exhibit — Clinic Visit, 3 Weeks After Surgery:</b> The toddler had a right nephrectomy for Wilms tumor and is now in the outpatient clinic for chemotherapy. The child has nausea and vomiting, a poor appetite, and sores inside the mouth. Weight is now 12.5 kg, down from 14 kg at admission. <b>Labs today:</b> Hemoglobin 8.2 g/dL, WBC 3,800/mm3 (low), Platelet count 128,000/mm3 (low).",
+  stem: "A nurse in the outpatient clinic is helping care for this toddler. Which of the following actions should the nurse take? Select all that apply.",
+  opts: [
+    O("Encourage drinking fluids through a straw.", true, "Sipping through a straw can make drinking easier and more comfortable for a child whose mouth is sore from chemotherapy."),
+    O("Report the platelet count to the provider.", true, "A platelet count of 128,000/mm3 is low during chemotherapy, which raises bleeding risk, so the provider needs to hear about it."),
+    O("Offer the toddler oral nutritional supplements.", true, "The child has lost weight, is eating poorly, and feels nauseated, so calorie- and protein-rich supplements help protect nutrition."),
+    O("Provide oral hygiene with lemon-glycerin swabs.", false, "Lemon-glycerin swabs dry out and irritate the lining of the mouth, which makes chemotherapy mouth sores worse instead of better."),
+    O("Obtain the toddler's temperature rectally.", false, "During chemotherapy, rectal temperatures are avoided because they can injure the rectal lining and open a path for bleeding or infection.")
+  ],
+  tp: "Chemo care for this toddler: straw for sore-mouth drinking, report low platelets, push nutrition — and keep lemon-glycerin swabs and rectal thermometers away.",
+  fw: "Safety — protect mouth care, nutrition and bleeding risk during chemotherapy and avoid rectal procedures" });
+
+BANK.push({ cat: "Renal & Oncology", type: "single", grp: "WILMS",
+  scen: "<b>Exhibit — Clinic Teaching Visit:</b> Three weeks after a right nephrectomy for Wilms tumor, the toddler is receiving chemotherapy. The child has mouth sores, nausea, and a low platelet count. The nurse is reviewing home care for chemotherapy side effects with the parents.",
+  stem: "The nurse is reinforcing teaching about the adverse effects of chemotherapy with the toddler's parents. Which of the following statements by a parent indicates an understanding of the teaching?",
+  opts: [
+    O("I won't push my child to eat normally while the mouth sores hurt.", true, "Pressuring a child with painful mouth sores to eat as usual backfires. Small, soft, tolerated foods and patience protect intake while the sores heal."),
+    O("If my child feels feverish, I can use a rectal suppository to bring it down.", false, "Rectal suppositories are avoided during chemotherapy because they can tear the rectal lining in a child whose counts are low."),
+    O("Giving cranberry juice every day will keep hemorrhagic cystitis from happening.", false, "Hemorrhagic cystitis comes from chemical irritation of the bladder lining by chemotherapy drugs; cranberry juice does not prevent it."),
+    O("Seeing pinpoint bruises on the arms is normal, so I don't need to call about it.", false, "Pinpoint bruises (petechiae) can signal a low platelet count and bleeding risk during chemotherapy, so they should be reported, not expected.")
+  ],
+  tp: "Understanding sounds like this: do not force eating through mouth sores, avoid anything rectal, and report petechiae — cranberry juice does not prevent hemorrhagic cystitis.",
+  fw: "Patient teaching — evaluate understanding by the parent statement that matches safe chemotherapy home care" });
+
+BANK.push({ cat: "Growth, Development & Sleep", type: "matrix",
+  scen: "<b>Exhibit — Nurses' Notes, 1 Month Ago, 0900:</b> A parent brings a preschool-age child in because of troubled sleep. Some nights the child bolts upright in the first part of the night, screams, thrashes, and has also been found walking around asleep; during these spells the child cannot be settled and remembers nothing the next morning. Other nights the child wakes up fully, is frightened, can describe a scary dream in detail, and wants a parent close until calm again.",
+  stem: "For each data collection finding, click to specify whether the finding is consistent with nightmares or sleep terrors.",
+  cols: ["Nightmares", "Sleep terrors"],
+  rows: [
+    { t: "Recalls a frightening dream in the morning", a: 0, r: "Nightmares. A child who has a nightmare wakes from the dream and can usually describe what was frightening, including the next day." },
+    { t: "Screams and thrashes in the first hours of sleep", a: 1, r: "Sleep terrors. These episodes erupt out of deep sleep early in the night, with screaming, thrashing, and signs of intense fear." },
+    { t: "Cannot be comforted during the episode", a: 1, r: "Sleep terrors. During a terror the child is not truly awake, does not recognize the parent, and cannot be consoled until the episode passes on its own." },
+    { t: "Wakes fully and seeks a parent's comfort", a: 0, r: "Nightmares. After a nightmare the child is awake and alert, looks for a parent, and settles with reassurance." }
+  ],
+  tp: "Dream recall + wakes and settles = nightmare. Early-night screaming, thrashing, no comforting, no memory = sleep terror.",
+  fw: "Compare and contrast — distinguish nightmares from sleep terrors by timing, consolability and recall" });
+
+BANK.push({ cat: "GI & Nutrition", type: "single",
+  stem: "A nurse is reinforcing teaching about stool specimen collection with the parent of an infant who is being tested for intestinal parasites. Which of the following statements by the parent indicates an understanding of the teaching?",
+  opts: [
+    O("I'll keep a urine collection bag on my baby until I get the stool sample.", true, "Placing a urine collection bag first keeps urine from mixing into the stool specimen, which protects the accuracy of the parasite testing."),
+    O("I'll leave the stool sample at room temperature until our next visit.", false, "A stool specimen should go to the laboratory promptly or be refrigerated; sitting out at room temperature changes the sample."),
+    O("I'll put all the stool samples from the next three days into one container.", false, "Pooling several days of stool into a single container describes a timed fecal fat collection, not parasite testing."),
+    O("I'll stick a piece of clear tape near my baby's anus at bedtime.", false, "The tape test is used to check for pinworms; it is not how a stool specimen for parasites is collected.")
+  ],
+  tp: "Bag the urine first so it cannot contaminate the stool sample — and keep the tape test (pinworms) and the 3-day pooled collection (fecal fat) separate in your mind.",
+  fw: "Patient teaching — keep urine out of the stool sample by bagging the urine first" });
+
+BANK.push({ cat: "Growth, Development & Sleep", type: "single",
+  stem: "A nurse is collecting data from an infant at a 12-month well-child visit. At birth this infant weighed 3.4 kg and measured 51 cm long. Which of the following findings should the nurse expect at this visit?",
+  opts: [
+    O("The infant is about 76 cm long.", true, "Length grows by roughly half again over the first year, so a baby born at 51 cm is expected to measure about 76 cm at 12 months."),
+    O("The infant weighs 6.2 kg.", false, "Birth weight should about triple by 12 months. At 6.2 kg this infant would not even have doubled the 3.4 kg birth weight."),
+    O("The infant weighs 14 kg.", false, "Tripling a 3.4 kg birth weight gives roughly 10 kg; 14 kg is well above the expected 12-month weight."),
+    O("The infant is 102 cm long.", false, "102 cm would mean the birth length had doubled in a year. Length increases by about 50%, not 100%, in the first year.")
+  ],
+  tp: "First-year anchors: birth weight triples and birth length grows by about 50% by 12 months.",
+  fw: "Growth and development — birth length should increase by about half by the 12-month visit" });
+
+BANK.push({ cat: "Neuro & Fluids", type: "single",
+  stem: "A nurse is preparing to assist a provider with a lumbar puncture for a school-age child. Which of the following actions is the nurse's priority?",
+  opts: [
+    O("Maintaining the child's position during the procedure", true, "The greatest danger during a lumbar puncture is injury to the spinal nerves or major vessels if the child moves, so holding the correct position steady is the priority action."),
+    O("Providing reassurance to the child before the procedure", false, "Reassurance helps lower anxiety and is worth doing, but it does not protect against the main safety risk of the procedure."),
+    O("Labeling the collected specimens correctly", false, "Accurate labeling matters so the right tests get run, but it comes after keeping the child safely positioned."),
+    O("Monitoring the child's vital signs throughout", false, "Vital signs are monitored and are important, but they are secondary to preventing movement-related injury during the puncture.")
+  ],
+  tp: "Lumbar puncture priority = position. A still, correctly held child is what prevents injury to spinal nerves and vessels.",
+  fw: "Safety — maintaining the child's position during a lumbar puncture prevents injury during the procedure" });
+
+BANK.push({ cat: "Respiratory", type: "multi",
+  scen: "<b>Exhibit — Nurses' Notes:</b> A 9-month-old is admitted with moderate laryngotracheobronchitis (croup), drinking poorly and having only a few wet diapers. <b>Admission vitals:</b> Temperature 38.6° C, Heart rate 182/min, Respiratory rate 74/min. After treatment, the nurse reassesses the infant and documents the note used in the options below.",
+  stem: "Select the 4 findings in the reassessment note that show the infant's condition is improving.",
+  opts: [
+    O("Audible inspiratory stridor at rest", false, "Stridor that can be heard at rest signals ongoing upper airway narrowing, not improvement."),
+    O("Sleeping calmly in a parent's arms", true, "Restlessness and irritability can signal low oxygen in an infant with croup, so sleeping peacefully points to a child who is more comfortable and better oxygenated."),
+    O("Oxygen saturation 96% on cool-mist oxygen", true, "A saturation of 96% shows oxygenation has come up, which is a clear sign the infant is improving."),
+    O("Moderate suprasternal retractions and nasal flaring", false, "Retractions and flaring show the infant is still working hard to breathe, so this finding argues against improvement."),
+    O("Arouses easily and cries when put in the crib", false, "Being easily aroused and upset when separated fits ongoing distress rather than recovery."),
+    O("Occasional barky cough with a hoarse cry", false, "A barky cough and hoarse cry are the usual sounds of croup itself; by themselves they do not show the condition is getting better."),
+    O("Breath sounds present and equal in both lung bases", true, "Hearing breath sounds equally in both bases means air is moving better through the lungs than before."),
+    O("Voided 34 mL since arrival", true, "Voiding after arriving with poor intake and few wet diapers shows hydration and kidney perfusion are improving.")
+  ],
+  tp: "Improvement in croup looks like: calm sleep, saturation up, air moving equally in the bases, and urine coming again — stridor at rest and retractions mean the work is not done.",
+  fw: "Evaluate outcomes — select the reassessment findings that show the infant's condition is improving" });
+
+BANK.push({ cat: "Growth, Development & Sleep", type: "single",
+  stem: "A nurse is helping plan a community health fair focused on routine screening for school-age children. Which of the following screenings should the nurse include?",
+  opts: [
+    O("Hearing screening", true, "School-age children at risk for hearing loss should be screened, because unheard lessons and speech problems follow when hearing loss is missed; finding it early protects learning."),
+    O("STI screening", false, "Sexually transmitted infection screening is not a routine, essential screening for the school-age group as a whole."),
+    O("Bone density testing", false, "Bone density testing is not routinely done in school-age children, whose bones are still growing."),
+    O("Blood glucose screening", false, "Blood glucose screening looks for diabetes risk and is not a routine screening offered to all school-age children.")
+  ],
+  tp: "For school-age screening, think senses that drive learning — hearing (and vision) screening belongs on the list; STI, bone density, and routine glucose screening do not.",
+  fw: "Health promotion — include hearing screening for school-age children because it affects learning" });
+
+BANK.push({ cat: "Immunizations & Infection", type: "single",
+  stem: "A nurse on a pediatric unit is caring for four children. Which of the following children requires contact precautions?",
+  opts: [
+    O("A child who has impetigo", true, "Impetigo spreads by direct contact with the skin lesions and drainage, so gowns and gloves under contact precautions are required."),
+    O("A child who has Haemophilus influenzae type B (Hib)", false, "Hib spreads through large-particle droplets, so it calls for droplet precautions rather than contact precautions."),
+    O("A child who has measles", false, "Measles travels through the air over distance and time, so it requires airborne precautions, which go beyond contact precautions."),
+    O("A child who has human immunodeficiency virus (HIV)", false, "HIV is managed with standard precautions; no extra transmission-based precaution category is added for it.")
+  ],
+  tp: "Match the precaution to the route: impetigo = contact, Hib = droplet, measles = airborne, HIV = standard.",
+  fw: "Infection control — match contact precautions to the condition and its transmission route" });
+
+BANK.push({ cat: "Neuro & Fluids", type: "single",
+  stem: "A nurse is monitoring the intake and output of a 4-year-old who has been admitted for dehydration. Which of the following findings should the nurse report to the provider immediately?",
+  opts: [
+    O("Urine output of 0.8 mL/kg/hr", true, "Expected urine output for a child is at least 1 mL/kg/hr. Falling to 0.8 mL/kg/hr suggests the kidneys are under-perfused from dehydration and needs immediate reporting."),
+    O("Temperature of 38.2° C", false, "This temperature is above the expected range and worth following, but it is not the finding that demands an immediate report in a dehydrated child."),
+    O("PO intake of 100 mL in 8 hr", false, "Low intake matters over time and should be tracked, but clear fluid intake of this amount in 8 hr is not by itself the emergency finding here."),
+    O("Two liquid stools in 8 hr", false, "Ongoing stool losses should be monitored and replaced, but two liquid stools in 8 hr is not the immediate-report finding.")
+  ],
+  tp: "Urine output is the dehydration alarm: below 1 mL/kg/hr in a child means report it now.",
+  fw: "Urgent vs nonurgent — report urine output below the expected range as a dehydration warning" });
+
+BANK.push({ cat: "Renal & Oncology", type: "single",
+  stem: "A nurse is contributing to the plan of care for a school-age child who has acute poststreptococcal glomerulonephritis (APSGN). Which of the following interventions should the nurse include in the plan?",
+  opts: [
+    O("Restrict the child's sodium intake.", true, "Limiting sodium helps control fluid retention and blood pressure in a child who has APSGN with hypertension or edema."),
+    O("Place the child on strict bed rest.", false, "Strict bed rest is not required; a child with mild hypertension from APSGN can be up and moving without harm."),
+    O("Weigh the child every other day.", false, "Weight is the daily fluid-balance check in APSGN; weighing only every other day can miss fluid gains."),
+    O("Monitor the child's blood pressure every 12 hr.", false, "Blood pressure in APSGN is checked much more often — about every 4 to 6 hr — because hypertension can change quickly.")
+  ],
+  tp: "APSGN care bundle: restrict sodium, weigh DAILY, check blood pressure every 4 to 6 hours — bed rest is not on the list.",
+  fw: "Nursing process — contribute the sodium restriction intervention to the APSGN plan of care" });
+
+BANK.push({ cat: "Musculoskeletal", type: "multi",
+  stem: "A nurse is caring for a school-age child who is in balanced suspension traction. For which of the following complications should the nurse monitor the child? Select all that apply.",
+  opts: [
+    O("Impaired skin integrity", true, "A child who cannot move freely in traction is at risk for pressure and skin breakdown, so the skin must be watched closely."),
+    O("Positive Babinski sign", false, "A Babinski response tests the corticospinal tract; it is a neurologic check, not a complication that traction puts this child at risk for."),
+    O("Edema", true, "Limited mobility and the injured, suspended limb make swelling more likely, so the nurse monitors for edema."),
+    O("Tingling", true, "Tingling or pins-and-needles can be an early warning of compartment syndrome, where rising pressure threatens the limb's nerves and circulation."),
+    O("Sluggish capillary refill", true, "Slow capillary refill points to impaired circulation in the limb, another concern with compartment syndrome in a child in traction.")
+  ],
+  tp: "Traction watch list: skin breakdown, swelling, tingling, and slow capillary refill — tingling plus sluggish refill should make you think compartment syndrome.",
+  fw: "Safety — monitor traction for skin, swelling and circulation complications" });
+
+BANK.push({ cat: "Respiratory", type: "single",
+  stem: "A nurse is reinforcing teaching with a child who is newly diagnosed with asthma about using a peak expiratory flow meter. Which of the following statements by the child indicates an understanding of the teaching?",
+  opts: [
+    O("I will record the highest of my three readings.", true, "The best of the three blows is the one recorded, because it shows the maximum airflow the child can produce."),
+    O("I will add up my three readings and record the average.", false, "Averaging drags the number down and hides the child's true best effort; the highest reading is the one used."),
+    O("I will sit in a chair while I do the test.", false, "The test is done standing up so the lungs can expand fully and the measurement is accurate."),
+    O("I will use it only on days when I feel short of breath.", false, "Peak flow monitoring is done on a daily basis so trends and early drops are caught, not only during symptoms.")
+  ],
+  tp: "Peak flow rules: stand up, blow three times, write down the HIGHEST number, and do it daily — not just when symptoms hit.",
+  fw: "Patient teaching — evaluate understanding of peak flow technique and recording the highest reading" });
+
+BANK.push({ cat: "Respiratory", type: "single",
+  stem: "A nurse in a pediatric clinic is reinforcing medication teaching for an adolescent who has asthma and uses both a rescue inhaler and a daily inhaled corticosteroid. Which of the following statements by the adolescent indicates an understanding of the teaching?",
+  opts: [
+    O("I will rinse my mouth after the corticosteroid inhaler.", true, "Rinsing after an inhaled corticosteroid washes leftover medicine out of the mouth and helps prevent oral candidiasis (thrush)."),
+    O("I will take the rescue inhaler once daily on a schedule.", false, "A rescue inhaler is a short-acting bronchodilator meant for acute symptoms or before exercise, not a fixed daily dose."),
+    O("I will take an extra corticosteroid dose right before sports.", false, "The corticosteroid inhaler is a long-term controller; it does not open airways quickly enough to protect against exercise symptoms."),
+    O("I will take two quick breaths when I use the spacer.", false, "With a spacer the technique is one slow, deep breath per puff, not two quick breaths.")
+  ],
+  tp: "Rescue = fast and as needed; controller steroid = daily and rinse afterward so thrush does not move in.",
+  fw: "Patient teaching — evaluate understanding that the corticosteroid inhaler requires mouth rinsing after use" });
+
+BANK.push({ cat: "Immunizations & Infection", type: "dropdown",
+  scen: "<b>Exhibit — Vital Signs 0715:</b> Temperature 38.3° C, Heart rate 126/min, Respiratory rate 26/min, Oxygen saturation 97% on room air. <b>Physical Examination 0715:</b> The guardians say the preschooler has been unusually tired, with a sore throat and fever; the neck glands feel enlarged. <b>Diagnostic Results 0900:</b> Mononucleosis spot test: Positive (expected: negative).",
+  stem: "Complete the following sentence by using the lists of options. The nurse should identify the preschooler is at risk for developing [[0]] as evidenced by [[1]].",
+  blanks: [
+    { o: [
+      O("splenomegaly", true, "Infectious mononucleosis commonly enlarges the spleen, and an enlarged spleen is fragile — this is the complication the nurse should flag."),
+      O("rheumatic fever", false, "Rheumatic fever follows an untreated group A streptococcal infection, not the viral illness this child's test identifies."),
+      O("pneumonia", false, "Pneumonia is a lung infection; the chart gives no lung findings that would make it the risk this item is after."),
+      O("Reye syndrome", false, "Reye syndrome is linked to aspirin use during viral illness in children, which is not what this case describes.")
+    ] },
+    { o: [
+      O("the positive mononucleosis spot test result", true, "A positive mono spot test confirms infectious mononucleosis, and that diagnosis is what puts this child at risk for an enlarged spleen."),
+      O("the point of maximal impulse on the chest", false, "The point of maximal impulse is a cardiac landmark; it provides no evidence about this child's infection or spleen."),
+      O("the lung sounds heard on examination", false, "Lung sounds speak to the respiratory system and do not supply the evidence for this risk."),
+      O("the bowel sounds heard on examination", false, "Bowel sounds reflect gastrointestinal activity and are not the evidence behind this child's risk.")
+    ] }
+  ],
+  tp: "Positive mono spot test = infectious mononucleosis = watch the spleen. An enlarged spleen can rupture, so rough play and contact sports get restricted.",
+  fw: "Analyze cues — link the positive mononucleosis test result to the risk of splenomegaly" });
+
+BANK.push({ cat: "Procedures & Medications", type: "single",
+  stem: "A nurse is caring for a 5-year-old who is 24 hr postoperative following a tonsillectomy. Which of the following findings should the nurse report to the provider?",
+  opts: [
+    O("Frequent clearing of the throat", true, "Repeated throat clearing after a tonsillectomy can mean blood is trickling and being swallowed or cleared — an early sign of postoperative bleeding that must be reported."),
+    O("Cream-colored membrane on the tonsillar bed", false, "A pale, cream-colored coating over the tonsillar bed is an expected part of healing after a tonsillectomy."),
+    O("Throat pain rated 5 on the FACES scale", false, "Moderate throat pain in the first day after a tonsillectomy is expected and is managed with pain control, not reported as a complication."),
+    O("Occasional ear pain", false, "Ear pain is common after a tonsillectomy because the throat and ear share nerve pathways, so it is referred pain rather than a complication.")
+  ],
+  tp: "After tonsillectomy, frequent throat clearing (or frequent swallowing) is the bleeding clue to report — membrane, moderate pain, and ear ache are expected.",
+  fw: "Urgent vs nonurgent — report frequent throat clearing after tonsillectomy as a sign of bleeding" });
+
+BANK.push({ cat: "Respiratory", type: "single",
+  stem: "A 9-year-old with cystic fibrosis is admitted to the pediatric unit with a worsening cough, thick secretions, and a respiratory infection. The nurse is adding interventions to the care plan for this admission. Which intervention should the nurse include?",
+  opts: [
+    O("Plan meals that are high in protein and high in calories each day.", true, "Children with cystic fibrosis lose nutrients through poor absorption and burn extra energy breathing, so a high-protein, high-calorie diet helps them maintain weight and fight infection."),
+    O("Give the bronchodilator right after each airway clearance session.", false, "The bronchodilator is given before airway clearance, not after, because opening the airways first makes the clearance treatments work better."),
+    O("Place the child in airborne precautions for the entire admission.", false, "Airborne precautions are not the choice here; a child with cystic fibrosis who is admitted is placed in contact precautions to limit spread of organisms."),
+    O("Schedule airway clearance treatments right before each meal.", false, "Airway clearance should not be done immediately before meals, because the coughing and vibration can cause nausea, discomfort, and vomiting.")
+  ],
+  tp: "Cystic fibrosis care: bronchodilator BEFORE airway clearance, contact precautions, clearance away from meals, and a high-protein, high-calorie diet.",
+  fw: "Nutrition — plan high-protein, high-calorie meals for a child with cystic fibrosis" });
+
+BANK.push({ cat: "Maltreatment & Safety", type: "single",
+  stem: "During an assessment on the pediatric unit, a nurse notices an adolescent has bruising in different stages of healing and becomes quiet when a parent answers questions for them. The findings suggest possible physical maltreatment. Which action should the nurse take?",
+  opts: [
+    O("Use mostly closed-ended questions so the interview stays brief.", false, "Closed-ended questions shut down disclosure. Open-ended questions let the adolescent describe events in their own words and give fuller information."),
+    O("Report the suspected abuse to the proper authorities promptly.", true, "Nurses are mandatory reporters. When findings suggest maltreatment, reporting to the designated agency is required and is the step that triggers protection for the adolescent."),
+    O("Gather the history with the parent sitting at the bedside.", false, "The adolescent and the parent should be interviewed separately. A possible perpetrator at the bedside can silence or change what the adolescent reports."),
+    O("Arrange family therapy with the parent suspected of harm.", false, "Joint therapy is not the immediate action and would only be considered after the person who caused harm has had individual treatment and everyone agrees it is safe.")
+  ],
+  tp: "Suspected maltreatment: interview the child and parent separately with open-ended questions, and report — reporting is mandatory, not optional.",
+  fw: "Safety — report suspected maltreatment to the proper authorities promptly" });
+
+BANK.push({ cat: "Endocrine & Labs", type: "multi",
+  stem: "A nurse reviews the chart of a 16-year-old who has never had a menstrual period and is being evaluated for primary amenorrhea. Which findings in the history should the nurse identify as risk factors for this condition? Select all that apply.",
+  opts: [
+    O("A history of an underactive thyroid gland", true, "Thyroid and other endocrine disorders can interrupt the hormone signals needed for menstruation, so hypothyroidism is a recognized risk factor for primary amenorrhea."),
+    O("A body mass index in the obese range", false, "Obesity by itself is not the flagged risk here. Very low body weight from conditions such as anorexia nervosa, or strenuous exercise, is what raises the risk."),
+    O("Regular use of cannabis over the past year", true, "Cannabis is one of several substances, along with some medications, alcohol, opioids, and cocaine, that can contribute to primary amenorrhea."),
+    O("Daily use of oral contraceptive pills", true, "Oral contraceptives change the normal estrogen and progesterone cycle, and that hormonal effect is a risk factor for primary amenorrhea."),
+    O("A long period of significant emotional stress", true, "Ongoing emotional stress can suppress hypothalamic signaling, which in turn can prevent the cycle that leads to menstruation.")
+  ],
+  tp: "Primary amenorrhea risk factors: endocrine disorders, cannabis and certain substances, oral contraceptives, and emotional stress — the weight-related risk is LOW body weight, not obesity.",
+  fw: "Recognize cues — select the history findings that are risk factors for primary amenorrhea" });
+
+BANK.push({ cat: "GI & Nutrition", type: "single",
+  stem: "A nurse is teaching the guardian of a 7-year-old who was recently diagnosed with celiac disease about foods the child can eat at home. Which food should the nurse recommend including in the diet?",
+  opts: [
+    O("Graham crackers for an afternoon snack", false, "Graham crackers are made with wheat flour, which contains gluten, so they must be avoided in celiac disease."),
+    O("Whole wheat bread for sandwiches", false, "Wheat is a gluten grain. Treatment of celiac disease is built on avoiding wheat, rye, barley, and oats."),
+    O("White rice as a side dish at dinner", true, "White rice is naturally gluten-free, like corn, potatoes, eggs, fruits, vegetables, and fresh meats, so it is a safe choice for a child with celiac disease."),
+    O("French fries from a shared restaurant fryer", false, "Fries cooked in shared oil can pick up gluten from breaded foods through cross-contact, and prepared fries may contain gluten coatings, so they are not a safe recommendation.")
+  ],
+  tp: "Celiac disease: avoid wheat, rye, barley, and oats. Safe staples include rice, corn, potatoes, eggs, fruit, vegetables, and plain fresh meats.",
+  fw: "Nutrition — choose a gluten-free food that is safe for a child with celiac disease" });
+
+BANK.push({ cat: "Cardiac & Hematology", type: "single",
+  stem: "A nurse is monitoring a school-age child who has heart failure and is taking digoxin. During the morning assessment, which finding should the nurse report to the provider?",
+  opts: [
+    O("Peripheral pulses palpated at 2+ bilaterally", false, "Pulses of 2+ are an expected finding in a school-age child. Weak or thready pulses would be the concerning finding to report."),
+    O("Respiratory rate counted at 24 per minute", false, "A rate of 24 per minute falls within the expected range for a school-age child, so this value alone does not need to be reported."),
+    O("Heart rate measured at 90 beats per minute", false, "A heart rate of 90 per minute is within the expected range for a school-age child and is not, by itself, a reportable finding."),
+    O("Pitting edema graded +2 in both lower legs", true, "New or worsening +2 edema signals fluid building up from systemic congestion. It suggests the current treatment is not controlling the heart failure and should be reported.")
+  ],
+  tp: "In heart failure, increasing edema means fluid excess and ineffective treatment — report it. Normal school-age vitals and 2+ pulses are expected findings.",
+  fw: "Urgent vs nonurgent — report increasing edema as fluid excess in a child with heart failure" });
+
+BANK.push({ cat: "Maltreatment & Safety", type: "single",
+  stem: "At a well-child visit, a parent tells the nurse they worry their toddler could one day swallow too much acetaminophen and asks what they should do first if that happens. Which response by the nurse is appropriate?",
+  opts: [
+    O("You should call the Poison Control Center for guidance.", true, "Poison Control gives immediate, substance-specific directions for an accidental overdose, so calling them is the appropriate first response for a parent at home."),
+    O("You should lay your child flat on their back to rest.", false, "Lying flat on the back raises the risk of aspiration if vomiting occurs. A side-lying position is safer while waiting for guidance."),
+    O("You should have your child drink 4 ounces of milk.", false, "Giving milk is a measure associated with swallowing a corrosive substance, not the response for an acetaminophen overdose."),
+    O("You should give your child a dose of syrup of ipecac.", false, "Ipecac is no longer recommended for routine home treatment of poisoning, because it can cause harm and delays proper care.")
+  ],
+  tp: "Accidental poisoning at home: call Poison Control first. No ipecac, and keep the child side-lying if vomiting is a risk.",
+  fw: "Safety — call Poison Control first for guidance after a possible accidental ingestion" });
+
+BANK.push({ cat: "Neuro & Fluids", type: "single",
+  stem: "A nurse is caring for a child admitted for observation after a head injury from a fall. Which finding from the assessment should the nurse report to the provider immediately?",
+  opts: [
+    O("The child complains that bright lights bother their eyes.", false, "Sensitivity to light is an expected finding after a head injury because of raised intracranial pressure. It is managed by controlling the environment, and another finding here is more urgent."),
+    O("The child has had two episodes of vomiting since arrival.", false, "Vomiting is an expected effect of increased intracranial pressure after a minor head injury. The nurse monitors hydration, but another finding takes immediate priority."),
+    O("The child seems irritable when answering questions.", false, "Irritability commonly follows a minor head injury and is linked to increased intracranial pressure. It should be monitored, but it is not the immediate report."),
+    O("Clear nasal drainage tests positive for glucose.", true, "Nasal fluid that tests positive for glucose points to a cerebrospinal fluid leak, which can occur with a basilar skull fracture. Using an urgent versus nonurgent approach, this is reported immediately.")
+  ],
+  tp: "Glucose-positive nasal drainage after head trauma equals a likely CSF leak — report immediately. Photophobia, vomiting, and irritability are expected with raised ICP.",
+  fw: "Urgent vs nonurgent — report glucose-positive nasal drainage as a likely cerebrospinal fluid leak" });
+
+BANK.push({ cat: "Respiratory", type: "single",
+  stem: "A nurse helps plan care for an infant with respiratory syncytial virus whose respiratory rate is 75 per minute, with nasal flaring noted. Which intervention should the nurse recommend for this infant?",
+  opts: [
+    O("Start contact precautions along with droplet precautions.", true, "RSV spreads through contact with contaminated secretions and droplets, and the virus can live on surfaces for hours, so contact plus droplet precautions are used."),
+    O("Offer the infant clear liquids by mouth at regular intervals.", false, "At a rate of 75 per minute the infant cannot safely coordinate sucking, swallowing, and breathing and will likely be kept NPO, because tachypnea raises the aspiration risk."),
+    O("Perform chest percussion and postural drainage each shift.", false, "Chest percussion and postural drainage are not recommended for an infant with RSV and do not help this viral infection."),
+    O("Give an oral antibiotic to treat the underlying infection.", false, "RSV is a virus, so antibiotics do not treat it. Care is supportive, focused on oxygenation, hydration status, and precautions.")
+  ],
+  tp: "RSV: contact plus droplet precautions. A rate of 75 means NPO for aspiration risk, and no antibiotics or chest percussion for a viral illness.",
+  fw: "Infection control — start contact precautions along with droplet precautions for RSV" });
+
+BANK.push({ cat: "Cardiac & Hematology", type: "single",
+  stem: "A nurse reviews laboratory results for an adolescent who has sickle cell anemia and is seen for a routine follow-up visit. Which laboratory finding should the nurse expect for this client?",
+  opts: [
+    O("A urine specific gravity above the expected range", false, "The opposite is expected. In sickle cell anemia the kidneys lose the ability to concentrate urine well, so specific gravity tends to run low, not high."),
+    O("A hemoglobin level below the expected range", true, "Sickled red blood cells are destroyed early, producing a chronic anemia. A decreased hemoglobin is therefore an expected finding in sickle cell anemia."),
+    O("A cortisol level above the expected range", false, "An increased cortisol level points toward conditions such as hyperthyroidism or Cushing syndrome, not toward sickle cell anemia."),
+    O("A calcitonin level above the expected range", false, "Calcitonin rises with certain thyroid conditions such as thyroid cancer. It is not an expected laboratory change in sickle cell anemia.")
+  ],
+  tp: "Sickle cell anemia runs a chronically LOW hemoglobin from early red cell destruction, and the urine is typically dilute because the kidneys cannot concentrate it.",
+  fw: "Data interpretation — expect a chronically low hemoglobin level in sickle cell anemia" });
+
+BANK.push({ cat: "Musculoskeletal", type: "single",
+  stem: "A nurse is caring for a child recovering from a fractured tibia who is in Buck traction in a hospital bed. Which action should the nurse take to keep the traction working correctly?",
+  opts: [
+    O("Make sure the traction weights hang freely at all times.", true, "Traction only works when the weights hang freely and provide steady pull. Weights resting on the floor or bed frame stop the traction force."),
+    O("Inspect the pin site every 8 hours for signs of infection.", false, "Buck traction is skin traction applied with straps or a boot, so there are no pins and no pin sites to inspect."),
+    O("Use the palms of both hands when handling the traction boot.", false, "Handling with flat palms applies to a damp plaster cast so fingertips do not dent it. That technique is not needed for a traction boot."),
+    O("Allow the child to change positions in bed frequently.", false, "A child in Buck traction is kept centered in the bed, generally supine, so the line of pull stays aligned. Frequent position changes disrupt it.")
+  ],
+  tp: "Buck traction is SKIN traction: no pins, weights hang free, child stays centered and supine with a steady line of pull.",
+  fw: "Safety — keep the traction weights hanging freely to maintain a steady line of pull" });
+
+BANK.push({ cat: "Neuro & Fluids", type: "single",
+  stem: "A 3-year-old is admitted after three days of frequent vomiting and watery diarrhea at home. The nurse completes an assessment to determine whether the child is dehydrated. Which finding should indicate to the nurse that dehydration is present?",
+  opts: [
+    O("Urine specific gravity measured at 1.003", false, "A specific gravity of 1.003 is below the expected range and shows dilute urine, which points to good hydration. Dehydration makes urine concentrated and raises the value."),
+    O("The parent reports the child seems less thirsty", false, "Thirst increases with dehydration as the body tries to replace lost fluid. Decreased thirst does not fit a dehydrated child."),
+    O("Heart rate measured at 90 beats per minute", false, "A rate of 90 per minute is within the normal range for a 3-year-old. With dehydration the heart rate climbs as the body compensates for lost volume."),
+    O("The tissue around the eyes appears sunken", true, "Sunken eyes are a classic sign of dehydration. As fluid is lost, the body pulls water from soft tissues, including the tissue around the eyes, to protect blood volume.")
+  ],
+  tp: "Dehydration signs: sunken eyes, increased thirst, tachycardia, and concentrated urine with a HIGH specific gravity — a value of 1.003 is dilute.",
+  fw: "Focused assessment — identify the sunken appearance around the eyes as a sign of dehydration" });
+
+BANK.push({ cat: "Musculoskeletal", type: "single",
+  stem: "A nurse is adding interventions to the care plan for a school-age child who is in Buck traction for a lower leg problem. Which intervention should the nurse include in the plan?",
+  opts: [
+    O("Keep the affected leg in an extended position in bed.", true, "The leg is kept extended while in Buck traction. That position protects the extremity from further injury and helps prevent painful muscle spasms."),
+    O("Take the weights off whenever the bed linens are changed.", false, "The weights stay in place even during linen changes. Removing them lets muscle spasms occur and causes the child unnecessary discomfort."),
+    O("Check and monitor the halo device every 4 hours.", false, "A halo device belongs to cervical traction for the neck. Buck traction treats lower extremity problems and uses straps or a boot on the leg."),
+    O("Provide pin care at the insertion sites as prescribed.", false, "Pin care is part of skeletal traction, where pins are placed in bone. Buck traction is skin traction, so there are no insertion sites to clean.")
+  ],
+  tp: "Buck traction plan: leg extended, weights stay ON, no pins — it is skin traction. Halo devices and pin care belong to other traction types.",
+  fw: "Nursing process — include keeping the affected leg extended in the Buck traction care plan" });
+
+BANK.push({ cat: "Respiratory", type: "single",
+  stem: "An adolescent with asthma has a new prescription for a dry powder inhaler and asks the nurse how to use it correctly at home. Which instruction should the nurse include in the teaching?",
+  opts: [
+    O("Shake the inhaler well right before each dose.", false, "Shaking is a step for a metered-dose inhaler. A dry powder inhaler is not shaken before use."),
+    O("Breathe in deeply and rapidly after loading the dose.", true, "With a dry powder inhaler, the dose is loaded first, the lips are sealed around the mouthpiece, and a quick, deep inhalation pulls the powder into the lungs."),
+    O("Hold your breath for 3 to 4 seconds before exhaling.", false, "The breath should be held for about 10 seconds after inhaling, so the medication can settle deeply in the lung tissue. Three to four seconds is too short."),
+    O("Bite down on the device and breathe in through your nose.", false, "The mouthpiece goes between the lips, not the teeth, and the breath is taken in through the mouth, not the nose.")
+  ],
+  tp: "Dry powder inhaler: load the dose, seal the lips, inhale quickly and deeply through the mouth, then hold the breath about 10 seconds. No shaking — that is for a metered-dose inhaler.",
+  fw: "Medication administration — teach a rapid, deep inhalation after loading the dry powder inhaler" });
+
+BANK.push({ cat: "GI & Nutrition", type: "multi",
+  scen: "Nurses Notes — One week ago: A 14-month-old was brought in for months of on-and-off trouble passing stool. Bowel sounds were hypoactive. The provider suggested an over-the-counter stool softener and advised fluids plus more fruits and vegetables. Today: The toddler looks tired and listless. The parent reports thin, ribbon-like stools that smell very foul. Bowel sounds remain hypoactive. The abdomen looks swollen, and the examiner feels a firm mass of stool on palpation. Vitals today are near the expected range.",
+  stem: "Select the 5 findings in today's note that require follow-up.",
+  opts: [
+    O("Toddler came in with a parent today", false, "Arriving with a parent is an ordinary part of the visit and gives no information about the bowel problem, so it does not require follow-up."),
+    O("Toddler appears lethargic", true, "Lethargy is a change from the alert state noted a week ago and signals that the worsening bowel problem is affecting the toddler overall, so it needs follow-up."),
+    O("Ribbon-like, foul-smelling stools since the last visit", true, "Thin, ribbon-like stools suggest stool squeezing past a narrowed or blocked segment, and the foul smell adds concern. This change since the last visit requires follow-up."),
+    O("Heart sounds present with no murmur heard", false, "Hearing normal heart sounds without a murmur is an expected finding and does not relate to the worsening constipation picture."),
+    O("Breathing unlabored with clear breath sounds", false, "Easy breathing with clear lung sounds is an expected finding. Nothing in it points to the bowel condition worsening."),
+    O("Hypoactive bowel sounds", true, "Slow bowel sounds in a child whose constipation is getting worse point to poor movement through the intestine and require follow-up."),
+    O("Abdomen distended", true, "A swollen abdomen in this toddler reflects stool and gas building up behind a blockage and is a finding that requires follow-up."),
+    O("Palpable fecal mass on examination", true, "Feeling a firm mass of retained stool confirms significant buildup in the intestine and, with the other findings, requires follow-up."),
+    O("Temperature 37.3 degrees C axillary", false, "This temperature sits within the expected range for a toddler and does not add concern to today's presentation."),
+    O("Oxygen saturation 98 percent on room air", false, "An oxygen saturation of 98 percent on room air is an expected value and does not require follow-up.")
+  ],
+  tp: "Lethargy, ribbon-like foul stools, hypoactive bowel sounds, a distended abdomen, and a palpable fecal mass mean constipation has worsened — this toddler needs further evaluation for suspected Hirschsprung disease.",
+  fw: "Recognize cues — select today's findings that require follow-up for the worsening bowel problem" });
+
+BANK.push({ cat: "Maltreatment & Safety", type: "single",
+  stem: "A nurse teaches the parents of a toddler about keeping the home safe. Which statement by the parents shows they understood the teaching?",
+  opts: [
+    O("We will move our child to a toddler bed once they are 2 feet tall.", false, "A toddler should stay in a crib until reaching about 89 cm (35 in) tall. Moving to a toddler bed at 2 feet is too early and raises the fall risk."),
+    O("We will keep our child inside between 1500 and 1700 each day.", false, "The strongest sun rays occur between 1000 and 1400, so that is the window to avoid direct sun. The stated afternoon hours miss the peak time."),
+    O("We will buy a toy storage box that has a lightweight lid.", true, "A lightweight lid is the safe choice. Toddlers can suffocate in toy boxes or be injured when a heavy, hinged lid falls on the head or neck."),
+    O("We will offer peanuts as a healthy snack between meals.", false, "Peanuts and other small, hard foods are an aspiration risk for toddlers and should not be offered as snacks at this age.")
+  ],
+  tp: "Toddler safety: crib until about 35 in (89 cm), avoid direct sun 1000-1400, lightweight toy box lids only, and no peanuts or hard foods that can be aspirated.",
+  fw: "Safety — evaluate parent understanding by the home safety choice that prevents toddler injury" });
+
+BANK.push({ cat: "Procedures & Medications", type: "calc",
+  stem: "A nurse prepares a liquid medication for a toddler who weighs 16 kg. The prescription is 2 mg/kg/dose by mouth. The pharmacy supplies the medication as 20 mg in 5 mL. How many mL should the nurse give for one dose? (Round the answer to the nearest whole number. Use a leading zero if it applies. Do not use a trailing zero.)",
+  ans: 8, unit: "mL",
+  tp: "Step 1: Dose needed: 2 mg/kg x 16 kg = 32 mg. Step 2: Set up the ratio: 20 mg / 5 mL = 32 mg / X mL. Step 3: X = (32 x 5) / 20 = 160 / 20 = 8 mL.",
+  fw: "Dosage calculation — calculate the weight-based dose, then convert with the supplied concentration" });
+
+BANK.push({ cat: "Neuro & Fluids", type: "single",
+  stem: "A preschooler admitted with repeated vomiting and diarrhea now has an irregular pulse and complains of weak, achy muscles during the morning assessment. Based on these findings, which laboratory value should the nurse expect to be decreased?",
+  opts: [
+    O("Hematocrit level on the complete blood count", false, "With fluid loss, the blood becomes more concentrated, so hematocrit rises rather than falls. A decreased hematocrit would not fit this picture."),
+    O("Blood urea nitrogen level from the chemistry panel", false, "Reduced kidney perfusion during dehydration causes urea to build up, so BUN increases. It would not be expected to decrease here."),
+    O("Serum potassium level on the electrolyte panel", true, "Vomiting and diarrhea drain potassium from the GI tract. Low potassium produces exactly these signs — muscle weakness and an irregular pulse — so a decreased potassium is expected."),
+    O("Urine specific gravity on the urinalysis", false, "When the body conserves water during dehydration, the urine becomes concentrated and the specific gravity increases, not decreases.")
+  ],
+  tp: "Vomiting plus diarrhea equals GI potassium loss. Weak muscles and an irregular pulse are hypokalemia signs — expect potassium DOWN while Hct, BUN, and urine specific gravity go UP.",
+  fw: "Data interpretation — check serum potassium when GI losses cause weak muscles and an irregular pulse" });
+
+BANK.push({ cat: "Procedures & Medications", type: "single",
+  stem: "A nurse is preparing to give an intramuscular injection of 1 mL of medication to a 12-month-old infant in the clinic. Which action should the nurse take when giving this injection?",
+  opts: [
+    O("Choose a 1.5-inch needle to reach the muscle safely.", false, "A 1.5-inch needle is too long for an infant and could injure deeper structures. Infant IM needles are about 5/8 to 1 inch long."),
+    O("Insert the needle into the muscle at a 90-degree angle.", true, "A 90-degree angle carries the needle through the skin and subcutaneous tissue into the muscle, which is how an IM injection is delivered safely and effectively."),
+    O("Divide the dose into two smaller injections to give.", false, "One mL is the maximum volume for a single injection in an older infant, so it can be given at once. Splitting it only adds an extra painful stick."),
+    O("Inject the medication into the deltoid muscle of the arm.", false, "The deltoid is not used for infants because the muscle is too small. The vastus lateralis of the thigh is the recommended infant IM site.")
+  ],
+  tp: "Infant IM injections: vastus lateralis site, needle about 5/8 to 1 inch, inserted at 90 degrees, and up to 1 mL in a single injection.",
+  fw: "Medication administration — insert the IM needle at a 90-degree angle for an infant injection" });
+
+BANK.push({ cat: "Maltreatment & Safety", type: "single",
+  stem: "A nurse is preparing a teaching session for new caregivers about lowering the risk of sudden unexpected infant death during sleep. Which action should the nurse include in the teaching?",
+  opts: [
+    O("Let the infant nap on a beanbag for comfort.", false, "Soft sleep surfaces such as beanbags, waterbeds, and pillows increase the risk of sudden unexpected infant death. Infants sleep on a firm surface."),
+    O("Choose a crib with slats spaced 3 inches apart.", false, "Crib slats should be no more than 2.375 inches apart. Wider spacing lets an infant slip their head between the bars and suffocate."),
+    O("Place the infant on their back for every sleep.", true, "Sleeping in the supine position has greatly reduced sudden unexpected infant death, so back sleeping is the position caregivers are taught for naps and nighttime."),
+    O("Avoid offering a pacifier when putting the infant to bed.", false, "The teaching is the opposite: offering a pacifier at bedtime and naptime has been shown to lower the risk, so caregivers should be encouraged to use one.")
+  ],
+  tp: "Safe sleep: back to sleep on a firm surface, crib slats no wider than 2.375 inches, nothing soft in the sleep area, and offer a pacifier at sleep times.",
+  fw: "Safety — place the infant on the back for every sleep to lower the risk of sudden infant death" });
+
+BANK.push({ cat: "Growth, Development & Sleep", type: "single",
+  stem: "At a pediatric clinic visit, a nurse evaluates the growth and development of a child who just turned 2 years old. Which finding should the nurse identify and report as a deviation from expected milestones for this age?",
+  opts: [
+    O("The child follows simple one-step instructions.", false, "Following simple instructions is an expected skill for a 2-year-old, so this finding is documented as normal development."),
+    O("The child opens doors by turning the doorknob.", false, "Turning a doorknob to open a door is an expected behavioral skill at 2 years of age and does not need to be reported."),
+    O("The child stacks blocks into a tower of six.", false, "Building a tower of about six blocks is an expected fine motor skill for a 2-year-old, so this is a normal finding."),
+    O("The child walks while holding onto furniture.", true, "Children are expected to walk independently by about 15 months of age. A 2-year-old who still walks only by holding furniture is behind and should be reported for further evaluation.")
+  ],
+  tp: "Independent walking is expected by 15 months. A 2-year-old cruising on furniture is a developmental deviation — following instructions, turning doorknobs, and stacking six blocks are all expected at 2 years.",
+  fw: "Growth and development — report a 2-year-old who still walks only by holding furniture as a deviation" });
+
+
+/* ============ ENGINE (ES5) ============ */
+var Q = [];
+var S = { screen: "start", mode: "practice", shuf: true, cur: 0, resp: [], touched: [], checked: [], flag: [], review: false, onlyMissed: false };
+
+function $(id) { return document.getElementById(id); }
+function shuffle(a) { var i, j, t; for (i = a.length - 1; i > 0; i--) { j = Math.floor(Math.random() * (i + 1)); t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function copy(o) { return JSON.parse(JSON.stringify(o)); }
+function letter(i) { return String.fromCharCode(65 + i); }
+
+function build() {
+  var units = [], gmap = {}, i, k, q, flat = [];
+  for (i = 0; i < BANK.length; i++) {
+    q = copy(BANK[i]);
+    if (q.grp) {
+      if (!gmap[q.grp]) { gmap[q.grp] = []; units.push(gmap[q.grp]); }
+      gmap[q.grp].push(q);
+    } else { units.push([q]); }
+  }
+  if (S.shuf) { shuffle(units); }
+  for (i = 0; i < units.length; i++) { for (k = 0; k < units[i].length; k++) { flat.push(units[i][k]); } }
+  Q = flat;
+  S.resp = []; S.touched = []; S.checked = []; S.flag = [];
+  for (i = 0; i < Q.length; i++) {
+    q = Q[i];
+    S.touched.push(false); S.checked.push(false); S.flag.push(false);
+    if (q.type === "single") { shuffle(q.opts); S.resp.push(-1); }
+    else if (q.type === "multi") { shuffle(q.opts); S.resp.push(falseArr(q.opts.length)); }
+    else if (q.type === "order") {
+      var n = q.items.length, p = [], t, tries = 0, same;
+      for (k = 0; k < n; k++) { p.push(k); }
+      if (S.shuf) {
+        do { shuffle(p); same = true; for (k = 0; k < n; k++) { if (p[k] !== k) { same = false; } } tries++; } while (same && tries < 20);
+      } else { p.reverse(); }
+      S.resp.push(p);
+    }
+    else if (q.type === "calc") { S.resp.push(""); }
+    else if (q.type === "dropdown") {
+      var d = [];
+      for (k = 0; k < q.blanks.length; k++) { shuffle(q.blanks[k].o); d.push(-1); }
+      S.resp.push(d);
+    }
+    else { var m = []; for (k = 0; k < q.rows.length; k++) { m.push(-1); } S.resp.push(m); }
+  }
+}
+function falseArr(n) { var a = [], i; for (i = 0; i < n; i++) { a.push(false); } return a; }
+
+function isAnswered(i) {
+  var q = Q[i], r = S.resp[i], k;
+  if (q.type === "single") { return r >= 0; }
+  if (q.type === "calc") { return r !== "" && r !== null && r !== undefined; }
+  if (q.type === "multi") { for (k = 0; k < r.length; k++) { if (r[k]) { return true; } } return false; }
+  if (q.type === "order") { return S.touched[i]; }
+  for (k = 0; k < r.length; k++) { if (r[k] < 0) { return false; } }
+  return true;
+}
+function score(i) {
+  var q = Q[i], r = S.resp[i], k, s = 0, tot = 0, hit = 0, wr = 0;
+  if (q.type === "single") { return (r >= 0 && q.opts[r].c) ? 1 : 0; }
+  if (q.type === "calc") { var v = parseFloat(r); return (!isNaN(v) && Math.abs(v - q.ans) < 0.051) ? 1 : 0; }
+  if (q.type === "multi") {
+    for (k = 0; k < q.opts.length; k++) { if (q.opts[k].c) { tot++; } if (r[k]) { if (q.opts[k].c) { hit++; } else { wr++; } } }
+    return Math.max(0, (hit - wr) / tot);
+  }
+  if (q.type === "order") { for (k = 0; k < r.length; k++) { if (r[k] === k) { s++; } } return s / r.length; }
+  if (q.type === "dropdown") { for (k = 0; k < q.blanks.length; k++) { if (r[k] >= 0 && q.blanks[k].o[r[k]].c) { s++; } } return s / q.blanks.length; }
+  for (k = 0; k < q.rows.length; k++) { if (r[k] === q.rows[k].a) { s++; } }
+  return s / q.rows.length;
+}
+function isLocked() { return S.review || (S.mode === "practice" && S.checked[S.cur]); }
+function showFb() { return S.review || (S.mode === "practice" && S.checked[S.cur]); }
+
+/* ---------- screens ---------- */
+function renderStart() {
+  var counts = {}, i, k, h = "", kt = {};
+  for (i = 0; i < CATS.length; i++) { counts[CATS[i]] = 0; }
+  for (i = 0; i < BANK.length; i++) {
+    counts[BANK[i].cat]++;
+    if (BANK[i].kt) { for (k = 0; k < BANK[i].kt.length; k++) { kt[BANK[i].kt[k]] = (kt[BANK[i].kt[k]] || 0) + 1; } }
+  }
+  h += '<div class="wrap"><div class="card">';
+  h += '<h1>Unproctored Peds A</h1>';
+  h += '<div class="sub">Brutal mode | Original remake — original questions on the same topics as the ATI screenshots Darlene sent. Not ATI questions, not the actual exam | ' + BANK.length + ' questions</div>';
+  h += '<h2>Question blueprint</h2><table class="bp"><tr><th>Content area</th><th>Questions</th></tr>';
+  for (i = 0; i < CATS.length; i++) { h += '<tr><td>' + CATS[i] + '</td><td>' + counts[CATS[i]] + '</td></tr>'; }
+  h += '<tr><td><b>Total</b></td><td><b>' + BANK.length + '</b></td></tr></table>';
+  h += '<div class="small" style="margin-top:6px"><b>Item formats:</b> single best answer, select all that apply, ordering, dropdown sentences, and matching tables. Select-all, ordering, dropdown, and matching items earn partial credit.</div>';
+  h += '<h2>Mode</h2>';
+  h += '<label class="modebox"><input type="radio" name="mode" value="practice" checked> <b>Practice mode</b><br><span class="small">Check each answer and see rationales right away.</span></label>';
+  h += '<label class="modebox"><input type="radio" name="mode" value="exam"> <b>Exam mode</b><br><span class="small">No feedback until you finish. Full review afterward.</span></label>';
+  h += '<label class="modebox"><input type="checkbox" id="shf" checked> <b>Shuffle</b> question order and answer choices<br><span class="small">Case-study questions stay together. Answer choices always shuffle, even when question shuffle is off.</span></label>';
+  h += '<button class="btn" onclick="startTest()">Start test</button>';
+  h += '</div></div>';
+  $("app").innerHTML = h;
+  window.scrollTo(0, 0);
+}
+
+function startTest() {
+  var ms = document.getElementsByName("mode"), i;
+  for (i = 0; i < ms.length; i++) { if (ms[i].checked) { S.mode = ms[i].value; } }
+  S.shuf = $("shf").checked;
+  build();
+  S.cur = 0; S.review = false; S.onlyMissed = false; S.screen = "quiz";
+  renderShell();
+  renderQ();
+}
+
+function renderShell() {
+  var h = '<div class="top"><div class="pb"><div class="pf" id="pf"></div></div><div id="pt"></div></div>';
+  h += '<div class="wrap"><div id="qarea"></div><div class="card"><div class="small" style="margin-bottom:6px">Question navigator</div><div class="nav" id="nav"></div></div></div>';
+  h += '<div class="bot" id="bot"></div>';
+  $("app").innerHTML = h;
+}
+
+function answeredCount() { var c = 0, i; for (i = 0; i < Q.length; i++) { if (isAnswered(i)) { c++; } } return c; }
+function flagCount() { var c = 0, i; for (i = 0; i < Q.length; i++) { if (S.flag[i]) { c++; } } return c; }
+
+function updateBars() {
+  var a = answeredCount(), n = Q.length, i, h = "", cls, pts = 0, cnt = 0, tot = 0;
+  $("pf").style.width = Math.round(a / n * 100) + "%";
+  $("pt").innerHTML = (S.review ? "Review mode" : (S.mode === "practice" ? "Practice mode" : "Exam mode")) + " | Question " + (S.cur + 1) + " of " + n + " | Answered " + a + " of " + n;
+  for (i = 0; i < n; i++) {
+    cls = "";
+    if (S.review) { var sc = score(i); cls = sc === 1 ? "ok" : (sc > 0 ? "part" : "bad"); }
+    else if (isAnswered(i)) { cls = "ans"; }
+    if (S.flag[i]) { cls += " fl"; }
+    if (i === S.cur) { cls += " cur"; }
+    h += '<button class="' + cls + '" onclick="goTo(' + i + ')">' + (i + 1) + '</button>';
+  }
+  $("nav").innerHTML = h;
+  var b = "";
+  if (S.review) {
+    for (i = 0; i < n; i++) { tot += score(i); }
+    b = 'Final score: ' + tot.toFixed(1) + ' / ' + n + ' (' + Math.round(tot / n * 100) + '%) &nbsp; <button class="btn ghost" style="padding:6px 12px;font-size:13px;margin:0" onclick="renderResult()">Results</button>';
+  } else if (S.mode === "practice") {
+    for (i = 0; i < n; i++) { if (S.checked[i]) { pts += score(i); cnt++; } }
+    b = cnt ? ('Running score: ' + pts.toFixed(1) + ' / ' + cnt + ' (' + Math.round(pts / cnt * 100) + '%) | Flagged ' + flagCount()) : ('Checked 0 | Flagged ' + flagCount());
+  } else {
+    b = 'Answered ' + a + ' of ' + n + ' | Flagged ' + flagCount();
+  }
+  $("bot").innerHTML = b;
+}
+
+function typeText(t) {
+  if (t === "single") { return "Select the best answer."; }
+  if (t === "multi") { return "Select all that apply."; }
+  if (t === "order") { return "Arrange the items in the correct order using the arrows."; }
+  if (t === "dropdown") { return "Choose the best option for each blank."; }
+  if (t === "calc") { return "Calculate the dose and enter the number."; }
+  return "Choose the best match for each item.";
+}
+
+function renderQ() {
+  var i = S.cur, q = Q[i], r = S.resp[i], fb = showFb(), lock = isLocked(), h = "", k, o, cls;
+  h += '<div class="card"><div class="qh"><span class="qn">Question ' + (i + 1) + ' of ' + Q.length + '</span><span class="chip">' + q.cat + '</span>';
+  h += '<button class="flag' + (S.flag[i] ? ' on' : '') + '" onclick="toggleFlag()">' + (S.flag[i] ? 'Flagged' : 'Flag') + '</button></div>';
+  if (q.scen) { h += '<div class="scen">' + q.scen + '</div>'; }
+  h += '<div class="qt">' + typeText(q.type) + '</div>';
+
+  if (q.type === "single") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < q.opts.length; k++) {
+      o = q.opts[k]; cls = "opt" + (r === k ? " sel" : "");
+      if (fb) { if (o.c) { cls += " good"; } else if (r === k) { cls += " bad"; } }
+      h += '<div class="' + cls + '" onclick="pickS(' + k + ')"><span class="lt">' + letter(k) + '</span><span class="ot">' + o.t;
+      if (fb) { h += '<span class="rat">' + (o.c ? 'Correct. ' : (r === k ? 'Your answer. ' : '')) + o.r + '</span>'; }
+      h += '</span></div>';
+    }
+  } else if (q.type === "multi") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < q.opts.length; k++) {
+      o = q.opts[k]; cls = "opt" + (r[k] ? " sel" : "");
+      if (fb) { if (o.c && r[k]) { cls += " good"; } else if (o.c && !r[k]) { cls += " miss"; } else if (!o.c && r[k]) { cls += " bad"; } }
+      h += '<div class="' + cls + '" onclick="pickM(' + k + ')"><span class="lt">' + (r[k] ? '&#10003;' : letter(k)) + '</span><span class="ot">' + o.t;
+      if (fb) { h += '<span class="rat">' + (o.c ? (r[k] ? 'Correct. ' : 'Missed - this is correct. ') : (r[k] ? 'Incorrect choice. ' : 'Not correct. ')) + o.r + '</span>'; }
+      h += '</span></div>';
+    }
+  } else if (q.type === "order") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < r.length; k++) {
+      cls = "oi"; if (fb) { cls += (r[k] === k ? " good" : " bad"); }
+      h += '<div class="' + cls + '"><span class="num">' + (k + 1) + '</span><span class="ot">' + q.items[r[k]].t + '</span>';
+      if (!lock) { h += '<button onclick="mv(' + k + ',-1)">&#9650;</button><button onclick="mv(' + k + ',1)">&#9660;</button>'; }
+      h += '</div>';
+    }
+    if (fb) {
+      h += '<div class="small" style="margin:8px 0 4px"><b>Correct order:</b></div>';
+      for (k = 0; k < q.items.length; k++) { h += '<div class="fbx">' + (k + 1) + '. ' + q.items[k].t + ' - ' + q.items[k].r + '</div>'; }
+    }
+  } else if (q.type === "dropdown") {
+    var st = q.stem, b, sel, j, bo;
+    for (b = 0; b < q.blanks.length; b++) {
+      cls = ""; if (fb) { cls = (r[b] >= 0 && q.blanks[b].o[r[b]].c) ? "good" : "bad"; }
+      sel = '<select class="' + cls + '"' + (lock ? ' disabled' : '') + ' onchange="pickD(' + b + ',this.value)"><option value="-1">Select...</option>';
+      for (j = 0; j < q.blanks[b].o.length; j++) { sel += '<option value="' + j + '"' + (r[b] === j ? ' selected' : '') + '>' + q.blanks[b].o[j].t + '</option>'; }
+      sel += '</select>';
+      st = st.replace('[[' + b + ']]', sel);
+    }
+    h += '<div class="ddstem">' + st + '</div>';
+    if (fb) {
+      for (b = 0; b < q.blanks.length; b++) {
+        h += '<div class="small" style="margin-top:6px"><b>Blank ' + (b + 1) + '</b></div>';
+        for (j = 0; j < q.blanks[b].o.length; j++) {
+          bo = q.blanks[b].o[j];
+          h += '<div class="fbx">' + (bo.c ? 'Correct: ' : (r[b] === j ? 'Your choice: ' : '')) + bo.t + ' - ' + bo.r + '</div>';
+        }
+      }
+    }
+  } else if (q.type === "calc") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    h += '<div><input class="calcinput" type="number" step="any" inputmode="decimal" value="' + (r === "" || r === null ? "" : r) + '"' + (lock ? ' disabled' : '') + ' oninput="pickC(this.value)"> <span style="font-size:16px">' + q.unit + '</span></div>';
+    if (fb) { h += '<div class="fbx" style="margin-top:8px">Correct answer: ' + q.ans + ' ' + q.unit + '</div>'; }
+  } else {
+    h += '<div class="stem">' + q.stem + '</div><div class="leg">';
+    for (k = 0; k < q.cols.length; k++) { h += '<div><b>' + letter(k) + '.</b> ' + q.cols[k] + '</div>'; }
+    h += '</div>';
+    for (k = 0; k < q.rows.length; k++) {
+      cls = "mrow"; if (fb) { cls += (r[k] === q.rows[k].a ? " good" : " bad"); }
+      h += '<div class="' + cls + '"><span class="mt">' + q.rows[k].t + '</span><select' + (lock ? ' disabled' : '') + ' onchange="pickX(' + k + ',this.value)"><option value="-1">Select</option>';
+      for (j = 0; j < q.cols.length; j++) { h += '<option value="' + j + '"' + (r[k] === j ? ' selected' : '') + '>' + letter(j) + '</option>'; }
+      h += '</select></div>';
+      if (fb) { h += '<div class="fbx">Answer: ' + letter(q.rows[k].a) + ' - ' + q.rows[k].r + '</div>'; }
+    }
+  }
+
+  if (fb) {
+    var sc = score(i);
+    h += '<div class="res ' + (sc === 1 ? 'ok' : (sc > 0 ? 'part' : 'no')) + '">' + (sc === 1 ? 'Correct' : (sc > 0 ? 'Partial credit' : 'Incorrect')) + ' - ' + sc.toFixed(2) + ' / 1</div>';
+    h += '<div class="tp"><b>Teaching point:</b> ' + q.tp + '</div>';
+    h += '<div class="fw"><b>Priority framework:</b> ' + q.fw + '</div>';
+  }
+
+  h += '<div>';
+  h += '<button class="btn ghost" onclick="step(-1)">Back</button>';
+  if (!S.review && S.mode === "practice" && !S.checked[i]) { h += '<button class="btn alt" onclick="checkAns()">Check answer</button>'; }
+  if (!S.review && i === Q.length - 1) { h += '<button class="btn" onclick="finish()">Finish and score</button>'; }
+  else { h += '<button class="btn" onclick="step(1)">Next</button>'; }
+  h += '</div></div>';
+  $("qarea").innerHTML = h;
+  updateBars();
+}
+
+/* ---------- interactions ---------- */
+function pickC(v) { if (isLocked()) { return; } S.resp[S.cur] = v; updateBars(); }
+function pickS(k) { if (isLocked()) { return; } S.resp[S.cur] = k; renderQ(); }
+function pickM(k) { if (isLocked()) { return; } S.resp[S.cur][k] = !S.resp[S.cur][k]; renderQ(); }
+function pickD(b, v) { if (isLocked()) { return; } S.resp[S.cur][b] = parseInt(v, 10); renderQ(); }
+function pickX(rw, v) { if (isLocked()) { return; } S.resp[S.cur][rw] = parseInt(v, 10); renderQ(); }
+function mv(pos, d) {
+  var r = S.resp[S.cur], t, np = pos + d;
+  if (isLocked() || np < 0 || np >= r.length) { return; }
+  t = r[pos]; r[pos] = r[np]; r[np] = t; S.touched[S.cur] = true; renderQ();
+}
+function toggleFlag() { S.flag[S.cur] = !S.flag[S.cur]; renderQ(); }
+function checkAns() {
+  var i = S.cur;
+  if (Q[i].type === "order") { S.touched[i] = true; }
+  if (!isAnswered(i)) { alert("Select or complete your answer first."); return; }
+  S.checked[i] = true; renderQ();
+}
+function goTo(i) { S.cur = i; renderQ(); window.scrollTo(0, 0); }
+function step(d) {
+  var n = S.cur + d;
+  while (n >= 0 && n < Q.length && S.review && S.onlyMissed && score(n) === 1) { n += d; }
+  if (n < 0 || n >= Q.length) { return; }
+  S.cur = n; renderQ(); window.scrollTo(0, 0);
+}
+function finish() {
+  var un = Q.length - answeredCount();
+  if (un > 0 && !confirm(un + " question(s) are unanswered. Finish anyway?")) { return; }
+  renderResult();
+}
+
+function renderResult() {
+  var i, tot = 0, n = Q.length, cat = {}, h = "", c, fullyCorrect = 0;
+  S.screen = "result"; S.review = false;
+  for (i = 0; i < CATS.length; i++) { cat[CATS[i]] = { p: 0, n: 0 }; }
+  for (i = 0; i < n; i++) { var sc = score(i); tot += sc; cat[Q[i].cat].p += sc; cat[Q[i].cat].n++; if (sc === 1) { fullyCorrect++; } }
+  h += '<div class="wrap"><div class="card"><h1>Results</h1>';
+  h += '<div class="big">' + Math.round(tot / n * 100) + '%</div>';
+  h += '<div class="sub">' + tot.toFixed(1) + ' of ' + n + ' points (partial credit included) | ' + fullyCorrect + ' fully correct</div>';
+  h += '<h2>By content area</h2>';
+  for (i = 0; i < CATS.length; i++) {
+    c = cat[CATS[i]];
+    h += '<div class="small">' + CATS[i] + ': ' + c.p.toFixed(1) + ' / ' + c.n + ' (' + Math.round(c.p / c.n * 100) + '%)</div><div class="cb"><div style="width:' + Math.round(c.p / c.n * 100) + '%"></div></div>';
+  }
+  h += '<button class="btn" onclick="startReview(false)">Review all</button>';
+  h += '<button class="btn alt" onclick="startReview(true)">Review missed only</button>';
+  h += '<button class="btn ghost" onclick="renderStart()">Home</button>';
+  h += '</div></div>';
+  $("app").innerHTML = h;
+  window.scrollTo(0, 0);
+}
+function startReview(missed) {
+  var i, first = 0;
+  S.review = true; S.onlyMissed = missed; S.screen = "quiz";
+  if (missed) { for (i = 0; i < Q.length; i++) { if (score(i) < 1) { first = i; break; } } }
+  S.cur = first;
+  renderShell(); renderQ();
+}
+
+renderStart();
+</script>
+</body>
+</html>
