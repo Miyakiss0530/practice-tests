@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OB Chapter 14 — Ms Amber Predicted Test (Perinatal Injury / Congenital Malformation)</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:#1f1b3a;background:#4c1d95;background:-webkit-linear-gradient(135deg,#4c1d95,#6d28d9 55%,#4338ca);background:linear-gradient(135deg,#4c1d95,#6d28d9 55%,#4338ca);background-attachment:fixed;min-height:100vh;padding-bottom:84px;line-height:1.45}
+.wrap{max-width:820px;margin:0 auto;padding:12px}
+.card{background:#fff;border-radius:16px;padding:18px;margin-bottom:14px;box-shadow:0 6px 24px rgba(30,10,80,.28)}
+h1{font-size:24px;margin:0 0 6px;color:#3b1a8a}
+h2{font-size:18px;margin:16px 0 8px;color:#3b1a8a}
+.sub{color:#5b5486;font-size:14px;margin-bottom:10px}
+table.bp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}
+table.bp td,table.bp th{border-bottom:1px solid #e6e1f7;padding:7px 6px;text-align:left}
+table.bp th{background:#efeafd;color:#3b1a8a}
+.btn{display:inline-block;border:0;border-radius:12px;padding:12px 18px;font-size:16px;font-weight:600;cursor:pointer;color:#fff;background:#6d28d9;margin:4px 6px 4px 0}
+.btn.alt{background:#4338ca}
+.btn.ghost{background:#ece7fb;color:#3b1a8a}
+.btn:disabled{opacity:.4}
+.modebox{border:2px solid #ddd5f7;border-radius:12px;padding:10px 12px;margin:8px 0;display:block;cursor:pointer;font-size:15px}
+.modebox b{color:#3b1a8a}
+.top{position:-webkit-sticky;position:sticky;top:0;z-index:20;background:#3b1a8a;padding:8px 12px;color:#fff;font-size:13px}
+.pb{height:8px;background:#7c5bd6;border-radius:6px;overflow:hidden;margin-bottom:5px}
+.pf{height:8px;background:#fbbf24;width:0%}
+.bot{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#2e1065;color:#fff;padding:10px 14px;font-size:14px;text-align:center;box-shadow:0 -4px 14px rgba(0,0,0,.3)}
+.qh{display:flex;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.qn{font-weight:700;color:#3b1a8a;margin-right:10px}
+.chip{background:#ece7fb;color:#4c1d95;border-radius:20px;padding:3px 10px;font-size:12px;margin-right:auto}
+.flag{border:1px solid #c9bdf0;background:#fff;border-radius:10px;padding:6px 10px;font-size:13px;color:#4c1d95;cursor:pointer}
+.flag.on{background:#fde68a;border-color:#f59e0b;color:#7c4a03}
+.scen{background:#f5f2ff;border-left:4px solid #6d28d9;padding:10px 12px;border-radius:8px;margin-bottom:10px;font-size:15px}
+.qt{font-size:12px;color:#6b64a0;margin-bottom:4px}
+.stem{font-size:17px;font-weight:600;margin-bottom:12px}
+.opt{display:flex;border:2px solid #ddd5f7;border-radius:12px;padding:10px;margin-bottom:8px;cursor:pointer;background:#fff}
+.opt .lt{min-width:28px;height:28px;border-radius:50%;background:#ece7fb;color:#4c1d95;font-weight:700;text-align:center;line-height:28px;margin-right:10px;font-size:14px;flex-shrink:0}
+.opt .ot{font-size:15px;flex:1}
+.opt.sel{border-color:#6d28d9;background:#f3eefe}
+.opt.sel .lt{background:#6d28d9;color:#fff}
+.opt.good{border-color:#16a34a;background:#ecfdf3}
+.opt.good .lt{background:#16a34a;color:#fff}
+.opt.bad{border-color:#dc2626;background:#fef2f2}
+.opt.bad .lt{background:#dc2626;color:#fff}
+.opt.miss{border-color:#16a34a;border-style:dashed}
+.rat{display:block;font-size:13px;color:#3d3a55;margin-top:5px}
+.oi{display:flex;align-items:center;border:2px solid #ddd5f7;border-radius:12px;padding:8px;margin-bottom:8px}
+.oi .num{min-width:28px;height:28px;border-radius:50%;background:#6d28d9;color:#fff;text-align:center;line-height:28px;font-weight:700;margin-right:10px;font-size:14px}
+.oi .ot{flex:1;font-size:15px}
+.oi button{border:1px solid #c9bdf0;background:#f5f2ff;border-radius:8px;font-size:16px;width:40px;height:40px;margin-left:6px;color:#4c1d95}
+.oi.good{border-color:#16a34a;background:#ecfdf3}
+.oi.bad{border-color:#dc2626;background:#fef2f2}
+select{font-size:15px;padding:6px 8px;border-radius:8px;border:2px solid #b9a8ee;background:#fff;color:#1f1b3a;max-width:100%}
+select.good{border-color:#16a34a;background:#ecfdf3}
+select.bad{border-color:#dc2626;background:#fef2f2}
+.ddstem{font-size:17px;line-height:2.1;margin-bottom:10px}
+.leg{background:#f5f2ff;border-radius:10px;padding:8px 12px;font-size:14px;margin-bottom:10px}
+.leg div{margin:3px 0}
+.mrow{display:flex;align-items:center;justify-content:space-between;border:2px solid #ddd5f7;border-radius:12px;padding:8px 10px;margin-bottom:8px;font-size:15px}
+.mrow.good{border-color:#16a34a;background:#ecfdf3}
+.mrow.bad{border-color:#dc2626;background:#fef2f2}
+.mrow span.mt{flex:1;margin-right:10px}
+.fbx{font-size:13px;color:#3d3a55;margin:-2px 0 8px 4px}
+.res{border-radius:10px;padding:8px 12px;font-weight:700;margin:10px 0 8px}
+.res.ok{background:#dcfce7;color:#14532d}
+.res.part{background:#fef3c7;color:#78350f}
+.res.no{background:#fee2e2;color:#7f1d1d}
+.tp{background:#eef2ff;border-left:4px solid #4338ca;border-radius:8px;padding:10px 12px;font-size:14px;margin-bottom:10px}
+.nav{display:flex;flex-wrap:wrap}
+.nav button{width:38px;height:38px;margin:3px;border-radius:9px;border:2px solid #ddd5f7;background:#fff;color:#3b1a8a;font-weight:700;font-size:13px}
+.nav button.ans{background:#ddd5f7}
+.nav button.fl{border-color:#f59e0b;box-shadow:inset 0 -4px 0 #f59e0b}
+.nav button.cur{background:#6d28d9;color:#fff;border-color:#6d28d9}
+.nav button.ok{background:#bbf7d0;border-color:#16a34a}
+.nav button.part{background:#fde68a;border-color:#f59e0b}
+.nav button.bad{background:#fecaca;border-color:#dc2626}
+.big{font-size:42px;font-weight:800;color:#4c1d95}
+.cb{height:12px;background:#e6e1f7;border-radius:6px;overflow:hidden;margin:3px 0 10px}
+.cb div{height:12px;background:#6d28d9}
+.small{font-size:13px;color:#5b5486}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+var BANK = [];
+function O(t, c, r) { return { t: t, c: c, r: r }; }
+function S(cat, stem, opts, tp, extra) { var q = { cat: cat, type: "single", stem: stem, opts: opts.map(function (o) { return O(o[0], o[1], o[2]); }), tp: tp }; if (extra) { for (var k in extra) q[k] = extra[k]; } BANK.push(q); }
+function M(cat, stem, opts, tp, extra) { var q = { cat: cat, type: "multi", stem: stem, opts: opts.map(function (o) { return O(o[0], o[1], o[2]); }), tp: tp }; if (extra) { for (var k in extra) q[k] = extra[k]; } BANK.push(q); }
+var C1 = "Hydrocephalus and Raised Intracranial Pressure";
+var C2 = "Spina Bifida — Sac Protection, Bladder Care, and Latex Safety";
+var C3 = "Cleft Lip and Cleft Palate — Feeding and Repair Care";
+var C4 = "Hip Dysplasia, Clubfoot, and Cast Care";
+var C5 = "PKU and the Metabolic Disorders";
+var C6 = "Down Syndrome — Newborn Care and Family Support";
+var C7 = "Hemolytic Disease — Rh, ABO, Coombs, and RhoGAM";
+var C8 = "Phototherapy, Macrosomia, and Perinatal Problems";
+var CATS = [C1, C2, C3, C4, C5, C6, C7, C8];
+var KEYTERMS = [];
+
+/* ===== C1 Hydrocephalus (7 standalone) ===== */
+S(C1, "A 3-week-old infant with hydrocephalus is brought in because since this morning he has vomited twice, his eyes appear to gaze downward, and he is harder to wake than usual. His head circumference is up 1.8 cm since last week. Which action should the nurse take FIRST?", [
+    ["Report the change to the provider now and keep the infant under close observation", true, "Vomiting, downward gaze, lethargy, and rapid head growth together signal rising intracranial pressure — a report-now cluster, not a watch-and-wait one."],
+    ["Offer a small feeding to settle his stomach, then recheck his alertness in an hour", false, "Feeding a lethargic infant with vomiting risks aspiration and delays escalation of a pressure picture that is already declared."],
+    ["Reassure the parents that vomiting is common at this age and book a routine recheck", false, "In an infant with hydrocephalus these are the named danger findings; routine recheck understates them."],
+    ["Measure his head circumference again at the next visit to confirm the trend first", false, "The trend is already documented at 1.8 cm in a week; waiting for another visit loses the window the findings are warning about."]
+  ], "ANSWER KEY — Correct answer: report the change to the provider now and observe closely. DETAILED RATIONALE — Each finding alone matters; together (vomiting, sunsetting gaze, lethargy, rapid head growth) they are the raised-pressure pattern the Chapter 14 study guide flags for urgent escalation. PRIORITY FRAMEWORK — ABCs, then urgent neurological change: a changing neuro picture outranks feeding, reassurance, and repeat measurement.");
+
+M(C1, "A nurse is assigned a 6-week-old infant admitted for hydrocephalus evaluation whose head is enlarging faster than the growth chart predicts. Which assessments belong in this infant's focused plan? Select all that apply.", [
+    ["Head circumference measured at the same marked point and trended daily", true, "Trended circumference at a consistent point is how rapid head growth is proven and followed."],
+    ["Fontanel assessed while the infant is calm and upright", true, "A fontanel that bulges when the baby is calm — not only when crying — is the meaningful finding."],
+    ["Level of alertness, cry quality, and feeding behavior each shift", true, "Lethargy, a high-pitched cry, and poor feeding are the behavioral side of rising pressure."],
+    ["Head supported whenever the infant is lifted or repositioned", true, "An enlarged, heavy head needs support to protect the neck and control movement."],
+    ["Deep tendon reflexes tested hourly around the clock", false, "Hourly reflex testing is not part of this focused plan and would disturb rest without adding the data the condition calls for."],
+    ["Scalp veins and suture lines inspected for separation or prominence", true, "Visible scalp veins and separated sutures are surface signs of the expanding head."]
+  ], "ANSWER KEY — Correct answers: trended head circumference, fontanel assessed while calm, alertness/cry/feeding checks, head support on lifting, and scalp vein/suture inspection. DETAILED RATIONALE — The plan is built from the guide's finding list: growth trend, fontanel in a calm baby, behavior, head support, and the surface signs. Hourly reflex testing is invented intensity, not chapter care. PRIORITY FRAMEWORK — Assessment before implementation (nursing process): measure and observe the pressure signs before any intervention is chosen.");
+
+S(C1, "An infant returns from VP shunt placement 4 hours ago. On rounds he has a temperature of 38.6°C, is unusually sleepy, and vomited once. Which interpretation should drive the nurse's next step?", [
+    ["These are possible early signs of shunt infection or malfunction and must be reported promptly", true, "New fever, lethargy, and vomiting after shunt placement are the guide's urgent trio — they can mean infection or a blocked shunt."],
+    ["These are expected effects of anesthesia and should simply be documented until morning", false, "Sleepiness alone might be watched, but fever plus vomiting in a fresh shunt patient is the named warning set, not a routine recovery pattern."],
+    ["The fever means the shunt is draining too fast, so the head of the bed should be lowered", false, "Position changes do not treat fever, and overdrainage is not what this symptom cluster describes."],
+    ["The parents should be asked to pump the shunt valve several times to clear a blockage", false, "Families do not independently pump a shunt; pumping is never a parent task and could harm the infant."]
+  ], "ANSWER KEY — Correct answer: possible shunt infection or malfunction — report promptly. DETAILED RATIONALE — the Chapter 14 study guide states it directly: new vomiting, fever, and lethargy after shunt placement are urgent. The nurse reports and monitors; independent shunt pumping is explicitly not done. PRIORITY FRAMEWORK — Safety / report immediately: a new fever in a patient with implanted hardware is escalated, not explained away.");
+
+S(C1, "Parents of an infant with a VP shunt ask what the shunt actually does. Which statement by the nurse is accurate?", [
+    ["It drains extra fluid from the ventricles of the brain into the abdomen, where the fluid is absorbed", true, "That is the shunt's route and purpose: ventricle to peritoneal cavity, relieving the fluid buildup."],
+    ["It makes the brain produce less fluid, so no tube is left in place after the operation", false, "The shunt is an implanted tube that moves fluid; it does not switch off production."],
+    ["It removes blood that collected in the brain during delivery and then dissolves on its own", false, "The fluid is cerebrospinal fluid, not birth-related blood, and the shunt stays in place."],
+    ["It holds the skull bones together until the sutures close, then it is removed in clinic", false, "The shunt has nothing to do with holding sutures; it is a fluid drainage pathway."]
+  ], "ANSWER KEY — Correct answer: it drains cerebrospinal fluid from the ventricles into the abdomen for absorption. DETAILED RATIONALE — Knowing the route explains the monitoring: abdominal or neurological changes can both reflect shunt problems, and obstruction or infection along that route is what the family must report. PRIORITY FRAMEWORK — Patient teaching accuracy: teach the mechanism plainly so the family's home monitoring makes sense.");
+
+M(C1, "An infant with untreated hydrocephalus is being examined. Which findings, if present, fit the classic picture of this condition? Select all that apply.", [
+    ["A high-pitched cry that is different from the infant's usual cry", true, "A shrill, high-pitched cry is a listed sign of raised intracranial pressure in infants."],
+    ["Eyes that appear pushed downward, showing white above the iris", true, "The downward gaze ('sunsetting') is a classic pressure sign in hydrocephalus."],
+    ["A fontanel that stays bulging even when the infant is quiet", true, "Bulging at rest separates a pressure finding from the normal fullness seen with crying."],
+    ["A head circumference shrinking below the birth measurement", false, "Hydrocephalus enlarges the head; a shrinking circumference is the opposite direction."],
+    ["Prominent veins visible across the scalp", true, "Scalp vein prominence is part of the surface picture as the head expands."],
+    ["A soft, sunken fontanel with eager feeding", false, "Sunken fontanel points toward dehydration, and eager feeding does not fit the lethargic pressure picture."]
+  ], "ANSWER KEY — Correct answers: high-pitched cry, downward gaze, fontanel bulging at rest, and prominent scalp veins. DETAILED RATIONALE — The guide's finding list is directional: growth up, fontanel out, gaze down, cry pitched up. The two wrong options reverse those directions. PRIORITY FRAMEWORK — Recognize Cues (Clinical Judgment): match each finding to the direction the condition produces.");
+
+S(C1, "A student asks why one baby's hydrocephalus is called noncommunicating while another's is communicating. Which explanation is correct?", [
+    ["In the noncommunicating type the fluid's pathway is blocked; in the communicating type the fluid flows but is not absorbed well", true, "Obstruction along the route versus failure of absorption — that is the distinction the guide draws."],
+    ["Noncommunicating means the baby cannot communicate pain, while communicating babies can cry normally", false, "The terms describe fluid movement, not the infant's ability to communicate."],
+    ["Communicating means the ventricles connect to the spine, and noncommunicating means they do not form at all", false, "The ventricles exist in both types; the difference is blockage versus absorption."],
+    ["The two types differ only in severity, with communicating being the milder form of the same blockage", false, "They differ in mechanism, not just degree — one is a blocked route, the other is failed absorption."]
+  ], "ANSWER KEY — Correct answer: noncommunicating = blocked pathway; communicating = fluid flows but absorption is impaired. DETAILED RATIONALE — The guide defines communicating hydrocephalus by impaired absorption and noncommunicating by obstruction; that mechanism split guides how the team evaluates and treats each baby. PRIORITY FRAMEWORK — Analyze Cues (Clinical Judgment): classify by mechanism, not by how sick the baby looks.");
+
+S(C1, "The nurse is positioning an infant with a large head from hydrocephalus for a feeding held by his mother. Which instruction is most important to include?", [
+    ["Support his head and neck fully, because his head is heavy for his neck to manage alone", true, "Head and neck support is the guide's named care point for lifting and holding these infants."],
+    ["Hold him flat on his back so his head rests completely on the bed during the feed", false, "Flat positioning for a held feeding is neither the support point nor a safe feeding position for an infant who may vomit."],
+    ["Let his head tip forward so fluid drains away from the back of his brain", false, "Tipping the head forward does not drain ventricles and risks the airway in a baby with poor head control."],
+    ["Avoid holding him upright at all until after his shunt surgery is completed", false, "Holding is encouraged with support; withholding holding until surgery is unnecessary and harms bonding."]
+  ], "ANSWER KEY — Correct answer: support the head and neck fully during holding and feeding. DETAILED RATIONALE — An enlarged head outgrows neck strength; support prevents uncontrolled head movement and protects the neck. The distractors either invent a drainage maneuver or withhold normal holding. PRIORITY FRAMEWORK — Safety: protect the vulnerable structure (the unsupported head and neck) during routine care.");
+
+/* ===== C2 Spina Bifida (8 standalone) ===== */
+S(C2, "A newborn is delivered with an open spinal sac at the lower back that contains tissue that looks like cord as well as membrane. The sac is intact. After the airway and breathing are confirmed stable, which action takes priority?", [
+    ["Cover the sac with a sterile, moist, nonadherent dressing and keep all pressure off it", true, "Protecting the open sac from pressure, drying, injury, and contamination is the guide's stated priority after ABCs."],
+    ["Place the baby on his back on a padded surface so the sac can be watched continuously", false, "Back-lying puts the baby's weight directly on the sac; positioning is prone or side-lying per protocol."],
+    ["Clean the sac with antiseptic and leave it open to air to dry before dressing it", false, "The sac must be kept moist, not dried; drying damages the exposed tissue."],
+    ["Measure the sac, then wrap the trunk snugly with a binder to hold it in place", false, "A snug binder presses on the lesion — pressure is exactly what must be avoided."]
+  ], "ANSWER KEY — Correct answer: sterile moist nonadherent dressing over the sac, with no pressure on it. DETAILED RATIONALE — Every element matters together: sterile, moist, nonadherent, pressure-free, with monitored prone/side positioning and urgent team assessment. Each distractor violates one element — pressure, drying, or both. PRIORITY FRAMEWORK — ABCs first, then protect the open lesion: the sac is an open route to the central nervous system.");
+
+M(C2, "Which measures belong in the pre-operative plan for a newborn with an open myelomeningocele awaiting repair? Select all that apply.", [
+    ["Use latex-free gloves and equipment for all care", true, "Latex-free care is specified for these infants because of latex sensitivity risk."],
+    ["Keep the infant warm while the sac is exposed for assessment", true, "An exposed lesion and an undressed newborn lose heat; warmth is part of lesion care."],
+    ["Position the infant so no weight rests on the sac", true, "Prone/side positioning per protocol keeps pressure off the defect."],
+    ["Check the diaper area and skin often, keeping stool away from the sac", true, "The sac sits near the perineum; contamination control protects it from infection."],
+    ["Apply a dry gauze pad taped firmly across the sac to hold it flat", false, "Dry gauze and firm taping dry out and press on the sac — the opposite of the moist, pressure-free rule."],
+    ["Delay all handling until after surgery so the sac is never touched", false, "The infant still needs warmth, feeding assessment, and monitored positioning; care is modified, not withheld."]
+  ], "ANSWER KEY — Correct answers: latex-free equipment, keeping the infant warm, pressure-free positioning, and frequent perineal/skin checks. DETAILED RATIONALE — The plan is the guide's bundle: sterile moist protection, prone/side positioning, latex-free supplies, warmth, and contamination control. Dry firm gauze breaks two rules at once. PRIORITY FRAMEWORK — Generate Solutions (Clinical Judgment): build the plan from the lesion's three enemies — pressure, drying, and contamination.");
+
+S(C2, "Three days after surgical repair of a myelomeningocele, an infant's head circumference has increased, his fontanel is full, and he is feeding less well. Which conclusion is most appropriate?", [
+    ["He may be developing hydrocephalus after repair and the findings should be reported for evaluation", true, "Hydrocephalus commonly follows this defect and its repair; rising head size, full fontanel, and poorer feeding are the surveillance findings."],
+    ["These findings are the expected result of anesthesia wearing off and need only routine charting", false, "Anesthesia effects do not raise head circumference or fill a fontanel three days out; this is a trend the team watches for deliberately."],
+    ["He is probably dehydrated from feeding less, so oral fluids should be increased and the head rechecked next week", false, "Dehydration sinks a fontanel rather than filling it, and a week is too long to watch a rising head trend."],
+    ["The findings mean the back incision is infected, so the wound should be opened and drained at the bedside", false, "The findings point to the head, not the incision — and bedside wound opening is never a nursing action."]
+  ], "ANSWER KEY — Correct answer: possible developing hydrocephalus after repair — report for evaluation. DETAILED RATIONALE — Post-repair care in the guide includes assessing for hydrocephalus; the head trend plus fontanel and feeding changes are exactly what that surveillance exists to catch. PRIORITY FRAMEWORK — Evaluate Outcomes (Clinical Judgment): compare post-op findings against the known associated complication.");
+
+S(C2, "During post-repair rounds, the nurse assesses a newborn whose myelomeningocele was closed yesterday. Which set of assessments is complete for this infant today?", [
+    ["Wound, leg movement, skin, bladder and bowel function, and signs of hydrocephalus", true, "That is the guide's post-repair assessment list, item for item."],
+    ["Wound and temperature only, since the other systems were checked before surgery", false, "Leg movement, bladder/bowel function, skin, and hydrocephalus signs are post-repair data, not pre-op leftovers."],
+    ["Feeding volume and weight only, because nutrition drives healing of the incision", false, "Feeding matters but does not replace the wound, movement, elimination, skin, and head assessments."],
+    ["Pain score and sleep pattern only, because comfort is the priority after any surgery", false, "Comfort is one slice; the repair-specific assessments are what detect this surgery's complications."]
+  ], "ANSWER KEY — Correct answer: wound, leg movement, skin, bladder/bowel function, and hydrocephalus signs. DETAILED RATIONALE — Each element maps to a risk of this defect: wound infection, the neurological level, skin breakdown in insensate areas, neurogenic elimination, and associated hydrocephalus. PRIORITY FRAMEWORK — Assessment completeness: a post-op check is complete only when every system the defect touches is included.");
+
+S(C2, "A mother who is planning another pregnancy asks what she can do to lower the chance of a neural tube defect next time. Which teaching is correct?", [
+    ["Take folic acid 400 mcg daily before conception and through the early weeks of pregnancy", true, "That dose and timing are the guide's prevention teaching for neural tube defects."],
+    ["Start a high-dose vitamin A supplement as soon as the pregnancy test is positive", false, "Vitamin A is not the preventive nutrient here, and excess vitamin A carries its own fetal risks."],
+    ["Take folic acid only during the last trimester, when the baby's spine is finishing growth", false, "The neural tube closes in the first weeks; starting in the last trimester misses the window entirely."],
+    ["Avoid all prenatal vitamins, because supplements are what caused the defect this time", false, "Supplements did not cause the defect, and withholding folic acid removes the one proven protective step."]
+  ], "ANSWER KEY — Correct answer: folic acid 400 mcg daily before conception and in early pregnancy. DETAILED RATIONALE — Timing is the teaching: the tube closes before many pregnancies are recognized, so supplementation starts before conception. The distractors move the timing, swap the nutrient, or reverse the advice. PRIORITY FRAMEWORK — Patient teaching / prevention: the right nutrient at the wrong time is the wrong answer.");
+
+M(C2, "A nurse reviews three newborns with spinal findings. Which findings match each type of spina bifida? Select the statements that are accurate.", [
+    ["A hidden vertebral defect with only a hairy patch on the back fits spina bifida occulta", true, "Occulta is the hidden defect; a hairy patch or atypical dimple may be its only surface clue."],
+    ["A sac holding meninges and fluid, with no cord tissue in it, fits meningocele", true, "Meningocele contains meninges and cerebrospinal fluid only."],
+    ["A sac that also contains neural tissue fits myelomeningocele and carries greater impairment risk", true, "Neural tissue in the sac is what raises the neurological stakes in myelomeningocele."],
+    ["A sac containing cord tissue is the mildest form and usually needs no follow-up", false, "Cord tissue in the sac is the more serious form, not the mildest."],
+    ["Occulta means the sac is open and leaking fluid onto the skin", false, "Occulta is hidden/closed; an open leaking sac is the opposite picture."]
+  ], "ANSWER KEY — Correct answers: occulta = hidden defect with a hairy patch; meningocele = meninges and fluid only; myelomeningocele = neural tissue included, greater impairment risk. DETAILED RATIONALE — The three types split on two questions: is anything visible, and is neural tissue in the sac? The wrong options reverse both answers. PRIORITY FRAMEWORK — Analyze Cues (Clinical Judgment): classify by contents, because contents predict function.");
+
+S(C2, "Parents of a child with a repaired myelomeningocele are learning bladder care at home. Their child has a neurogenic bladder. Which statement shows they understand the long-term goal of the bladder program?", [
+    ["The goal is regular, complete emptying on a schedule, to protect the kidneys and prevent infection", true, "Scheduled complete emptying is the habilitation goal: it guards the upper urinary tract and lowers infection risk."],
+    ["The goal is to let urine dribble freely, because any catheter use will damage the bladder", false, "Constant dribbling leaves residual urine and invites infection and kidney damage; it is the problem, not the goal."],
+    ["The goal is to restrict fluids so the bladder fills as rarely as possible each day", false, "Fluid restriction concentrates urine and raises infection risk; emptying is managed by schedule, not by dehydration."],
+    ["The goal is to stop all bladder care once the back wound has healed completely", false, "Bladder dysfunction comes from the cord level, not the wound; it continues after the skin heals."]
+  ], "ANSWER KEY — Correct answer: scheduled, complete bladder emptying to protect the kidneys and prevent infection. DETAILED RATIONALE — Habilitation builds skills around lasting deficits: the bladder program exists because sensation and control are impaired at the defect level, and its targets are emptying, infection prevention, and kidney protection. PRIORITY FRAMEWORK — Patient teaching evaluation: understanding is shown by naming the program's purpose, not just its tasks.");
+
+S(C2, "A newborn with spina bifida occulta is being discharged. The only finding is a small dimple with a tuft of hair over the lower spine, and the baby moves both legs well and voids normally. Which discharge statement is most accurate?", [
+    ["This hidden form often causes no problems, and the baby needs routine follow-up with the finding documented", true, "Occulta is the hidden vertebral defect; with normal movement and voiding, documented routine follow-up is the fitting plan."],
+    ["This baby needs the same sterile moist dressing and prone positioning as an open defect", false, "There is no open sac to protect; importing open-defect care misreads a closed finding."],
+    ["The hair tuft should be shaved and the dimple probed today to check how deep it goes", false, "Probing a spinal dimple is not a nursing action and risks introducing infection toward the cord."],
+    ["The parents should be told the baby will certainly develop bladder problems by school age", false, "Certain predictions are not supported for occulta with normal function; honest teaching states the usual course and the follow-up plan."]
+  ], "ANSWER KEY — Correct answer: the hidden form often causes no problems; document the finding and keep routine follow-up. DETAILED RATIONALE — Severity in spina bifida tracks what is involved: occulta with normal leg movement and voiding sits at the mild end, unlike the open forms. The distractors either over-treat it or state a certainty the facts do not support. PRIORITY FRAMEWORK — Analyze Cues (Clinical Judgment): match the plan to the form actually present, not to the most serious form in the family.");
+
+/* ===== C3 Cleft Lip/Palate (7 standalone) ===== */
+S(C3, "A newborn with an unrepaired cleft palate is feeding. Milk is coming through her nose, she is coughing, and her color is dusky around the lips. Which action should the nurse take FIRST?", [
+    ["Stop the feeding and escalate for assessment of her breathing and color", true, "Choking, cyanosis, or respiratory distress during feeding means stop and escalate — the guide's explicit rule."],
+    ["Slow the feeding down and continue, since nasal regurgitation is expected with this defect", false, "Nasal leakage alone may be expected, but coughing with dusky color is distress, which changes the action from pacing to stopping."],
+    ["Turn her face-down over a basin so the milk can drain out of her nose", false, "Face-down draining is not the response to a dusky, coughing infant; she needs the feed stopped and her airway assessed."],
+    ["Switch to a faster-flow nipple so she finishes before she gets more distressed", false, "A faster flow worsens aspiration risk in a baby who cannot seal the palate and is already showing distress."]
+  ], "ANSWER KEY — Correct answer: stop the feeding and escalate for breathing/color assessment. DETAILED RATIONALE — The guide separates expected feeding difficulty (poor suction, nasal leakage) from the stop line: choking, cyanosis, or respiratory distress. This baby crossed that line. PRIORITY FRAMEWORK — ABCs: airway and breathing findings end the feeding before any technique adjustment is considered.");
+
+M(C3, "Which feeding plan fits a newborn with a cleft palate who is otherwise stable and breathing comfortably? Select all that apply.", [
+    ["Feed in an upright, well-supported position", true, "Upright supported feeding is the guide's position for cleft feedings."],
+    ["Use a specialized feeder if the team indicates one", true, "Specialized feeders compensate for the suction the open palate cannot generate."],
+    ["Pace the feeding and burp the baby during it", true, "Pacing and burping manage the extra air these babies swallow while feeding."],
+    ["Track intake and weight to confirm the baby is getting enough", true, "Intake and weight monitoring prove the plan is working, since transfer is inefficient."],
+    ["Feed lying flat so milk pools at the back of the mouth", false, "Flat feeding increases nasal regurgitation and aspiration risk; upright is the prescribed position."],
+    ["Push feeds quickly to shorten the time milk is in the mouth", false, "Rushed feeds raise choking risk; pacing is the rule, not speed."]
+  ], "ANSWER KEY — Correct answers: upright supported position, specialized feeder when indicated, pacing with burping, and intake/weight tracking. DETAILED RATIONALE — Each correct element answers a named problem: position for the open palate, a feeder for absent suction, pacing for swallowed air, and monitoring because transfer is unreliable. PRIORITY FRAMEWORK — Generate Solutions (Clinical Judgment): match each feeding problem to its countermeasure.");
+
+S(C3, "A baby is back from cleft palate repair this morning. Which post-operative order set protects the repair?", [
+    ["Follow the surgeon's feeding and positioning directions, avoid hard objects in the mouth, and do not use routine oral suction over the repair", true, "That is the guide's post-repair protection set: surgeon-directed feeding/positioning, nothing hard against the incision, no routine suction over it."],
+    ["Offer a hard teething ring for comfort, since sucking on it will keep the mouth clean and help her settle after surgery", false, "Hard objects in the mouth can disrupt the fresh palate repair; comfort comes from ordered pain care, not objects."],
+    ["Suction the mouth every hour on a schedule to keep the incision free of secretions throughout the first day", false, "Routine oral suction over a repaired palate is specifically avoided; suction is used only as directed."],
+    ["Start regular bottle nipples tonight so the mouth learns its new shape quickly and she does not fall behind on feeding", false, "Feeding method after repair follows the surgeon's directions, not a nurse's timeline."]
+  ], "ANSWER KEY — Correct answer: surgeon-directed feeding/positioning, no hard objects in the mouth, no routine oral suction over the repair. DETAILED RATIONALE — The fresh incision is the vulnerable structure; every correct element keeps pressure, trauma, and suction away from it while pain and bonding are supported. PRIORITY FRAMEWORK — Safety / post-operative protection: guard the surgical site first, then comfort and feeding within the surgeon's limits.");
+
+S(C3, "Parents ask why their baby with a cleft palate — but an intact lip — struggles so much more at feeding than the baby in the next bed who has only a cleft lip. Which explanation is most accurate?", [
+    ["The palate forms the roof of the mouth, and without it she cannot build the suction needed to draw milk, while a lip opening alone affects suction much less", true, "Impaired suction is the palate's feeding problem in the guide; the lip defect alone leaves the suction mechanism largely intact."],
+    ["The palate defect lets milk enter the brain through the roof of the mouth, so feeding has to be limited for safety", false, "Milk does not enter the brain; the issue is mechanical — no sealed roof, no negative pressure."],
+    ["Babies with cleft palate are not actually hungrier, so the struggling is mostly a behavior the parents are misreading", false, "The difficulty is real and structural; dismissing it undermines the feeding plan and the parents' confidence."],
+    ["The lip baby feeds better because lip repairs are always done on the first day of life, closing the gap sooner", false, "Repair timing is a surgical decision made later; it is not why the palate baby struggles today."]
+  ], "ANSWER KEY — Correct answer: the open palate prevents the suction needed for milk transfer, unlike an isolated lip opening. DETAILED RATIONALE — The guide names impaired suction, feeding difficulty, and later speech/hearing concerns for palate defects. Teaching the mechanism explains why the specialized feeder and pacing are prescribed. PRIORITY FRAMEWORK — Patient teaching accuracy: a correct mechanism makes the care plan logical to the family.");
+
+S(C3, "A newborn with a cleft lip is being assessed before any repair. The parents are anxious about how he looks. Which nursing action is the priority at this first encounter?", [
+    ["Support bonding by placing the baby in the parents' arms and focusing on his alertness and responses", true, "Bonding support is named care for cleft families from the first encounter; the baby is otherwise stable."],
+    ["Keep the baby in the nursery until the surgical team has seen him, to spare the parents distress", false, "Withholding the baby 'to spare' the parents delays bonding and implies the baby should be hidden — the opposite of the care goal."],
+    ["Explain the full surgical schedule for the next year before letting the parents hold him", false, "A year of surgical detail before first holding overwhelms the moment; holding and bonding come first."],
+    ["Tell the parents the appearance will be completely normal after one operation, guaranteed", false, "Guarantees are not honest teaching; repair outcomes and the plan are discussed truthfully with the team."]
+  ], "ANSWER KEY — Correct answer: place the baby with the parents and support bonding around his responses. DETAILED RATIONALE — The guide pairs surgical care with bonding and follow-up support. In a stable baby with a visible difference, the family's first experience of holding him shapes attachment more than any information dump. PRIORITY FRAMEWORK — Maslow / psychosocial priority within safety: once the baby is stable, bonding is the work of the first encounter.");
+
+S(C3, "At a 2-week weight check, a baby with an unrepaired cleft palate who weighed 3,240 g at birth now weighs 3,180 g. The nurse converts the current weight: 3,180 g = 3.18 kg, and 3.18 x 2.2 = about 7.0 lb. Which action is most appropriate?", [
+    ["Report the weight loss and review the feeding plan with the team, since she is below birth weight at 2 weeks", true, "The converted weight confirms she is under her 3,240 g birth weight at an age when she should be regaining; intake, feeder technique, and feeding frequency need team review."],
+    ["Reassure the parents, because a weight of 7.0 lb proves she has gained since birth", false, "The conversion must be compared with the birth weight: 3.18 kg is less than 3.24 kg, so the pounds number alone does not show gain."],
+    ["Switch her to plain water between feeds so she is hungrier at feeding times", false, "Plain water adds no nutrition and is not a feeding-plan tool for a newborn who is already underweight."],
+    ["Wait until the palate repair is done before changing anything about feeding", false, "Nutrition cannot wait for surgery; a baby losing weight needs the feeding plan addressed now."]
+  ], "ANSWER KEY — Correct answer: report the loss and review the feeding plan with the team. DETAILED RATIONALE — CONVERSION: 3,180 g ÷ 1,000 = 3.18 kg; 3.18 kg × 2.2 = 6.996, about 7.0 lb. Compared with her birth weight (3.24 kg), she has lost ground at 2 weeks — and the guide makes intake and weight monitoring core cleft-palate care. PRIORITY FRAMEWORK — Evaluate Outcomes (Clinical Judgment): convert, compare with the baseline, and act on the direction of the trend.");
+
+S(C3, "A child who had a cleft palate repaired in infancy is now a toddler. The parents ask what follow-up still matters. Which answer is most complete?", [
+    ["Speech and hearing follow-up, because palate problems can affect both as she grows", true, "The guide names later speech and hearing concerns as the palate's long tail, making both follow-ups the complete answer."],
+    ["No follow-up is needed once the palate is closed, because the defect is fully corrected", false, "Closure fixes the structure; speech development and hearing still need surveillance."],
+    ["Only dental visits matter now, since the palate affects nothing beyond the mouth", false, "Hearing — through middle-ear involvement — and speech are exactly the systems beyond the mouth that this defect touches."],
+    ["Follow-up is only needed if the child refuses to eat, since feeding was the original problem", false, "Feeding was the infant problem; the toddler-era risks are speech and hearing, which need planned checks, not symptom-waiting."]
+  ], "ANSWER KEY — Correct answer: speech and hearing follow-up. DETAILED RATIONALE — The guide's palate line runs feeding in infancy to speech/hearing later; discharge teaching that stops at wound healing misses the developmental surveillance the family needs. PRIORITY FRAMEWORK — Patient teaching / anticipatory guidance: teach the follow-up that matches the next stage's risks.");
+
+/* ===== C4 Hip, Clubfoot, Cast (8 standalone) ===== */
+S(C4, "A 2-month-old in a Pavlik harness for hip dysplasia is at a clinic visit. The mother says she loosened a strap because it seemed tight and the baby cried less afterward. Which response is correct?", [
+    ["Explain that the straps hold a prescribed position and must not be adjusted at home, and have the provider check the fit today", true, "The guide's rule is explicit: the harness maintains prescribed flexion and abduction, and families do not adjust straps independently."],
+    ["Praise her problem-solving and tell her to note the new strap position for the next visit", false, "A loosened strap changes the prescribed hip position; treating it as good problem-solving leaves the hip under-treated."],
+    ["Tell her to tighten the strap one notch past where it was, to make up for the loose day", false, "Neither loosening nor extra tightening is a family adjustment; fit is set and checked by the provider."],
+    ["Remove the harness for the rest of the day so the skin can rest, then reapply it tonight", false, "Unscheduled removal interrupts the prescribed positioning; skin care happens within the harness plan, not by taking it off."]
+  ], "ANSWER KEY — Correct answer: straps are not adjusted at home; the provider checks the fit today. DETAILED RATIONALE — The harness works only in the exact flexion/abduction the provider set. Any home adjustment — looser or tighter — changes the treatment, so the visit becomes a fit check plus reteaching. PRIORITY FRAMEWORK — Safety / scope: device settings set by the provider are not family-adjustable.");
+
+M(C4, "A newborn in a fresh leg cast after clubfoot treatment is being assessed. Which findings require urgent escalation? Select all that apply.", [
+    ["Toes that are cool and blue compared with the other foot", true, "Cool, blue toes are the guide's urgent cast finding — circulation below the cast is compromised."],
+    ["Pain that is getting worse instead of better since the cast was applied", true, "Escalating pain in a casted limb is a named warning sign, not an expected trend."],
+    ["Loss of movement in the toes of the casted leg", true, "Lost toe movement signals nerve or circulation compromise and is urgent."],
+    ["Mild swelling of the toes in the first hours after casting", false, "Some early swelling can occur and is monitored; it is the cool/blue color, worsening pain, and lost movement that are urgent."],
+    ["A small area of warmth over the cast with a new odor from inside it", true, "Warmth plus odor can signal infection or skin breakdown under the cast and needs prompt team review."],
+    ["Toes that are pink and warm with brisk capillary refill", false, "Pink, warm toes with good refill are the reassuring neurovascular picture, not an escalation trigger."]
+  ], "ANSWER KEY — Correct answers: cool blue toes, worsening pain, loss of toe movement, and warmth with a new odor. DETAILED RATIONALE — Cast checks in the guide run color, warmth, swelling, capillary refill, movement, and pain; the urgent pattern is the perfusion/neurological cluster plus infection clues. Mild early swelling alone and a normal pink check are the two non-urgent options. PRIORITY FRAMEWORK — ABCs / perfusion: in a casted limb, circulation findings outrank comfort findings.");
+
+S(C4, "A breech-born baby girl is examined on day 2. Her right hip has limited abduction, her thigh folds are uneven, and one leg looks slightly shorter. Which action is most appropriate?", [
+    ["Document the findings and notify the provider, since this cluster fits developmental hip dysplasia", true, "Limited abduction, asymmetric folds, and unequal leg length are the guide's DDH findings, and breech birth is a listed risk factor."],
+    ["Swaddle her legs tightly together to train the hips into alignment", false, "Tight swaddling with legs extended and together works against hip positioning and can worsen dysplasia."],
+    ["Reassure the parents that fold differences are only skin deep and need no follow-up", false, "The folds alone might vary, but folds plus limited abduction plus a shorter leg in a breech baby is the DDH cluster, not a cosmetic note."],
+    ["Start double diapering to push the hips apart as the treatment of choice", false, "Improvised diapering is not the prescribed treatment; positioning devices are provider-ordered after evaluation."]
+  ], "ANSWER KEY — Correct answer: document and notify the provider — the cluster fits DDH in a breech-born infant. DETAILED RATIONALE — No single sign decides it; the guide's pattern is risk factor (breech) plus examination cluster (limited abduction, fold asymmetry, leg-length difference). The nurse's move is recognition and referral, not home remedies. PRIORITY FRAMEWORK — Recognize Cues (Clinical Judgment): clusters, not single signs, trigger escalation.");
+
+S(C4, "During a trained hip examination, the examiner feels a 'clunk' as a dislocated hip slips back into the socket. The parent asks what that maneuver showed. Which answer is accurate?", [
+    ["That was the Ortolani maneuver — the hip was out and was reduced back into the socket during the exam", true, "The guide defines Ortolani as reduction of a dislocated hip during the trained examination."],
+    ["That clunk means the hip is normal and will never need treatment or follow-up", false, "A reduction clunk means the hip WAS dislocated — a positive finding that leads to treatment, not a clean bill of health."],
+    ["The examiner was testing the baby's knee reflexes, and the clunk came from the knee joint", false, "The maneuver is a hip examination performed by a trained examiner; knees and reflexes are not involved."],
+    ["The clunk means the hip has now been permanently fixed by the examination itself", false, "The maneuver diagnoses reducibility; lasting treatment is the prescribed harness or cast, not the exam."]
+  ], "ANSWER KEY — Correct answer: the Ortolani maneuver reduced a dislocated hip during the exam. DETAILED RATIONALE — A positive Ortolani is a finding, not a cure: it confirms instability that the Pavlik harness or other prescribed treatment then manages. PRIORITY FRAMEWORK — Patient teaching accuracy: explain what a test showed without overstating what it accomplished.");
+
+BANK.push({ cat: C4, type: "order", stem: "A nurse is performing the neurovascular check on a newborn's newly casted leg. Place the check elements in a logical assessment order, from the cast outward.", items: [
+  { t: "Look at the toes for color compared with the uncasted foot", r: "Color is the first perfusion cue — pink versus pale or blue." },
+  { t: "Feel the toes for warmth and check capillary refill", r: "Warmth and refill confirm what color suggested about circulation." },
+  { t: "Watch for movement of the toes and ask about changes in sensation where assessable", r: "Movement and sensation test the nerve side of the neurovascular check." },
+  { t: "Assess pain — its level, trend, and response to ordered relief", r: "Pain that worsens or does not respond is itself an escalation finding in a casted limb." },
+  { t: "Inspect the cast edges and skin for pressure areas, drainage, or odor", r: "The check ends at the cast itself: edges, drainage, and odor complete the picture." }
+], tp: "ANSWER KEY — Correct order: toe color → warmth and capillary refill → movement/sensation → pain level and trend → cast edges, skin, drainage, and odor. DETAILED RATIONALE — The order walks the guide's cast-check list from circulation outward, so a perfusion problem is caught before time is spent on the cast itself. PRIORITY FRAMEWORK — Assessment sequencing (nursing process): circulation first, because it is the finding that cannot wait." });
+
+S(C4, "Parents are taking home a baby whose clubfoot is in a serial cast. Which statement by the parents shows correct understanding of cast care at home?", [
+    ["We will keep the cast clean and dry and never put anything inside it, even if she seems itchy", true, "Clean, dry, and nothing inserted inside the cast is the guide's home cast rule."],
+    ["We will run a ruler under the edge to scratch if she gets fussy and itchy", false, "Objects inside a cast break skin in an area no one can see — the exact harm the rule prevents."],
+    ["We will soak the cast briefly at bath time so it softens and fits her growing leg", false, "A wet cast loses its shape and macerates skin; casts are kept dry."],
+    ["We will trim any rough cast edge ourselves with scissors to save a trip", false, "Cast edges are managed by the care team; home trimming can cut skin and weaken the cast."]
+  ], "ANSWER KEY — Correct answer: keep the cast clean and dry, with nothing put inside it. DETAILED RATIONALE — Each wrong option is a real home temptation (scratching, soaking, trimming) that converts a protective cast into a skin and infection risk. PRIORITY FRAMEWORK — Patient teaching evaluation: the correct statement protects the skin the cast covers.");
+
+S(C4, "A newborn's foot is fixed pointing downward and inward and cannot be brought to a normal position with gentle manipulation. Serial casting is planned. Which statement about this plan is accurate?", [
+    ["Early serial casting, followed by bracing, gradually brings the foot into position while the baby is young", true, "The guide's clubfoot treatment is early serial casting and bracing — started early, changed in series."],
+    ["Casting is only cosmetic and can be postponed until the child starts walking", false, "Delay lets the deformity set; the guide stresses early treatment, not waiting for walking age."],
+    ["A foot that cannot be manipulated into position is a normal newborn variant needing no treatment", false, "A fixed deformity that resists manipulation is true clubfoot, not a positional variant."],
+    ["The cast will be applied once, left for six months, and then removed permanently", false, "Serial means a series — casts are changed as the foot is progressively repositioned, with bracing after."]
+  ], "ANSWER KEY — Correct answer: early serial casting followed by bracing gradually corrects the foot. DETAILED RATIONALE — The discriminating fact is fixed versus positional: a foot that cannot be manipulated to neutral is a true clubfoot, and its treatment clock starts early. PRIORITY FRAMEWORK — Analyze Cues (Clinical Judgment): one test — can the foot be moved to normal? — separates variant from deformity.");
+
+M(C4, "A baby with hip dysplasia is starting a spica cast after a procedure. Which parent teaching points are correct? Select all that apply.", [
+    ["The cast immobilizes the hips in the prescribed position while they develop", true, "That is the spica cast's stated job in the guide."],
+    ["Check the toes for color, warmth, and movement and report changes promptly", true, "The same neurovascular checks used for any cast apply below a spica cast."],
+    ["Keep the cast clean and dry and protect its edges during diaper changes", true, "A spica cast sits in the diaper zone; keeping it clean and dry is daily survival care."],
+    ["Lift and turn the baby by the cast's crossbar to make handling easier", false, "A cast bar is not a handle; lifting by it can damage the cast and injure the child."],
+    ["Expect the cast to be removed and reapplied at home each week by the parents", false, "Cast changes are clinical procedures; parents care for the cast, they do not remove and reapply it."]
+  ], "ANSWER KEY — Correct answers: the cast immobilizes the hips as prescribed, toe checks continue, and the cast is kept clean and dry around diapering. DETAILED RATIONALE — Spica teaching merges two guide lists: hip positioning (immobilization as prescribed) and cast care (neurovascular checks, cleanliness, no objects or lifting by the cast). PRIORITY FRAMEWORK — Patient teaching: home care is correct when it protects both the position and the skin.");
+
+/* ===== C5 Metabolic (8 standalone) ===== */
+S(C5, "A newborn screen comes back positive for PKU on day 3 in a baby who looks completely well. The parents ask why anything must be done now for a baby who seems fine. Which response is most accurate?", [
+    ["The screen flags babies who need prompt confirmatory testing, and if PKU is confirmed, phenylalanine must be restricted before it can injure the developing brain", true, "That chains the guide's two PKU facts: screening is not a diagnosis but triggers confirmation, and untreated phenylalanine buildup injures the brain."],
+    ["A positive screen proves the diagnosis, so the baby should never have any protein or milk-based feeding again starting today", false, "Screening is not a diagnosis — confirmation comes first — and the diet restricts phenylalanine to prescribed amounts rather than banning all protein."],
+    ["Nothing is needed until symptoms appear, because a well-looking baby cannot be affected by PKU in the newborn period", false, "Waiting for symptoms means waiting for the brain injury the diet exists to prevent; appearance does not rule it out."],
+    ["The result is almost always a lab error in well babies, so the screen should simply be repeated at 6 months with a routine visit", false, "A positive screen is acted on promptly with confirmatory evaluation, not shelved for six months."]
+  ], "ANSWER KEY — Correct answer: the screen triggers prompt confirmatory testing, and confirmed PKU needs phenylalanine restriction to protect the brain. DETAILED RATIONALE — The guide's exam pearl decides this item: screening identifies who needs confirmation, even when the baby looks well. Treatment is a prescribed restriction with monitoring, started on confirmation — not total protein elimination and not watchful waiting. PRIORITY FRAMEWORK — Evaluate / teaching: distinguish a screening result from a diagnosis, then act on the timeline the condition imposes.");
+
+S(C5, "A 9-day-old infant is brought in with poor feeding, unusual sleepiness, and a sweet smell noticed on his breath and urine. He then has a brief seizure in the triage area. Which condition and response fit this picture?", [
+    ["Maple syrup urine disease — this is a metabolic crisis needing urgent team evaluation and specialist-directed diet management", true, "Sweet odor, poor feeding, lethargy, and seizures are the guide's MSUD crisis picture; the response is urgent evaluation."],
+    ["Classic galactosemia — the sweet smell is from milk sugar, and he only needs his formula changed at the next visit", false, "Galactosemia presents with vomiting, jaundice, and liver injury after milk exposure — not a sweet odor with seizures — and it is not a next-visit problem either."],
+    ["PKU, because a seizure at his age proves phenylalanine damage, so his parents should stop all feeds until his level is drawn next week", false, "PKU injures the brain gradually when untreated; it does not present as a sweet-smelling crisis with seizures in the second week, and feeds are never stopped on a parent's own plan."],
+    ["A simple viral illness — the sweet smell is from fever, and he can go home with fluids and rest", false, "A seizing, lethargic infant with a metabolic odor is not discharged as a viral illness; the cluster demands urgent evaluation."]
+  ], "ANSWER KEY — Correct answer: MSUD in metabolic crisis — urgent evaluation. DETAILED RATIONALE — The guide assigns each metabolic disorder one signature: MSUD owns the sweet odor plus crisis signs (poor feeding, lethargy, seizures) because leucine, isoleucine, and valine cannot be broken down. PRIORITY FRAMEWORK — ABCs / urgent change: seizures and lethargy in a newborn are escalated first; naming the disorder guides what the team does next.");
+
+S(C5, "A breastfed newborn develops vomiting and jaundice at 5 days, and her liver is enlarging. Screening suggests classic galactosemia. Which action is the priority while confirmation is arranged?", [
+    ["Stop the galactose-containing feeds and move to the prescribed galactose-free nutrition, with metabolic follow-up", true, "Milk exposure drives this disorder; the guide's care is prompt prescribed galactose-free nutrition and metabolic follow-up."],
+    ["Continue breastfeeding but add extra water after feeds to dilute the galactose she takes in", false, "Dilution does not remove galactose, and water is not a treatment; continued milk exposure continues the liver injury."],
+    ["Wait for confirmatory results before changing any feeding, since she is still alert", false, "With vomiting, jaundice, and an enlarging liver, exposure stops on suspicion — waiting lets a treatable injury progress."],
+    ["Switch her to a phenylalanine-restricted formula, because all metabolic diets work the same way", false, "Each disorder restricts its own substrate; a PKU formula does not remove galactose."]
+  ], "ANSWER KEY — Correct answer: stop galactose feeds and start prescribed galactose-free nutrition with metabolic follow-up. DETAILED RATIONALE — Galactosemia's chain is exposure → vomiting, jaundice, liver injury, possible sepsis. Removing the substrate is the intervention, and it is disorder-specific. PRIORITY FRAMEWORK — Take Action (Clinical Judgment): when a feed is the toxin, the feed stops first.");
+
+M(C5, "Which teaching points are correct for parents whose infant has confirmed PKU? Select all that apply.", [
+    ["Phenylalanine is limited to prescribed amounts, using medical nutrition products as directed", true, "Restriction to prescribed amounts with medical nutrition is the guide's PKU diet."],
+    ["Blood levels are monitored on the specialist's schedule, even when the child seems well", true, "Monitoring is part of the treatment; wellness does not replace level checks."],
+    ["The diet can be relaxed on holidays once the child is old enough to enjoy family foods", false, "Unprescribed relaxation re-exposes the brain to phenylalanine; the restriction is a prescription, not a preference."],
+    ["Regular table foods high in protein are a concern because they carry phenylalanine", true, "Protein foods are the phenylalanine source families must learn to count and limit as prescribed."],
+    ["If a level comes back high once, the diet has failed and can be stopped altogether", false, "A high level triggers diet review with the specialist, not abandonment of the only protective treatment."]
+  ], "ANSWER KEY — Correct answers: prescribed phenylalanine restriction with medical nutrition, scheduled level monitoring, and awareness that protein foods carry phenylalanine. DETAILED RATIONALE — The teaching mirrors the treatment's three legs: restrict, substitute with medical nutrition, and monitor. Both wrong options loosen the prescription — by calendar or by discouragement. PRIORITY FRAMEWORK — Patient teaching evaluation: adherence teaching is correct when it keeps the prescription intact.");
+
+S(C5, "A metabolic specialist explains that a newborn's screening panel covers PKU, MSUD, and galactosemia together. A parent asks why three different conditions share one blood spot. Which answer is most accurate?", [
+    ["Each condition lets a different substance build up that can injure the baby, and early detection lets treatment start before that injury happens", true, "That is the shared logic of the panel in the guide: three different blocked pathways, one principle — detect and treat before damage."],
+    ["All three conditions are caused by the same missing enzyme, so one diet will treat whichever one appears", false, "The enzymes and restricted substances differ by condition; diets are not interchangeable."],
+    ["The three conditions are screened together because they are the most common causes of newborn jaundice", false, "Jaundice belongs mainly to one of them; the panel exists because all three are treatable when caught early, not because of jaundice."],
+    ["The blood spot diagnoses all three conditions with certainty, so no further testing will be needed", false, "Screening is not diagnosis; positive screens lead to confirmatory evaluation for whichever condition flagged."]
+  ], "ANSWER KEY — Correct answer: each blocks a different substance, and early detection allows treatment before injury. DETAILED RATIONALE — Phenylalanine, the branched-chain amino acids, and galactose are three different accumulations with three different diets — united by the screening principle the guide states. PRIORITY FRAMEWORK — Teaching accuracy: the shared principle is early detection, not a shared enzyme or diet.");
+
+S(C5, "An infant with MSUD is admitted during an illness with vomiting and poor intake. His parents say his special diet has been hard to keep up while he is sick. Which nursing priority is correct?", [
+    ["Escalate his intake change and symptoms to the team promptly, because illness and missed diet control can tip him into metabolic crisis", true, "The guide names metabolic crisis as urgent; a sick MSUD infant who is off his prescribed diet is moving toward it."],
+    ["Reassure the parents that a few days off the diet during illness will not matter at his age or at any age in childhood", false, "Illness is precisely when control matters most; reassurance here delays the escalation the situation needs."],
+    ["Offer regular formula to make up his missed calories until he feels better and restart the special diet once his appetite returns", false, "Regular formula contains the very amino acids he cannot break down; calories must come through the specialist's plan."],
+    ["Hold all nutrition until the specialist rounds tomorrow, to avoid giving anything unsafe, even if he seems hungry tonight", false, "Holding everything for a day in a vomiting infant creates its own emergency; the team directs nutrition now, not tomorrow."]
+  ], "ANSWER KEY — Correct answer: escalate promptly — illness plus lost diet control risks metabolic crisis. DETAILED RATIONALE — In MSUD the dangerous combination is catabolic illness and uncontrolled intake of leucine, isoleucine, and valine. The nurse's priority is recognition and escalation with specialist-directed nutrition. PRIORITY FRAMEWORK — Safety / report promptly: know which chronic conditions decompensate during ordinary illness.");
+
+M(C5, "Which findings belong to which metabolic disorder? Select the statements that are accurate.", [
+    ["A sweet odor with poor feeding and lethargy fits maple syrup urine disease", true, "The sweet odor is MSUD's signature in the guide."],
+    ["Vomiting, jaundice, and liver injury after milk feeds fit classic galactosemia", true, "Galactose exposure produces exactly that sequence in the guide."],
+    ["A musty pattern of gradual developmental injury when untreated fits PKU", true, "PKU's untreated course is accumulating phenylalanine injuring the developing brain over time."],
+    ["Galactosemia is treated by restricting phenylalanine to prescribed amounts", false, "Phenylalanine restriction is PKU's diet; galactosemia restricts galactose."],
+    ["MSUD is the disorder in which the baby cannot process galactose from milk", false, "That description belongs to galactosemia; MSUD involves leucine, isoleucine, and valine."]
+  ], "ANSWER KEY — Correct answers: sweet odor = MSUD; milk-triggered vomiting/jaundice/liver injury = galactosemia; gradual brain injury from phenylalanine = PKU. DETAILED RATIONALE — The two wrong options swap the substrates — the classic metabolic mix-up. Each disorder is safest when its odor, trigger, and restricted substance stay matched. PRIORITY FRAMEWORK — Analyze Cues (Clinical Judgment): in paired look-alikes, the discriminating detail is the substance involved.");
+
+S(C5, "A newborn's screen is drawn before discharge at 30 hours of age. The charge nurse reviews the plan with a new nurse. Which statement about newborn screening is correct?", [
+    ["A positive screen means the baby needs prompt confirmatory evaluation, even if the baby looks perfectly well", true, "That is the guide's exam pearl, word for word in meaning: screening identifies who needs confirmation, regardless of appearance."],
+    ["A negative screen guarantees the baby does not have any metabolic condition for life", false, "Screening covers listed conditions within its limits; it is not a lifetime guarantee against all metabolic disease."],
+    ["Screening results replace the need for confirmatory testing when the laboratory is confident", false, "Confidence does not convert a screen into a diagnosis; confirmation is a separate step."],
+    ["Screening is only done on babies who already show symptoms of a metabolic problem", false, "The panel is done on newborns generally — its purpose is finding affected babies before symptoms."]
+  ], "ANSWER KEY — Correct answer: a positive screen requires prompt confirmatory evaluation even in a well-appearing baby. DETAILED RATIONALE — Every wrong option breaks the screening concept in a different direction: over-trusting a negative, over-calling a positive, or restricting screening to symptomatic babies. PRIORITY FRAMEWORK — Evaluate: screening sorts risk; only confirmatory testing diagnoses.");
+
+/* ===== C6 Down Syndrome (6 standalone) ===== */
+S(C6, "A newborn with Down syndrome is hypotonic and feeds slowly, with milk pooling in his mouth. Which feeding plan is most appropriate?", [
+    ["Support feeding with positioning and pacing, allow extra time, and monitor intake closely", true, "Hypotonia and feeding difficulty are the guide's Down syndrome pair; supported, unhurried feeding with intake monitoring answers both."],
+    ["Feed him quickly on a strict schedule so each feed is finished before he tires", false, "Speed works against a hypotonic baby; fatigue and poor coordination call for pacing, not rushing."],
+    ["Hold all oral feeds until his muscle tone improves with age", false, "Tone improves slowly; withholding oral feeding removes nutrition and feeding practice he needs now, with no order or indication given."],
+    ["Feed him lying flat so gravity does the work his muscles cannot", false, "Flat feeding raises aspiration risk in a baby whose coordination is already weak."]
+  ], "ANSWER KEY — Correct answer: supported, paced feeding with close intake monitoring. DETAILED RATIONALE — The guide names hypotonia and feeding difficulties as common in Down syndrome; the nursing response is support and surveillance, not speed, withholding, or flat positioning. PRIORITY FRAMEWORK — Generate Solutions (Clinical Judgment): match the feeding plan to the baby's actual limitation — tone and coordination.");
+
+M(C6, "A 3-week-old infant with Down syndrome is seen for poor weight gain. His mother reports he breathes fast during feeds, sweats on his forehead while feeding, and has to stop often to rest. Which findings should the nurse treat as possible heart-problem cues needing prompt provider review? Select all that apply.", [
+    ["Breathing fast during feeds in an infant being followed for an associated heart condition", true, "Down syndrome care includes screening for associated heart conditions; tachypnea with feeds is a working-heart cue, not a feeding-style note."],
+    ["Sweating during feeding, which shows the feed is costing him more effort than it should", true, "Feeding is an infant's exercise test; sweating and fatigue during it are classic strain cues."],
+    ["Needing frequent rests and then falling asleep before finishing feeds, with poor weight gain", true, "Fatigue plus poor gain completes the pattern of a heart that cannot keep up with feeding demands."],
+    ["A soft, floppy muscle tone when he is picked up between feeds", false, "Hypotonia is his baseline Down syndrome finding, not a new heart cue; it was present from birth and is not part of this change."],
+    ["A cheerful, alert period after a good nap", false, "Alertness after rest is reassuring and is not a cue of cardiac strain."]
+  ], "ANSWER KEY — Correct answers: fast breathing during feeds, sweating during feeds, and feeding fatigue with poor weight gain. DETAILED RATIONALE — The guide directs screening for associated heart conditions in Down syndrome; this item applies that screening mindset to a change at home. The new cluster is exertional — it appears when he feeds and eases when he rests — while hypotonia is his unchanged baseline. PRIORITY FRAMEWORK — Recognize Cues (Clinical Judgment): separate the new exertional pattern from the baby's known baseline findings.");
+
+S(C6, "A father, holding his newborn daughter with Down syndrome for the first time, says quietly, 'We were hoping for a normal baby.' Which response is most therapeutic?", [
+    ["Acknowledge his feelings, and let him know the team will support his daughter and their family as they get to know her", true, "A respectful, factual, supportive response — the guide's standard — validates grief without stereotyping the child's potential."],
+    ["Tell him she will never be able to learn like other children, so it is best to lower expectations now", false, "Predicting inability stereotypes her potential, which the guide explicitly warns against."],
+    ["Tell him the diagnosis must be someone's fault in the pregnancy and the team will find out whose", false, "Blame has no place in this conversation and is factually wrong; trisomy 21 is a chromosome condition."],
+    ["Change the subject to her feeding schedule so he does not dwell on the diagnosis", false, "Deflecting leaves his stated feeling unanswered at the moment he most needs acknowledgment."]
+  ], "ANSWER KEY — Correct answer: acknowledge his feelings and offer the team's support for his daughter and family. DETAILED RATIONALE — The therapeutic move pairs honesty about the condition with refusal to cap the child's future. Blame, stereotyped predictions, and deflection each fail one side of that pair. PRIORITY FRAMEWORK — Therapeutic communication: validate first, inform second, never stereotype.");
+
+S(C6, "A nurse is explaining a newborn's Down syndrome diagnosis to her parents. Which statement about the cause is accurate?", [
+    ["She has extra genetic material from chromosome 21, which is why it is also called trisomy 21", true, "The guide's definition: extra chromosome 21 material, by trisomy, mosaicism, or translocation."],
+    ["She is missing a chromosome, and the missing piece is what causes the features", false, "Down syndrome is extra material, not a missing chromosome — the direction is reversed."],
+    ["It was caused by an infection her mother had, which changed the baby's chromosomes", false, "Infection does not rewrite chromosome number; this explanation invents a cause and invites blame."],
+    ["It happens only when both parents carry the same faulty gene, like other recessive conditions", false, "Most cases are a chromosome-number event, not a two-carrier recessive pattern."]
+  ], "ANSWER KEY — Correct answer: extra genetic material from chromosome 21 (trisomy 21). DETAILED RATIONALE — Direction and mechanism both matter: extra, not missing; chromosomal, not infectious or recessive-carrier. Accurate cause teaching protects the family from blame myths. PRIORITY FRAMEWORK — Teaching accuracy: get the direction of the genetic change right before anything else.");
+
+S(C6, "Parents of a newborn with Down syndrome ask what to expect about her development. Which answer is most appropriate?", [
+    ["Children vary widely; early intervention and follow-up will support development, and the team will follow her progress with you", true, "Variation is normal and early intervention is the guide's named support — honest without capping her potential."],
+    ["She will reach every milestone on the same schedule as other children, guaranteed", false, "Guaranteeing a typical schedule is not honest; delays are common even though potential must not be stereotyped."],
+    ["Developmental expectations do not matter, because nothing can influence how she progresses", false, "Early intervention exists precisely because support influences progress; fatalism removes it."],
+    ["She should be kept home from all group programs so she is not compared with other children", false, "Isolation is not protective care; supported participation and intervention are the plan."]
+  ], "ANSWER KEY — Correct answer: development varies, and early intervention plus follow-up will support her. DETAILED RATIONALE — The guide holds two truths together: variation is normal, and developmental potential must not be stereotyped. The answer honors both — no guarantees, no ceilings. PRIORITY FRAMEWORK — Therapeutic communication / anticipatory guidance: honest range, active support, no labels on potential.");
+
+M(C6, "Parents of a newborn with Down syndrome are practicing handling before discharge. Because of her low muscle tone, which handling and safety teaching points are correct? Select all that apply.", [
+    ["Support her head and trunk fully whenever she is lifted, because her tone will not do it for her yet", true, "Hypotonia means the baby's own muscles contribute less to holding her up; the handler supplies the support."],
+    ["Keep her well supported and supervised during tummy time rather than leaving her flat and unattended", true, "A hypotonic baby tires and cannot clear her face as reliably; supervised, supported floor time is the safe version."],
+    ["Feed her in a supported, fairly upright position and watch for fatigue during feeds", true, "Position and pacing protect a baby whose tone and coordination make feeding hard work."],
+    ["Let her dangle briefly by her arms during play so her muscles learn to hold on", false, "Dangling a hypotonic infant risks injury and teaches nothing; support is the rule, not traction."],
+    ["Prop her to sleep on her stomach so her head stays turned to one side", false, "Sleep position teaching follows safe-sleep rules regardless of tone; prone sleeping is not a tone treatment."]
+  ], "ANSWER KEY — Correct answers: full head/trunk support on lifting, supervised supported tummy time, and supported upright feeding with fatigue checks. DETAILED RATIONALE — Every correct point is hypotonia translated into a handling rule: the adult supplies what tone does not. The wrong options either load her joints unsafely or borrow a sleep position that safe-sleep teaching forbids. PRIORITY FRAMEWORK — Safety / patient teaching: handling plans are built from the baby's actual physical limitation.");
+
+/* ===== C7 Hemolytic Disease (2 standalone) ===== */
+S(C7, "A mother with type O blood delivers a baby with type A blood. At 18 hours the baby is jaundiced, and the team suspects ABO incompatibility. Which explanation of what is happening is most accurate?", [
+    ["Maternal antibodies are coating and breaking down the baby's red blood cells, releasing bilirubin faster than the newborn liver can clear it", true, "ABO hemolysis in the guide: mother O, infant A or B, antibody-driven red cell breakdown, rising bilirubin."],
+    ["The baby's type A blood is rejecting the mother's milk, and the jaundice will stop when feeding stops", false, "Feeding is not the mechanism and must not be stopped; the breakdown is antibody-driven hemolysis."],
+    ["The baby's liver was damaged by the type difference during delivery and cannot make red blood cells", false, "The liver is overwhelmed by bilirubin from hemolysis; it is not a delivery injury and red cell production is not the failure."],
+    ["Type A babies always turn yellow on the first day, so this is a normal variation needing no evaluation", false, "Jaundice in the first 24 hours is never waved off as normal; it requires prompt bilirubin measurement and evaluation."]
+  ], "ANSWER KEY — Correct answer: maternal antibodies are hemolyzing the baby's red cells, releasing bilirubin. DETAILED RATIONALE — ABO incompatibility follows the guide's pattern (O mother, A or B baby) and shares hemolytic disease's chain: antibody coating, breakdown, anemia, and bilirubin load. First-day jaundice makes evaluation mandatory. PRIORITY FRAMEWORK — Analyze Cues (Clinical Judgment): mechanism first — hemolysis explains the timing and the color together.");
+
+M(C7, "The laboratory reports are back on a jaundiced newborn and her Rh-negative mother. Which interpretations are accurate? Select all that apply.", [
+    ["A positive direct Coombs (DAT) means antibody is attached to the baby's red blood cells", true, "The guide defines the direct test by what it finds: antibody on the infant's red cells."],
+    ["An indirect Coombs detects antibodies circulating in the mother's serum", true, "The indirect test's sample and target are the mother's serum antibodies, per the guide."],
+    ["A positive DAT in the baby proves the mother can still be given RhoGAM to reverse the hemolysis", false, "RhoGAM prevents sensitization; it does not reverse antibody coating or hemolysis already under way."],
+    ["A rising bilirubin with a falling hemoglobin fits ongoing hemolysis", true, "Breakdown releases bilirubin while consuming red cells — the paired lab direction of hemolytic disease."],
+    ["The direct and indirect Coombs tests measure the same sample and can be used interchangeably", false, "They test different samples (baby's cells versus mother's serum) and answer different questions."]
+  ], "ANSWER KEY — Correct answers: DAT = antibody on the baby's red cells; indirect Coombs = antibodies in maternal serum; rising bilirubin with falling hemoglobin fits hemolysis. DETAILED RATIONALE — The two tests are a matched pair families and students swap: direct looks at the baby's cells, indirect at the mother's serum. RhoGAM's prevention-only role is the third fact the item guards. PRIORITY FRAMEWORK — Analyze Cues (Clinical Judgment): keep paired tests separated by whose sample each one examines.");
+
+/* ===== CASE B (AMBER-CASE2) — Elena: Rh hemolytic disease under phototherapy ===== */
+var CASE_B = "CASE STUDY — Elena: Yellow at Ten Hours. Baby girl Elena was born at term weighing 3,410 g to an Rh-negative mother whose pregnancy antibody screen turned positive in the third trimester. Elena is Rh-positive. Jaundice was noted at 10 hours of age. Her direct Coombs test is positive, her hemoglobin is drifting down, and her serum bilirubin has risen at each check despite feeding attempts. She is sleepy, feeds weakly, and has just been started on phototherapy while the team follows her bilirubin trend and watches for bilirubin toxicity.";
+
+M(C7, "Which findings in Elena's picture are cues that require action now? Select all that apply.", [
+    ["Jaundice first noted at 10 hours of age", true, "Jaundice inside the first 24 hours is pathologic until proven otherwise and demands prompt bilirubin evaluation."],
+    ["A positive direct Coombs test in an Rh-positive baby of a sensitized Rh-negative mother", true, "Antibody on her red cells plus the sensitized Rh pairing confirms hemolysis is driving the picture."],
+    ["Bilirubin rising at every check despite feeding attempts", true, "A rising trend under way is the treatment-decision data — it is not a level to simply watch."],
+    ["Hemoglobin drifting downward", true, "Falling hemoglobin is the anemia half of hemolysis and pairs with the rising bilirubin."],
+    ["A birth weight of 3,410 g at term", false, "3,410 g is an ordinary term weight and is not an action cue in this picture."],
+    ["Sleepiness with weak feeding in a jaundiced newborn", true, "Lethargy and poor feeding are early bilirubin-toxicity behaviors, not just tiredness."]
+  ], "ANSWER KEY — Correct answers: jaundice at 10 hours, positive direct Coombs with the sensitized Rh pairing, bilirubin rising at each check, hemoglobin drifting down, and sleepiness with weak feeding. DETAILED RATIONALE — Recognize Cues separates the hemolysis evidence (timing, DAT, trend, anemia, behavior) from the one neutral fact, her normal term weight. PRIORITY FRAMEWORK — Recognize Cues (Clinical Judgment): act on the cluster that proves an active, progressing process.", { scen: CASE_B, grp: "AMBER-CASE2" });
+
+S(C7, "Elena's grandmother asks why the blood test on the baby's cells matters if the problem is the mother's antibodies. Which explanation is most accurate?", [
+    ["The direct Coombs test shows the mother's antibodies have already attached to Elena's red blood cells, which is why those cells are being destroyed", true, "That is the DAT's meaning in the guide: antibody identified on the infant's red blood cells."],
+    ["The test measures how much bilirubin is stored in Elena's liver, and a positive result means the liver has failed", false, "The DAT detects antibody on red cells; it does not measure liver bilirubin or diagnose liver failure."],
+    ["A positive result means Elena's own immune system is making antibodies against her mother's blood type", false, "The antibodies are maternal in origin; the newborn is the target, not the producer."],
+    ["The test only confirms Elena's blood type, which the team already knew from the cord blood", false, "Blood typing and the DAT are different tests; the DAT's finding is antibody coating, not the type itself."]
+  ], "ANSWER KEY — Correct answer: the DAT shows maternal antibody attached to Elena's red cells, marking them for destruction. DETAILED RATIONALE — Analyze Cues connects the mother's serum antibodies (indirect test) to the baby's coated cells (direct test) to the falling hemoglobin and rising bilirubin. PRIORITY FRAMEWORK — Analyze Cues (Clinical Judgment): one mechanism, proven at two points in the chain.", { scen: CASE_B, grp: "AMBER-CASE2" });
+
+M(C7, "Six hours into phototherapy, Elena becomes harder to rouse, her cry turns high-pitched, and her back arches during handling. Which statements about this change are accurate? Select all that apply.", [
+    ["High-pitched cry, lethargy, and arching are signs of possible bilirubin neurotoxicity", true, "The guide lists exactly these — high-pitched cry, lethargy, arching, abnormal tone — as neurotoxicity warnings."],
+    ["This change must be escalated to the provider immediately, not rechecked next shift", true, "Possible neurotoxicity is an urgent escalation; kernicterus, the permanent injury, is what the team is racing."],
+    ["The arching is most likely just hunger, so she should be fed and observed for another hour first", false, "Hunger does not explain arching with a high-pitched cry and deepening lethargy in a baby whose bilirubin has been climbing."],
+    ["These signs mean the phototherapy lights caused brain damage and should be switched off permanently", false, "The signs point to bilirubin, not the lights; stopping treatment without orders would remove the therapy lowering the bilirubin."],
+    ["Tone and alertness should be documented and trended with the bilirubin results", true, "Neurological findings are charted and trended alongside bilirubin so the team sees both curves together."]
+  ], "ANSWER KEY — Correct answers: the cluster suggests possible bilirubin neurotoxicity, it is escalated immediately, and tone/alertness are documented and trended with bilirubin. DETAILED RATIONALE — Prioritize Hypotheses: among all explanations for a change in a jaundiced baby, neurotoxicity is the one that cannot wait, because its end state — kernicterus — is permanent brain injury. PRIORITY FRAMEWORK — Prioritize Hypotheses (Clinical Judgment): rule in the most dangerous explanation first when the signs fit it.", { scen: CASE_B, grp: "AMBER-CASE2" });
+
+M(C7, "Elena is receiving phototherapy with overhead lights. Which nursing measures are part of correct phototherapy care for her? Select all that apply.", [
+    ["Verify the order and device setup before and during treatment", true, "Verifying order and device is the guide's first phototherapy step."],
+    ["Keep her eyes protected while the overhead lights are on", true, "Eye protection for overhead lights is a named phototherapy requirement."],
+    ["Maximize exposed skin while keeping her temperature monitored", true, "Skin exposure does the work; temperature is monitored because the setup changes her thermal balance."],
+    ["Track intake, output, daily weight, and repeat bilirubin levels", true, "The guide's monitoring set: intake/output, feeding, weight, and repeat bilirubin."],
+    ["Offer plain water between feeds to help flush the bilirubin out", false, "The guide is explicit: no plain water during phototherapy care."],
+    ["Support her mother to keep feeding her during treatment breaks", true, "Feeding and bonding are supported through phototherapy, not suspended by it."]
+  ], "ANSWER KEY — Correct answers: verify order/device, eye protection, skin exposure with temperature monitoring, intake/output/weight/repeat bilirubin tracking, and supported feeding. DETAILED RATIONALE — Generate Solutions assembles the guide's full phototherapy bundle; the single wrong option is the one the guide names as an exclusion — plain water. Sunlight exposure would be the other named exclusion. PRIORITY FRAMEWORK — Generate Solutions (Clinical Judgment): a treatment plan is complete when its monitoring set travels with it.", { scen: CASE_B, grp: "AMBER-CASE2" });
+
+S(C7, "The provider asks whether Elena's mother should receive Rh immune globulin after this delivery. Her third-trimester screen showed she already has anti-Rh antibodies. Which answer is correct?", [
+    ["No — Rh immune globulin prevents sensitization, and it does not help once antibodies already exist", true, "The guide's boundary: RhoGAM is prevention for eligible unsensitized patients, not treatment for existing antibodies."],
+    ["Yes — a double dose now can remove the antibodies she has already formed", false, "No dose removes formed antibodies; that is the misconception this item exists to catch."],
+    ["Yes — she should receive it, because it will treat Elena's hemolysis through the breast milk", false, "RhoGAM is given to the mother for future-pregnancy prevention and does not treat the current baby's hemolysis by any route."],
+    ["No — because RhoGAM is only ever given during pregnancy, never after delivery", false, "The reasoning is wrong even though the answer direction matches: postpartum dosing within 72 hours is a standard window for unsensitized mothers — she is excluded by her antibodies, not by the calendar."]
+  ], "ANSWER KEY — Correct answer: no — Rh immune globulin cannot help once sensitization has occurred. DETAILED RATIONALE — Take Action requires checking the precondition before the intervention: unsensitized status. Her positive screen removes her eligibility, while the usual windows (about 28 weeks, within 72 hours after delivery) apply to mothers without antibodies. PRIORITY FRAMEWORK — Take Action (Clinical Judgment): verify the precondition before giving a preventive treatment.", { scen: CASE_B, grp: "AMBER-CASE2" });
+
+S(C7, "After two days of phototherapy, Elena's bilirubin has fallen at three consecutive checks, she is waking for feeds, and her hemoglobin is stable. Her parents ask whether this means she is out of danger. Which response is most accurate?", [
+    ["Her trend is genuinely improving — bilirubin down, feeding and alertness better, hemoglobin stable — and the team will keep following her levels and follow-up plan", true, "Evaluate Outcomes reads all four data lines together: level, behavior, feeding, and hemoglobin all moving the right way, with surveillance continuing."],
+    ["Yes, completely — a falling bilirubin means no further checks are needed after discharge or at any follow-up visit", false, "Improvement is not the end of surveillance; bilirubin follow-up after discharge is part of hemolytic disease care."],
+    ["No — a falling bilirubin in hemolytic disease always means the disease is hiding beneath the surface and getting worse", false, "That reverses the evidence; the trend plus her behavior and stable hemoglobin describe real improvement."],
+    ["Her improvement proves the phototherapy was unnecessary from the start and should not have been started at all", false, "A treatment working is not evidence it was unneeded — her bilirubin was rising before it began."]
+  ], "ANSWER KEY — Correct answer: she is genuinely improving on every tracked line, and follow-up continues. DETAILED RATIONALE — Evaluate Outcomes compares the current picture with the case's opening one: rising has become falling, sleepy has become waking to feed, drifting hemoglobin has stabilized. The conclusion is improvement with continued surveillance, not discharge from attention. PRIORITY FRAMEWORK — Evaluate Outcomes (Clinical Judgment): judge a treatment by the trend of every measure it was meant to move.", { scen: CASE_B, grp: "AMBER-CASE2" });
+
+/* ===== C8 Phototherapy, Macrosomia, Perinatal Problems (5 standalone) ===== */
+S(C8, "A baby born to a mother with diabetes weighs 4,580 g. At 2 hours of age he is jittery and slightly lethargic. The nurse converts his weight: 4,580 g = 4.58 kg, and 4.58 x 2.2 = about 10.1 lb. Which action is the priority?", [
+    ["Check his blood glucose promptly per policy and assess his stability, because he is macrosomic and showing hypoglycemia signs", true, "Over 4,000 g is macrosomia; the guide pairs it with hypoglycemia monitoring, and jitteriness with lethargy are the signs to act on after the conversion confirms his size class."],
+    ["Offer a large feeding first, since a baby of 10.1 lb mainly needs calories, and check glucose only if he stays jittery", false, "Feeding may follow, but jittery plus lethargic in a macrosomic infant of a diabetic mother calls for a glucose check per policy before attributing signs to hunger."],
+    ["Reassure the mother that 4.58 kg is a normal term weight, so the jitteriness is just newborn adjustment", false, "The conversion is the trap: 4,580 g is above the 4,000 g macrosomia line, not a normal weight to wave off."],
+    ["Place him under phototherapy, because large babies are at risk for jaundice in the first hours", false, "Phototherapy treats bilirubin, which is not this baby's presenting problem; his signs point to glucose."]
+  ], "ANSWER KEY — Correct answer: check glucose promptly per policy and assess stability. DETAILED RATIONALE — CONVERSION: 4,580 g ÷ 1,000 = 4.58 kg; 4.58 kg × 2.2 = 10.076, about 10.1 lb. A weight above 4,000 g is macrosomia, and the guide pairs macrosomia with birth-injury and hypoglycemia risk. His jitteriness and lethargy are the hypoglycemia cues. PRIORITY FRAMEWORK — ABCs / safety: convert the weight, classify the baby, then act on the metabolic risk his class carries.");
+
+S(C8, "A term baby born at 39 weeks weighs 4,240 g, plotted above the 90th percentile for her gestational age. Her glucose checks are being done per policy and she is feeding. Which classification and plan are correct?", [
+    ["She is large for gestational age, and the plan is continued glucose monitoring with observation for birth injury", true, "Above the 90th percentile for gestation is LGA by the guide's definition, and macrosomia-range weight carries the glucose and birth-injury watch."],
+    ["She is appropriate for gestational age, because 4,240 g converted to pounds is only about 9.3 lb", false, "The conversion is right (about 9.3 lb) but the class is wrong: above the 90th percentile for her gestation is LGA, however ordinary the pounds figure sounds."],
+    ["She is small for gestational age, because her weight must be judged only against her length", false, "SGA is the below-10th-percentile class; she is above the 90th, and length is not the classifying measure here."],
+    ["She cannot be classified until she is weighed again at one week of age", false, "Birth weight for gestational age is classified from the birth weight and gestation, both already known."]
+  ], "ANSWER KEY — Correct answer: large for gestational age, with continued glucose monitoring and birth-injury observation. DETAILED RATIONALE — CONVERSION: 4,240 g ÷ 1,000 = 4.24 kg; 4.24 kg × 2.2 = 9.328, about 9.3 lb. The pounds figure sounds ordinary, but classification runs on grams against the gestational-age percentile: above the 90th percentile is LGA, and above 4,000 g is also the macrosomia range the guide flags for hypoglycemia and birth injury. PRIORITY FRAMEWORK — Analyze Cues (Clinical Judgment): classify by the measure the definition uses — percentile for gestation — not by how the converted number feels.", { _weight: true });
+
+S(C8, "A cesarean-born term newborn is 3 hours old with a respiratory rate of 68, mild grunting, and slight retractions. Her color is pink on room air and she is otherwise alert. The team is evaluating her for transient tachypnea. Which statement about the nursing role is most accurate?", [
+    ["Assess and monitor her breathing closely and report worsening work of breathing, since other causes must be excluded before the picture is called transient", true, "The guide frames TTN as delayed fluid clearance — often after cesarean birth — whose tachypnea, grunting, and retractions require assessment and exclusion of other causes."],
+    ["Reassure the parents it is definitely TTN and no further assessment is needed, because cesarean babies always breathe fast on the first day", false, "'Definitely' overstates it: the same signs can belong to other conditions, which is why evaluation is part of the picture."],
+    ["Suction her airway deeply on a schedule, because retained lung fluid must be removed by the nurse", false, "Deep scheduled suctioning is not TTN care and can harm a newborn airway; monitoring and support are the nursing role."],
+    ["Restrict all feeding permanently, because a tachypneic newborn can never feed safely", false, "Feeding decisions follow her respiratory status and the team's plan; 'permanently' is not a TTN rule."]
+  ], "ANSWER KEY — Correct answer: monitor breathing closely and report worsening work, with other causes excluded by the team. DETAILED RATIONALE — TTN's signs are real respiratory findings even when the cause is benign; the guide's caution is that tachypnea, grunting, and retractions require assessment rather than assumption. PRIORITY FRAMEWORK — ABCs: breathing findings are monitored on their own merits until the evaluation settles the cause.");
+
+M(C8, "A newborn delivered through thick meconium-stained fluid is limp at birth with poor respiratory effort. The resuscitation team is at the bedside. Which statements about her care are accurate? Select all that apply.", [
+    ["The priority is establishing ventilation, led by the neonatal resuscitation team", true, "The guide states the resuscitation team prioritizes ventilation when a meconium-exposed baby is not breathing well."],
+    ["Routine suctioning is not done merely because meconium was present in the fluid", true, "The guide is explicit: no routine suctioning just for meconium exposure."],
+    ["Her breathing difficulty after meconium exposure fits meconium aspiration syndrome and needs close respiratory monitoring", true, "MAS is breathing difficulty after meconium exposure — monitoring follows resuscitation."],
+    ["Because she is limp, the team should delay ventilation until deep suctioning has fully cleared her airway", false, "Delaying ventilation for prolonged suctioning reverses the priority; ventilation is what a limp, poorly breathing newborn needs first."],
+    ["If she had been crying and breathing well, usual newborn care with observation would have been appropriate", true, "The guide's contrast: a vigorous meconium-exposed baby gets usual care and observation, not routine suction."]
+  ], "ANSWER KEY — Correct answers: ventilation is the priority, no routine suctioning for meconium alone, MAS monitoring after resuscitation, and usual care would have fit a vigorous baby. DETAILED RATIONALE — The item turns on vigor: the same exposure leads to opposite actions depending on how the baby is breathing. Generate Solutions means matching the response to the baby in front of the team. PRIORITY FRAMEWORK — ABCs (Clinical Judgment): ventilation before instrumentation, always.", {});
+
+S(C8, "A preterm infant in the NICU, born at 30 weeks, suddenly becomes apneic and lethargic, and his blood pressure is unstable. The team suspects an intracranial hemorrhage. Which nursing action is most appropriate at this moment?", [
+    ["Treat this as urgent — support his stability, notify the team immediately, and continue close monitoring", true, "Apnea, seizures, lethargy, or sudden instability in a premature infant are the guide's urgent ICH presentation, demanding immediate escalation."],
+    ["Document the episode and reassess at the next scheduled care time, since preterm babies often have apnea", false, "Apnea alone can be a preterm pattern, but apnea with lethargy and unstable pressure is the sudden-instability picture the guide calls urgent."],
+    ["Feed him a small amount to raise his energy, then recheck his alertness", false, "Feeding an apneic, lethargic preterm infant risks aspiration and delays the urgent response."],
+    ["Lower his incubator temperature to slow any bleeding inside the skull", false, "Temperature manipulation is not a treatment for intracranial hemorrhage and adds cold stress to an unstable preterm infant."]
+  ], "ANSWER KEY — Correct answer: urgent escalation with stability support and close monitoring. DETAILED RATIONALE — Prematurity is the ICH risk factor, and its presentation is the change: apnea, lethargy, instability. Recognizing the delta from his baseline is what makes this urgent rather than routine preterm apnea. PRIORITY FRAMEWORK — ABCs / report immediately: sudden instability in a high-risk infant is escalated at once.");
+
+/* ===== CASE A (AMBER-CASE1) — Noah: NAS/NOWS, day 2 ===== */
+var CASE_A = "CASE STUDY — Noah: Too Wired to Sleep. Baby boy Noah is 2 days old, born at term to a mother who received treatment for opioid use disorder during pregnancy; Noah was exposed to opioids before birth. Since yesterday he has become increasingly hard to console: he trembles when undisturbed, startles at ordinary sounds, cries in a high-pitched tone, and sleeps only 30–45 minutes at a time. He sneezes repeatedly, has loose stools, and feeds frantically at first but then sucks poorly and tires, taking less than expected. His temperature is 37.8°C. Withdrawal scoring is being done on schedule, and the team is deciding how his care should be structured.";
+
+M(C8, "Which findings in Noah's picture are withdrawal cues the nurse should recognize and act on? Select all that apply.", [
+    ["Tremors that appear even when he is not being handled", true, "Undisturbed tremors are a central withdrawal sign, distinct from normal jitteriness with handling."],
+    ["High-pitched crying with repeated startling at ordinary sounds", true, "Irritability, a high-pitched cry, and exaggerated startle are the behavioral face of NAS/NOWS."],
+    ["Sleep broken into 30–45 minute stretches with difficulty settling", true, "Sleep difficulty is one of the guide's named withdrawal features."],
+    ["Loose stools with poor, uncoordinated feeding after an eager start", true, "Feeding difficulty and loose stools are the gastrointestinal side of withdrawal in the guide."],
+    ["Repeated sneezing in a baby with no other cold symptoms", true, "Sneezing is a recognized autonomic withdrawal sign in exposed newborns."],
+    ["A temperature of 37.8°C, which proves he has an infection instead", false, "A mild temperature elevation can accompany withdrawal's autonomic storm; it does not by itself reassign the whole picture to infection, though the team keeps infection in view."]
+  ], "ANSWER KEY — Correct answers: undisturbed tremors, high-pitched cry with startling, fragmented sleep, loose stools with poor feeding, and repeated sneezing. DETAILED RATIONALE — Recognize Cues gathers withdrawal across three systems — central (tremor, cry, startle, sleep), gastrointestinal (stools, feeding), and autonomic (sneezing, temperature). The temperature option is the trap: one overlapping number does not erase a five-system pattern. PRIORITY FRAMEWORK — Recognize Cues (Clinical Judgment): pattern across systems outranks any single shared sign.", { scen: CASE_A, grp: "AMBER-CASE1" });
+
+S(C8, "Noah's care plan is being set up for the next shift. Which environmental action should be put in place FIRST for him?", [
+    ["Move him to a low-stimulation setup — dim, quiet, with clustered care — and keep him rooming-in with his mother when possible", true, "Low-stimulation care, soothing, and rooming-in are the guide's named non-drug foundation for NAS/NOWS, and they shape every other intervention."],
+    ["Schedule frequent visitors and bright lighting so he learns to tolerate stimulation early", false, "Stimulation is what his nervous system cannot yet handle; graded exposure is not the plan for an acutely withdrawing newborn."],
+    ["Feed him in the busy central nursery so staff can watch him continuously while he eats", false, "A busy, bright nursery adds the stimulation his care is designed to reduce; observation happens in his low-stimulation setting."],
+    ["Keep him swaddled alone in a dark room with no handling until withdrawal is fully over", false, "Low stimulation is not isolation: soothing, holding, and rooming-in are part of the same plan, not exceptions to it."]
+  ], "ANSWER KEY — Correct answer: a low-stimulation environment with clustered care and rooming-in. DETAILED RATIONALE — Analyze/Prioritize: the environment is the first-line treatment in the guide — low stimulation, soothing measures, and the mother's presence. The wrong options either add stimulation or convert 'low stimulation' into neglectful isolation. PRIORITY FRAMEWORK — Generate Solutions (Clinical Judgment): treat the environment before escalating anything else.", { scen: CASE_A, grp: "AMBER-CASE1" });
+
+M(C8, "Noah's mother wants to help with his feeds. Which feeding-support measures fit his withdrawal picture? Select all that apply.", [
+    ["Offer small, frequent feeds in a calm setting rather than large feeds on a rigid clock", true, "Small frequent feeds match a baby who starts eagerly, coordinates poorly, and tires — and a calm setting protects the feed from stimulation."],
+    ["Use paced feeding with pauses, watching for fatigue and poor coordination", true, "Pacing answers the suck–fatigue pattern his assessment showed."],
+    ["Track intake, stools, and weight so the team can judge whether he is keeping up", true, "Loose stools plus poor intake make output and weight the proof of whether feeding support is working."],
+    ["Encourage his mother to feed him herself, with staff coaching, as part of rooming-in care", true, "Maternal feeding involvement is part of the rooming-in, family-centered plan the guide supports."],
+    ["Add plain water between feeds to settle his stomach and stretch the feeding intervals", false, "Plain water adds no nutrition, does not treat withdrawal, and stretching intervals works against small frequent feeding."]
+  ], "ANSWER KEY — Correct answers: small frequent feeds in a calm setting, paced feeding with fatigue checks, intake/stool/weight tracking, and coached maternal feeding. DETAILED RATIONALE — Generate Solutions builds the feeding plan from his three feeding facts: eager start, poor coordination, early fatigue — with losses tracked because his stools are loose. PRIORITY FRAMEWORK — Generate Solutions (Clinical Judgment): every element answers a named problem in the case.", { scen: CASE_A, grp: "AMBER-CASE1" });
+
+S(C8, "During a withdrawal scoring session, Noah has a brief generalized seizure. Which action is correct?", [
+    ["Protect him from injury, time the episode, and escalate to the provider/team immediately — a seizure changes his level of care", true, "A seizure in a withdrawing newborn is an escalation event: safety during the episode, then immediate team involvement and reassessment of his treatment level."],
+    ["Finish the full scoring session first, since the seizure will raise his score and the total is needed before calling", false, "Scoring is a monitoring tool, not a gate to escalation; a seizure is reported when it happens."],
+    ["Offer an oral feeding to calm him, because seizures in withdrawal are usually from low blood sugar alone", false, "Feeding during or just after a seizure risks aspiration, and assuming a single cause skips the evaluation he needs."],
+    ["Document it as an expected withdrawal milestone that needs no change in his plan", false, "Tremors and irritability are expected withdrawal signs; a seizure is a complication-level event, not a milestone."]
+  ], "ANSWER KEY — Correct answer: protect him, time it, and escalate immediately. DETAILED RATIONALE — Take Action separates the expected (tremor, cry, poor sleep) from the report-now (seizure). His care level and prescribed treatment are reassessed by the team on the strength of this event. PRIORITY FRAMEWORK — ABCs / report immediately: a new seizure outranks every scheduled task in the room.", { scen: CASE_A, grp: "AMBER-CASE1" });
+
+S(C8, "Noah's mother says, 'Everyone here must think I'm a terrible mother for doing this to him.' Which response is most appropriate?", [
+    ["Use nonjudgmental language: reassure her that her treatment during pregnancy was a step in her recovery, and that her presence and care are part of his treatment now", true, "The guide specifies nonjudgmental language for NAS/NOWS families; her rooming-in care is literally part of his plan."],
+    ["Agree that actions have consequences, and suggest she focus on that lesson so it does not happen again with a future pregnancy", false, "Shame is not teaching; it drives mothers away from the bedside care the baby needs."],
+    ["Tell her not to worry, because withdrawal is mild and he will not remember any of this anyway once he is older", false, "Minimizing both her feelings and his condition is inaccurate — his withdrawal is significant enough to score and treat."],
+    ["Suggest she visit less often until he is more settled, so she does not have to watch him suffer through the worst of the withdrawal", false, "Her presence is therapeutic for him; reducing visiting works against rooming-in care."]
+  ], "ANSWER KEY — Correct answer: a nonjudgmental response that credits her treatment and frames her presence as part of his care. DETAILED RATIONALE — Therapeutic communication here is also a clinical intervention: a mother who feels judged withdraws, and this baby's plan depends on her staying. PRIORITY FRAMEWORK — Therapeutic communication / family-centered care: language is chosen for its effect on the care plan, not just its politeness.", { scen: CASE_A, grp: "AMBER-CASE1" });
+
+S(C8, "On day 5, Noah is sleeping in 2-hour stretches, his tremors now appear only when he is handled, he is taking his feeds with better coordination, and his stools are formed. Which evaluation is correct?", [
+    ["His withdrawal is improving across sleep, tremor, feeding, and stool measures, and the current care plan should continue with ongoing scoring", true, "Evaluate Outcomes compares each measure with the case's day-2 picture: every domain moved in the improving direction, so the plan is working and continues under surveillance."],
+    ["He is fully recovered, so scoring and the low-stimulation setup can both stop today", false, "Improvement is not completion; withdrawal care is tapered under continued scoring, not stopped at the first good day."],
+    ["The improvement must be from the room lighting change alone, so his prescribed treatment can be discontinued", false, "Crediting one element and dropping prescribed treatment misreads a multi-part plan that is working as designed."],
+    ["Formed stools mean his feeding should be advanced to large feeds every 6 hours to consolidate the gains", false, "Stretching to large, widely spaced feeds reverses the small-frequent pattern that helped him; gains are consolidated by continuing, not by reversing the plan."]
+  ], "ANSWER KEY — Correct answer: he is improving on every tracked measure; continue the plan with ongoing scoring. DETAILED RATIONALE — Each day-5 finding is the mirror image of a day-2 cue: sleep lengthened, tremors now only with handling, coordination better, stools formed. That symmetry is what 'the plan is working' looks like in NAS care. PRIORITY FRAMEWORK — Evaluate Outcomes (Clinical Judgment): judge by the trend of the original cues, and taper — never abandon — a working plan.", { scen: CASE_A, grp: "AMBER-CASE1" });
+
+var BLUEPRINT = {
+ "Hydrocephalus and Raised Intracranial Pressure": {
+  "name": "Hydrocephalus and Raised Intracranial Pressure",
+  "count": 7,
+  "types": {
+   "single": 5,
+   "multi": 2
+  }
+ },
+ "Spina Bifida — Sac Protection, Bladder Care, and Latex Safety": {
+  "name": "Spina Bifida — Sac Protection, Bladder Care, and Latex Safety",
+  "count": 8,
+  "types": {
+   "single": 6,
+   "multi": 2
+  }
+ },
+ "Cleft Lip and Cleft Palate — Feeding and Repair Care": {
+  "name": "Cleft Lip and Cleft Palate — Feeding and Repair Care",
+  "count": 7,
+  "types": {
+   "single": 6,
+   "multi": 1
+  }
+ },
+ "Hip Dysplasia, Clubfoot, and Cast Care": {
+  "name": "Hip Dysplasia, Clubfoot, and Cast Care",
+  "count": 8,
+  "types": {
+   "single": 5,
+   "multi": 2,
+   "order": 1
+  }
+ },
+ "PKU and the Metabolic Disorders": {
+  "name": "PKU and the Metabolic Disorders",
+  "count": 8,
+  "types": {
+   "single": 6,
+   "multi": 2
+  }
+ },
+ "Down Syndrome — Newborn Care and Family Support": {
+  "name": "Down Syndrome — Newborn Care and Family Support",
+  "count": 6,
+  "types": {
+   "single": 4,
+   "multi": 2
+  }
+ },
+ "Hemolytic Disease — Rh, ABO, Coombs, and RhoGAM": {
+  "name": "Hemolytic Disease — Rh, ABO, Coombs, and RhoGAM",
+  "count": 8,
+  "types": {
+   "single": 4,
+   "multi": 4
+  }
+ },
+ "Phototherapy, Macrosomia, and Perinatal Problems": {
+  "name": "Phototherapy, Macrosomia, and Perinatal Problems",
+  "count": 11,
+  "types": {
+   "single": 8,
+   "multi": 3
+  }
+ }
+};
+
+/* ============ ENGINE (ES5) ============ */
+var Q = [];
+var S = { screen: "start", mode: "practice", shuf: true, cur: 0, resp: [], touched: [], checked: [], flag: [], review: false, onlyMissed: false };
+
+function $(id) { return document.getElementById(id); }
+function shuffle(a) { var i, j, t; for (i = a.length - 1; i > 0; i--) { j = Math.floor(Math.random() * (i + 1)); t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function copy(o) { return JSON.parse(JSON.stringify(o)); }
+function letter(i) { return String.fromCharCode(65 + i); }
+
+function build() {
+  var units = [], gmap = {}, i, k, q, flat = [];
+  for (i = 0; i < BANK.length; i++) {
+    q = copy(BANK[i]);
+    if (q.grp) {
+      if (!gmap[q.grp]) { gmap[q.grp] = []; units.push(gmap[q.grp]); }
+      gmap[q.grp].push(q);
+    } else { units.push([q]); }
+  }
+  if (S.shuf) { shuffle(units); }
+  for (i = 0; i < units.length; i++) { for (k = 0; k < units[i].length; k++) { flat.push(units[i][k]); } }
+  Q = flat;
+  S.resp = []; S.touched = []; S.checked = []; S.flag = [];
+  for (i = 0; i < Q.length; i++) {
+    q = Q[i];
+    S.touched.push(false); S.checked.push(false); S.flag.push(false);
+    if (q.type === "single") { shuffle(q.opts); S.resp.push(-1); }
+    else if (q.type === "multi") { shuffle(q.opts); S.resp.push(falseArr(q.opts.length)); }
+    else if (q.type === "order") {
+      var n = q.items.length, p = [], t, tries = 0, same;
+      for (k = 0; k < n; k++) { p.push(k); }
+      if (S.shuf) {
+        do { shuffle(p); same = true; for (k = 0; k < n; k++) { if (p[k] !== k) { same = false; } } tries++; } while (same && tries < 20);
+      } else { p.reverse(); }
+      S.resp.push(p);
+    }
+    else if (q.type === "dropdown") {
+      var d = [];
+      for (k = 0; k < q.blanks.length; k++) { shuffle(q.blanks[k].o); d.push(-1); }
+      S.resp.push(d);
+    }
+    else { var m = []; for (k = 0; k < q.rows.length; k++) { m.push(-1); } S.resp.push(m); }
+  }
+}
+function falseArr(n) { var a = [], i; for (i = 0; i < n; i++) { a.push(false); } return a; }
+
+function isAnswered(i) {
+  var q = Q[i], r = S.resp[i], k;
+  if (q.type === "single") { return r >= 0; }
+  if (q.type === "multi") { for (k = 0; k < r.length; k++) { if (r[k]) { return true; } } return false; }
+  if (q.type === "order") { return S.touched[i]; }
+  for (k = 0; k < r.length; k++) { if (r[k] < 0) { return false; } }
+  return true;
+}
+function score(i) {
+  var q = Q[i], r = S.resp[i], k, s = 0, tot = 0, hit = 0, wr = 0;
+  if (q.type === "single") { return (r >= 0 && q.opts[r].c) ? 1 : 0; }
+  if (q.type === "multi") {
+    for (k = 0; k < q.opts.length; k++) { if (q.opts[k].c) { tot++; } if (r[k]) { if (q.opts[k].c) { hit++; } else { wr++; } } }
+    return Math.max(0, (hit - wr) / tot);
+  }
+  if (q.type === "order") { for (k = 0; k < r.length; k++) { if (r[k] === k) { s++; } } return s / r.length; }
+  if (q.type === "dropdown") { for (k = 0; k < q.blanks.length; k++) { if (r[k] >= 0 && q.blanks[k].o[r[k]].c) { s++; } } return s / q.blanks.length; }
+  for (k = 0; k < q.rows.length; k++) { if (r[k] === q.rows[k].a) { s++; } }
+  return s / q.rows.length;
+}
+function isLocked() { return S.review || (S.mode === "practice" && S.checked[S.cur]); }
+function showFb() { return S.review || (S.mode === "practice" && S.checked[S.cur]); }
+
+/* ---------- screens ---------- */
+function renderStart() {
+  var counts = {}, i, k, h = "", kt = {};
+  for (i = 0; i < CATS.length; i++) { counts[CATS[i]] = 0; }
+  for (i = 0; i < BANK.length; i++) {
+    counts[BANK[i].cat]++;
+    if (BANK[i].kt) { for (k = 0; k < BANK[i].kt.length; k++) { kt[BANK[i].kt[k]] = (kt[BANK[i].kt[k]] || 0) + 1; } }
+  }
+  h += '<div class="wrap"><div class="card">';
+  h += '<h1>OB Chapter 14: The Newborn With a Perinatal Injury or Congenital Malformation — Ms Amber Predicted Test</h1>';
+  h += '<div class="sub">Brutal mode | Leifer, Introduction to Maternity and Pediatric Nursing | ' + BANK.length + ' questions</div>';
+  h += '<h2>Question blueprint</h2><table class="bp"><tr><th>Content area</th><th>Questions</th></tr>';
+  for (i = 0; i < CATS.length; i++) { h += '<tr><td>' + CATS[i] + '</td><td>' + counts[CATS[i]] + '</td></tr>'; }
+  h += '<tr><td><b>Total</b></td><td><b>' + BANK.length + '</b></td></tr></table>';
+  h += '<div class="small"><b>Key Terms tested:</b> ';
+  for (i = 0; i < KEYTERMS.length; i++) { h += KEYTERMS[i] + ' (' + (kt[KEYTERMS[i]] || 0) + ')' + (i < KEYTERMS.length - 1 ? ', ' : ''); }
+  h += '</div>';
+  h += '<div class="small" style="margin-top:6px"><b>Item formats:</b> single best answer, select all that apply, ordering, dropdown sentences, and matching tables. Select-all, ordering, dropdown, and matching items earn partial credit.</div>';
+  h += '<h2>Mode</h2>';
+  h += '<label class="modebox"><input type="radio" name="mode" value="practice" checked> <b>Practice mode</b><br><span class="small">Check each answer and see rationales right away.</span></label>';
+  h += '<label class="modebox"><input type="radio" name="mode" value="exam"> <b>Exam mode</b><br><span class="small">No feedback until you finish. Full review afterward.</span></label>';
+  h += '<label class="modebox"><input type="checkbox" id="shf" checked> <b>Shuffle</b> question order<br><span class="small">Answer choices always shuffle, even dropdowns. Case-study questions stay together.</span></label>';
+  h += '<button class="btn" onclick="startTest()">Start test</button>';
+  h += '</div></div>';
+  $("app").innerHTML = h;
+  window.scrollTo(0, 0);
+}
+
+function startTest() {
+  var ms = document.getElementsByName("mode"), i;
+  for (i = 0; i < ms.length; i++) { if (ms[i].checked) { S.mode = ms[i].value; } }
+  S.shuf = $("shf").checked;
+  build();
+  S.cur = 0; S.review = false; S.onlyMissed = false; S.screen = "quiz";
+  renderShell();
+  renderQ();
+}
+
+function renderShell() {
+  var h = '<div class="top"><div class="pb"><div class="pf" id="pf"></div></div><div id="pt"></div></div>';
+  h += '<div class="wrap"><div id="qarea"></div><div class="card"><div class="small" style="margin-bottom:6px">Question navigator</div><div class="nav" id="nav"></div></div></div>';
+  h += '<div class="bot" id="bot"></div>';
+  $("app").innerHTML = h;
+}
+
+function answeredCount() { var c = 0, i; for (i = 0; i < Q.length; i++) { if (isAnswered(i)) { c++; } } return c; }
+function flagCount() { var c = 0, i; for (i = 0; i < Q.length; i++) { if (S.flag[i]) { c++; } } return c; }
+
+function updateBars() {
+  var a = answeredCount(), n = Q.length, i, h = "", cls, pts = 0, cnt = 0, tot = 0;
+  $("pf").style.width = Math.round(a / n * 100) + "%";
+  $("pt").innerHTML = (S.review ? "Review mode" : (S.mode === "practice" ? "Practice mode" : "Exam mode")) + " | Question " + (S.cur + 1) + " of " + n + " | Answered " + a + " of " + n;
+  for (i = 0; i < n; i++) {
+    cls = "";
+    if (S.review) { var sc = score(i); cls = sc === 1 ? "ok" : (sc > 0 ? "part" : "bad"); }
+    else if (isAnswered(i)) { cls = "ans"; }
+    if (S.flag[i]) { cls += " fl"; }
+    if (i === S.cur) { cls += " cur"; }
+    h += '<button class="' + cls + '" onclick="goTo(' + i + ')">' + (i + 1) + '</button>';
+  }
+  $("nav").innerHTML = h;
+  var b = "";
+  if (S.review) {
+    for (i = 0; i < n; i++) { tot += score(i); }
+    b = 'Final score: ' + tot.toFixed(1) + ' / ' + n + ' (' + Math.round(tot / n * 100) + '%) &nbsp; <button class="btn ghost" style="padding:6px 12px;font-size:13px;margin:0" onclick="renderResult()">Results</button>';
+  } else if (S.mode === "practice") {
+    for (i = 0; i < n; i++) { if (S.checked[i]) { pts += score(i); cnt++; } }
+    b = cnt ? ('Running score: ' + pts.toFixed(1) + ' / ' + cnt + ' (' + Math.round(pts / cnt * 100) + '%) | Flagged ' + flagCount()) : ('Checked 0 | Flagged ' + flagCount());
+  } else {
+    b = 'Answered ' + a + ' of ' + n + ' | Flagged ' + flagCount();
+  }
+  $("bot").innerHTML = b;
+}
+
+function typeText(t) {
+  if (t === "single") { return "Select the best answer."; }
+  if (t === "multi") { return "Select all that apply."; }
+  if (t === "order") { return "Arrange the items in the correct order using the arrows."; }
+  if (t === "dropdown") { return "Choose the best option for each blank."; }
+  return "Choose the best match for each item.";
+}
+
+function renderQ() {
+  var i = S.cur, q = Q[i], r = S.resp[i], fb = showFb(), lock = isLocked(), h = "", k, o, cls;
+  h += '<div class="card"><div class="qh"><span class="qn">Question ' + (i + 1) + ' of ' + Q.length + '</span><span class="chip">' + q.cat + '</span>';
+  h += '<button class="flag' + (S.flag[i] ? ' on' : '') + '" onclick="toggleFlag()">' + (S.flag[i] ? 'Flagged' : 'Flag') + '</button></div>';
+  if (q.scen) { h += '<div class="scen">' + q.scen + '</div>'; }
+  h += '<div class="qt">' + typeText(q.type) + '</div>';
+
+  if (q.type === "single") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < q.opts.length; k++) {
+      o = q.opts[k]; cls = "opt" + (r === k ? " sel" : "");
+      if (fb) { if (o.c) { cls += " good"; } else if (r === k) { cls += " bad"; } }
+      h += '<div class="' + cls + '" onclick="pickS(' + k + ')"><span class="lt">' + letter(k) + '</span><span class="ot">' + o.t;
+      if (fb) { h += '<span class="rat">' + (o.c ? 'Correct. ' : (r === k ? 'Your answer. ' : '')) + o.r + '</span>'; }
+      h += '</span></div>';
+    }
+  } else if (q.type === "multi") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < q.opts.length; k++) {
+      o = q.opts[k]; cls = "opt" + (r[k] ? " sel" : "");
+      if (fb) { if (o.c && r[k]) { cls += " good"; } else if (o.c && !r[k]) { cls += " miss"; } else if (!o.c && r[k]) { cls += " bad"; } }
+      h += '<div class="' + cls + '" onclick="pickM(' + k + ')"><span class="lt">' + (r[k] ? '&#10003;' : letter(k)) + '</span><span class="ot">' + o.t;
+      if (fb) { h += '<span class="rat">' + (o.c ? (r[k] ? 'Correct. ' : 'Missed - this is correct. ') : (r[k] ? 'Incorrect choice. ' : 'Not correct. ')) + o.r + '</span>'; }
+      h += '</span></div>';
+    }
+  } else if (q.type === "order") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < r.length; k++) {
+      cls = "oi"; if (fb) { cls += (r[k] === k ? " good" : " bad"); }
+      h += '<div class="' + cls + '"><span class="num">' + (k + 1) + '</span><span class="ot">' + q.items[r[k]].t + '</span>';
+      if (!lock) { h += '<button onclick="mv(' + k + ',-1)">&#9650;</button><button onclick="mv(' + k + ',1)">&#9660;</button>'; }
+      h += '</div>';
+    }
+    if (fb) {
+      h += '<div class="small" style="margin:8px 0 4px"><b>Correct order:</b></div>';
+      for (k = 0; k < q.items.length; k++) { h += '<div class="fbx">' + (k + 1) + '. ' + q.items[k].t + ' - ' + q.items[k].r + '</div>'; }
+    }
+  } else if (q.type === "dropdown") {
+    var st = q.stem, b, sel, j, bo;
+    for (b = 0; b < q.blanks.length; b++) {
+      cls = ""; if (fb) { cls = (r[b] >= 0 && q.blanks[b].o[r[b]].c) ? "good" : "bad"; }
+      sel = '<select class="' + cls + '"' + (lock ? ' disabled' : '') + ' onchange="pickD(' + b + ',this.value)"><option value="-1">Select...</option>';
+      for (j = 0; j < q.blanks[b].o.length; j++) { sel += '<option value="' + j + '"' + (r[b] === j ? ' selected' : '') + '>' + q.blanks[b].o[j].t + '</option>'; }
+      sel += '</select>';
+      st = st.replace('[[' + b + ']]', sel);
+    }
+    h += '<div class="ddstem">' + st + '</div>';
+    if (fb) {
+      for (b = 0; b < q.blanks.length; b++) {
+        h += '<div class="small" style="margin-top:6px"><b>Blank ' + (b + 1) + '</b></div>';
+        for (j = 0; j < q.blanks[b].o.length; j++) {
+          bo = q.blanks[b].o[j];
+          h += '<div class="fbx">' + (bo.c ? 'Correct: ' : (r[b] === j ? 'Your choice: ' : '')) + bo.t + ' - ' + bo.r + '</div>';
+        }
+      }
+    }
+  } else {
+    h += '<div class="stem">' + q.stem + '</div><div class="leg">';
+    for (k = 0; k < q.cols.length; k++) { h += '<div><b>' + letter(k) + '.</b> ' + q.cols[k] + '</div>'; }
+    h += '</div>';
+    for (k = 0; k < q.rows.length; k++) {
+      cls = "mrow"; if (fb) { cls += (r[k] === q.rows[k].a ? " good" : " bad"); }
+      h += '<div class="' + cls + '"><span class="mt">' + q.rows[k].t + '</span><select' + (lock ? ' disabled' : '') + ' onchange="pickX(' + k + ',this.value)"><option value="-1">Select</option>';
+      for (j = 0; j < q.cols.length; j++) { h += '<option value="' + j + '"' + (r[k] === j ? ' selected' : '') + '>' + letter(j) + '</option>'; }
+      h += '</select></div>';
+      if (fb) { h += '<div class="fbx">Answer: ' + letter(q.rows[k].a) + ' - ' + q.rows[k].r + '</div>'; }
+    }
+  }
+
+  if (fb) {
+    var sc = score(i);
+    h += '<div class="res ' + (sc === 1 ? 'ok' : (sc > 0 ? 'part' : 'no')) + '">' + (sc === 1 ? 'Correct' : (sc > 0 ? 'Partial credit' : 'Incorrect')) + ' - ' + sc.toFixed(2) + ' / 1</div>';
+    h += '<div class="tp"><b>Teaching point:</b> ' + q.tp + '</div>';
+  }
+
+  h += '<div>';
+  h += '<button class="btn ghost" onclick="step(-1)">Back</button>';
+  if (!S.review && S.mode === "practice" && !S.checked[i]) { h += '<button class="btn alt" onclick="checkAns()">Check answer</button>'; }
+  if (!S.review && i === Q.length - 1) { h += '<button class="btn" onclick="finish()">Finish and score</button>'; }
+  else { h += '<button class="btn" onclick="step(1)">Next</button>'; }
+  h += '</div></div>';
+  $("qarea").innerHTML = h;
+  updateBars();
+}
+
+/* ---------- interactions ---------- */
+function pickS(k) { if (isLocked()) { return; } S.resp[S.cur] = k; renderQ(); }
+function pickM(k) { if (isLocked()) { return; } S.resp[S.cur][k] = !S.resp[S.cur][k]; renderQ(); }
+function pickD(b, v) { if (isLocked()) { return; } S.resp[S.cur][b] = parseInt(v, 10); renderQ(); }
+function pickX(rw, v) { if (isLocked()) { return; } S.resp[S.cur][rw] = parseInt(v, 10); renderQ(); }
+function mv(pos, d) {
+  var r = S.resp[S.cur], t, np = pos + d;
+  if (isLocked() || np < 0 || np >= r.length) { return; }
+  t = r[pos]; r[pos] = r[np]; r[np] = t; S.touched[S.cur] = true; renderQ();
+}
+function toggleFlag() { S.flag[S.cur] = !S.flag[S.cur]; renderQ(); }
+function checkAns() {
+  var i = S.cur;
+  if (Q[i].type === "order") { S.touched[i] = true; }
+  if (!isAnswered(i)) { alert("Select or complete your answer first."); return; }
+  S.checked[i] = true; renderQ();
+}
+function goTo(i) { S.cur = i; renderQ(); window.scrollTo(0, 0); }
+function step(d) {
+  var n = S.cur + d;
+  while (n >= 0 && n < Q.length && S.review && S.onlyMissed && score(n) === 1) { n += d; }
+  if (n < 0 || n >= Q.length) { return; }
+  S.cur = n; renderQ(); window.scrollTo(0, 0);
+}
+function finish() {
+  var un = Q.length - answeredCount();
+  if (un > 0 && !confirm(un + " question(s) are unanswered. Finish anyway?")) { return; }
+  renderResult();
+}
+
+function renderResult() {
+  var i, tot = 0, n = Q.length, cat = {}, h = "", c, fullyCorrect = 0;
+  S.screen = "result"; S.review = false;
+  for (i = 0; i < CATS.length; i++) { cat[CATS[i]] = { p: 0, n: 0 }; }
+  for (i = 0; i < n; i++) { var sc = score(i); tot += sc; cat[Q[i].cat].p += sc; cat[Q[i].cat].n++; if (sc === 1) { fullyCorrect++; } }
+  h += '<div class="wrap"><div class="card"><h1>Results</h1>';
+  h += '<div class="big">' + Math.round(tot / n * 100) + '%</div>';
+  h += '<div class="sub">' + tot.toFixed(1) + ' of ' + n + ' points (partial credit included) | ' + fullyCorrect + ' fully correct</div>';
+  h += '<h2>By content area</h2>';
+  for (i = 0; i < CATS.length; i++) {
+    c = cat[CATS[i]];
+    h += '<div class="small">' + CATS[i] + ': ' + c.p.toFixed(1) + ' / ' + c.n + ' (' + Math.round(c.p / c.n * 100) + '%)</div><div class="cb"><div style="width:' + Math.round(c.p / c.n * 100) + '%"></div></div>';
+  }
+  h += '<button class="btn" onclick="startReview(false)">Review all</button>';
+  h += '<button class="btn alt" onclick="startReview(true)">Review missed only</button>';
+  h += '<button class="btn ghost" onclick="renderStart()">Home</button>';
+  h += '</div></div>';
+  $("app").innerHTML = h;
+  window.scrollTo(0, 0);
+}
+function startReview(missed) {
+  var i, first = 0;
+  S.review = true; S.onlyMissed = missed; S.screen = "quiz";
+  if (missed) { for (i = 0; i < Q.length; i++) { if (score(i) < 1) { first = i; break; } } }
+  S.cur = first;
+  renderShell(); renderQ();
+}
+
+renderStart();
+</script>
+</body>
+</html>
