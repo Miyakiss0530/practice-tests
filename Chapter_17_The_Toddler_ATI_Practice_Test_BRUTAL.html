@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapter 17 - The Toddler - ATI Practice Test (Brutal Mode)</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:#1f1b3a;background:#4c1d95;background:-webkit-linear-gradient(135deg,#4c1d95,#6d28d9 55%,#4338ca);background:linear-gradient(135deg,#4c1d95,#6d28d9 55%,#4338ca);background-attachment:fixed;min-height:100vh;padding-bottom:84px;line-height:1.45}
+.wrap{max-width:820px;margin:0 auto;padding:12px}
+.card{background:#fff;border-radius:16px;padding:18px;margin-bottom:14px;box-shadow:0 6px 24px rgba(30,10,80,.28)}
+h1{font-size:24px;margin:0 0 6px;color:#3b1a8a}
+h2{font-size:18px;margin:16px 0 8px;color:#3b1a8a}
+.sub{color:#5b5486;font-size:14px;margin-bottom:10px}
+table.bp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}
+table.bp td,table.bp th{border-bottom:1px solid #e6e1f7;padding:7px 6px;text-align:left}
+table.bp th{background:#efeafd;color:#3b1a8a}
+.btn{display:inline-block;border:0;border-radius:12px;padding:12px 18px;font-size:16px;font-weight:600;cursor:pointer;color:#fff;background:#6d28d9;margin:4px 6px 4px 0}
+.btn.alt{background:#4338ca}
+.btn.ghost{background:#ece7fb;color:#3b1a8a}
+.btn:disabled{opacity:.4}
+.modebox{border:2px solid #ddd5f7;border-radius:12px;padding:10px 12px;margin:8px 0;display:block;cursor:pointer;font-size:15px}
+.modebox b{color:#3b1a8a}
+.top{position:-webkit-sticky;position:sticky;top:0;z-index:20;background:#3b1a8a;padding:8px 12px;color:#fff;font-size:13px}
+.pb{height:8px;background:#7c5bd6;border-radius:6px;overflow:hidden;margin-bottom:5px}
+.pf{height:8px;background:#fbbf24;width:0%}
+.bot{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#2e1065;color:#fff;padding:10px 14px;font-size:14px;text-align:center;box-shadow:0 -4px 14px rgba(0,0,0,.3)}
+.qh{display:flex;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.qn{font-weight:700;color:#3b1a8a;margin-right:10px}
+.chip{background:#ece7fb;color:#4c1d95;border-radius:20px;padding:3px 10px;font-size:12px;margin-right:auto}
+.flag{border:1px solid #c9bdf0;background:#fff;border-radius:10px;padding:6px 10px;font-size:13px;color:#4c1d95;cursor:pointer}
+.flag.on{background:#fde68a;border-color:#f59e0b;color:#7c4a03}
+.scen{background:#f5f2ff;border-left:4px solid #6d28d9;padding:10px 12px;border-radius:8px;margin-bottom:10px;font-size:15px}
+.qt{font-size:12px;color:#6b64a0;margin-bottom:4px}
+.stem{font-size:17px;font-weight:600;margin-bottom:12px}
+.opt{display:flex;border:2px solid #ddd5f7;border-radius:12px;padding:10px;margin-bottom:8px;cursor:pointer;background:#fff}
+.opt .lt{min-width:28px;height:28px;border-radius:50%;background:#ece7fb;color:#4c1d95;font-weight:700;text-align:center;line-height:28px;margin-right:10px;font-size:14px;flex-shrink:0}
+.opt .ot{font-size:15px;flex:1}
+.opt.sel{border-color:#6d28d9;background:#f3eefe}
+.opt.sel .lt{background:#6d28d9;color:#fff}
+.opt.good{border-color:#16a34a;background:#ecfdf3}
+.opt.good .lt{background:#16a34a;color:#fff}
+.opt.bad{border-color:#dc2626;background:#fef2f2}
+.opt.bad .lt{background:#dc2626;color:#fff}
+.opt.miss{border-color:#16a34a;border-style:dashed}
+.rat{display:block;font-size:13px;color:#3d3a55;margin-top:5px}
+.oi{display:flex;align-items:center;border:2px solid #ddd5f7;border-radius:12px;padding:8px;margin-bottom:8px}
+.oi .num{min-width:28px;height:28px;border-radius:50%;background:#6d28d9;color:#fff;text-align:center;line-height:28px;font-weight:700;margin-right:10px;font-size:14px}
+.oi .ot{flex:1;font-size:15px}
+.oi button{border:1px solid #c9bdf0;background:#f5f2ff;border-radius:8px;font-size:16px;width:40px;height:40px;margin-left:6px;color:#4c1d95}
+.oi.good{border-color:#16a34a;background:#ecfdf3}
+.oi.bad{border-color:#dc2626;background:#fef2f2}
+select{font-size:15px;padding:6px 8px;border-radius:8px;border:2px solid #b9a8ee;background:#fff;color:#1f1b3a;max-width:100%}
+select.good{border-color:#16a34a;background:#ecfdf3}
+select.bad{border-color:#dc2626;background:#fef2f2}
+.ddstem{font-size:17px;line-height:2.1;margin-bottom:10px}
+.leg{background:#f5f2ff;border-radius:10px;padding:8px 12px;font-size:14px;margin-bottom:10px}
+.leg div{margin:3px 0}
+.mrow{display:flex;align-items:center;justify-content:space-between;border:2px solid #ddd5f7;border-radius:12px;padding:8px 10px;margin-bottom:8px;font-size:15px}
+.mrow.good{border-color:#16a34a;background:#ecfdf3}
+.mrow.bad{border-color:#dc2626;background:#fef2f2}
+.mrow span.mt{flex:1;margin-right:10px}
+.fbx{font-size:13px;color:#3d3a55;margin:-2px 0 8px 4px}
+.res{border-radius:10px;padding:8px 12px;font-weight:700;margin:10px 0 8px}
+.res.ok{background:#dcfce7;color:#14532d}
+.res.part{background:#fef3c7;color:#78350f}
+.res.no{background:#fee2e2;color:#7f1d1d}
+.tp{background:#eef2ff;border-left:4px solid #4338ca;border-radius:8px;padding:10px 12px;font-size:14px;margin-bottom:10px}
+.nav{display:flex;flex-wrap:wrap}
+.nav button{width:38px;height:38px;margin:3px;border-radius:9px;border:2px solid #ddd5f7;background:#fff;color:#3b1a8a;font-weight:700;font-size:13px}
+.nav button.ans{background:#ddd5f7}
+.nav button.fl{border-color:#f59e0b;box-shadow:inset 0 -4px 0 #f59e0b}
+.nav button.cur{background:#6d28d9;color:#fff;border-color:#6d28d9}
+.nav button.ok{background:#bbf7d0;border-color:#16a34a}
+.nav button.part{background:#fde68a;border-color:#f59e0b}
+.nav button.bad{background:#fecaca;border-color:#dc2626}
+.big{font-size:42px;font-weight:800;color:#4c1d95}
+.cb{height:12px;background:#e6e1f7;border-radius:6px;overflow:hidden;margin:3px 0 10px}
+.cb div{height:12px;background:#6d28d9}
+.small{font-size:13px;color:#5b5486}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* ============ QUESTION BANK (HARD / BRUTAL MODE) ============ */
+/* Leifer Chapter 17: The Toddler — second/third-order items only.
+   Format mirrors bank.js exactly: var BANK = []; BANK.push({...}) with the O() helper.
+   NOTE: the section blueprint is named BLUEPRINT (not S) because the interactive engine
+   already declares its own `var S` (app state) under the ENGINE header. */
+var BANK = [];
+function O(t, c, r) { return { t: t, c: c, r: r }; }
+var CA = "Toddler Growth and Physical Development";
+var CB = "Psychosocial and Cognitive Development";
+var CC = "Milestones, Speech, and Autism Screening";
+var CD = "Separation, Guidance, and Behavior";
+var CE = "Toilet Independence, Nutrition, and Daily Care";
+var CF = "Injury Prevention";
+var CG = "Play and Toys";
+var CATS = [CA, CB, CC, CD, CE, CF, CG];
+var KEYTERMS = ["autonomy", "negativism", "ritualism", "object permanence", "parallel play", "egocentric", "time-out", "temper tantrums", "separation anxiety", "toilet training"];
+var BLUEPRINT = {
+  CA: { name: CA, count: 8, types: { single: 6, multi: 1, dropdown: 1 } },
+  CB: { name: CB, count: 7, types: { single: 5, multi: 1, order: 1 } },
+  CC: { name: CC, count: 8, types: { single: 6, multi: 1, matrix: 1 } },
+  CD: { name: CD, count: 8, types: { single: 6, multi: 1, dropdown: 1 } },
+  CE: { name: CE, count: 7, types: { single: 5, multi: 1, order: 1 } },
+  CF: { name: CF, count: 7, types: { single: 5, multi: 1, matrix: 1 } },
+  CG: { name: CG, count: 6, types: { single: 4, multi: 1, order: 1 } }
+};
+
+/* ---------- TODDLER GROWTH AND PHYSICAL DEVELOPMENT ---------- */
+BANK.push({ cat: CA, type: "single",
+  stem: "At a 2-year well visit, a toddler who weighed 7 lb at birth now weighs 27 lb and measures 34 inches. Which interpretation is correct?",
+  opts: [
+    O("This is expected growth: birth weight approximately quadruples by 2.5 years, and height at age 2 is roughly one-half of adult height.", true, "27 lb is just under 4x the 7-lb birth weight — right on track for quadrupling by 2.5 years. A 34-inch 2-year-old is also on track to reach about 68 inches as an adult."),
+    O("The weight gain is excessive; birth weight should only triple by the second birthday.", false, "Tripling is the 12-month milestone, not the 2-year one. By 2.5 years the expected pattern is quadrupling."),
+    O("The child is underweight; birth weight should have quadrupled by 12 months.", false, "Quadrupling happens by 2.5 years, not 12 months — at 12 months birth weight has tripled."),
+    O("Height is the concern here: a 2-year-old should already be at two-thirds of adult height.", false, "At age 2 the child is about one-half of adult height, not two-thirds — 34 inches projects to roughly 68 inches.")
+  ],
+  tp: "Quadruple by 2.5 years; height at 2 is about half of adult height. Tripling is the 12-month mark." });
+
+BANK.push({ cat: CA, type: "single",
+  stem: "Parents of a 30-month-old ask how much their child should grow this year. Which response is correct?",
+  opts: [
+    O("About 2 to 3 inches in height and 4 to 6 pounds in weight over the year.", true, "Toddler growth slows markedly after infancy: roughly 2-3 inches of height and 4-6 lb of weight per year — which is exactly why appetites shrink."),
+    O("About 6 inches in height and 10 pounds, similar to the first year.", false, "That pace belongs to infancy. Toddler growth is much slower, and expecting infant-rate growth leads to unnecessary worry about 'poor' appetite."),
+    O("Height should double from the 2-year measurement by age 3.", false, "Doubling in one year would be extraordinary — height increases only 2-3 inches per year in toddlerhood."),
+    O("Weight should increase by about 1 pound per month, steadily.", false, "A pound a month would total 12 lb a year — double the expected 4-6 lb toddler gain.")
+  ],
+  tp: "Toddler pace: 2-3 in/year height, 4-6 lb/year weight. Slower growth explains the normal drop in appetite." });
+
+BANK.push({ cat: CA, type: "single",
+  stem: "The nurse measures a 2-year-old's head circumference and finds it has increased only 1 inch since the 12-month visit. Which action is correct?",
+  opts: [
+    O("Document as expected; brain growth decelerates in the second year and head circumference increases only about 1 inch.", true, "Unlike height, head growth slows sharply after 12 months — about 1 inch in year 2 is the expected pattern, not microcephaly."),
+    O("Notify the provider for possible microcephaly, since the head should grow 2 to 3 inches in year 2.", false, "The 2-3 inch figure applies to height, not head circumference. Applying height norms to the head creates a false alarm."),
+    O("Remeasure with a different tape; a 1-inch gain over a year indicates measurement error.", false, "Dismissing a valid measurement as error is how real deviations get missed — but here the value is normal, so documentation is correct."),
+    O("Reassure the parents that head growth stops entirely after 12 months.", false, "Growth slows but does not stop — about an inch in year 2 is still growth, and 'stops entirely' is inaccurate teaching.")
+  ],
+  tp: "Head circumference: only ~1 inch of growth in year 2. Don't apply height norms to the head." });
+
+BANK.push({ cat: CA, type: "single",
+  stem: "During a 2-year well visit, the nurse records: BP 90/56, apical pulse 104, respirations 26/min. The child is calm and playful. Which finding requires follow-up?",
+  opts: [
+    O("None; all three values fall within expected toddler ranges.", true, "BP stabilizes around 90/56, resting pulse runs 70-110, and respirations average ~25/min in toddlers — every value here is normal, so no follow-up is needed."),
+    O("The blood pressure, which is hypotensive for a 2-year-old.", false, "90/56 is the expected toddler baseline, not hypotension — adult norms do not apply."),
+    O("The pulse, which indicates tachycardia at rest.", false, "70-110 bpm is the normal resting range for a toddler; 104 sits comfortably inside it."),
+    O("The respiratory rate, which is elevated.", false, "Toddler respirations average about 25/min — 26 is not elevated.")
+  ],
+  tp: "Toddler vitals: BP ~90/56, pulse 70-110, RR ~25. Know the ranges cold so normal never looks abnormal." });
+
+BANK.push({ cat: CA, type: "single",
+  stem: "Which parent statement about their toddler indicates a need for further teaching?",
+  opts: [
+    O("My 16-month-old's eyes still cross sometimes, but I figure she'll outgrow it.", true, "Binocular vision is well established by 15 months — persistent crossing after that needs evaluation for strabismus, not watchful waiting."),
+    O("My 20-month-old has 14 teeth, so the dentist said we'll watch for the full set of 20 by age 2.", false, "This is correct understanding: the full set of 20 primary teeth erupts by about age 2."),
+    O("I was told my toddler's vision is about 20/40 now and will keep improving.", false, "Correct — visual acuity is approximately 20/40 by age 2 and continues to sharpen."),
+    O("Our pediatrician checks her eyes at well visits even though she seems to see fine.", false, "Correct practice — routine vision screening continues through the toddler years.")
+  ],
+  tp: "Teeth: 20 by age 2. Vision: binocular by 15 months, ~20/40 by age 2. Persistent strabismus after 15 months gets referred." });
+
+BANK.push({ cat: CA, type: "single",
+  stem: "Parents are frustrated that their 22-month-old shows no interest in the potty. Which response best guides them?",
+  opts: [
+    O("Voluntary bowel and bladder control is usually achieved between 2.5 and 3 years, after spinal cord myelination completes near age 2 — pushing now often backfires.", true, "Neurologic readiness is the gatekeeper: myelination finishes around age 2, and most children achieve voluntary control between 2.5 and 3. Starting before readiness breeds frustration for everyone."),
+    O("Begin intensive training now; most children are fully trained by 2 years.", false, "Most children are not trained by 2 — the typical window is 2.5 to 3 years, and intensive early training often prolongs the process."),
+    O("The lack of interest suggests a developmental delay that needs evaluation.", false, "Disinterest at 22 months is normal, not a delay — the neurologic timetable simply isn't there yet."),
+    O("Switch to cloth diapers; the discomfort will train him faster.", false, "Discomfort doesn't create neurologic readiness — myelination and maturation do, on their own schedule.")
+  ],
+  tp: "Myelination completes ~age 2; voluntary control typically 2.5-3 years. Readiness is neurologic, not motivational." });
+
+BANK.push({ cat: CA, type: "multi",
+  stem: "At an 18-month well visit, which findings does the nurse document as expected? Select all that apply.",
+  opts: [
+    O("Anterior and posterior fontanelles are closed.", true, "Fontanelles are closed by 18 months — this is the expected finding."),
+    O("Chest circumference now exceeds head circumference.", true, "Head and chest are about equal at 12 months; by 18 months the chest has pulled ahead."),
+    O("Weight gain since the 12-month visit is about 5 pounds.", true, "Roughly 4-6 lb per year is the expected toddler pace."),
+    O("Abdomen remains markedly protuberant, as in infancy.", false, "The toddler abdomen flattens as the chest circumference exceeds the abdominal size — persistent marked protuberance is not the expected change."),
+    O("The child walks up stairs alternating feet without support.", false, "Alternating feet on stairs is a 3-year milestone; at 18 months the child creeps or walks up holding a rail.")
+  ],
+  tp: "By 18 months: fontanelles closed, chest > head, ~5 lb/year gain, flatter abdomen. Alternating stair feet waits until age 3." });
+
+BANK.push({ cat: CA, type: "dropdown",
+  stem: "A calm 2-year-old has a BP of 92/58, pulse 100, and respirations 24/min. The nurse recognizes these values as [[0]], because in toddlerhood [[1]].",
+  blanks: [
+    { o: [O("expected and requiring no intervention", true, "Every value sits inside the toddler range, so the correct action is documentation, not follow-up."),
+           O("hypotensive and bradycardic, requiring provider notification", false, "Adult cutoffs misapplied — 92/58 and 100 are normal toddler values."),
+           O("suggesting early shock, requiring immediate reassessment", false, "Nothing here suggests shock: the child is calm and playful with age-appropriate vitals.")] },
+    { o: [O("blood pressure stabilizes near 90/56, pulse runs 70-110, and respirations average about 25 per minute", true, "These are the three anchor numbers for toddler vitals — memorize them as a set."),
+           O("vital signs match adult ranges once a child passes 12 months", false, "Toddler vitals differ markedly from adult norms; applying adult ranges generates false alarms."),
+           O("blood pressure is the only reliable vital sign in toddlers", false, "All three are reliable when taken correctly — pulse and respirations are especially informative in this age group.")]
+    }
+  ],
+  tp: "Anchor set: BP ~90/56, pulse 70-110, RR ~25. A calm toddler with these numbers needs nothing but documentation." });
+
+/* ---------- PSYCHOSOCIAL AND COGNITIVE DEVELOPMENT ---------- */
+BANK.push({ cat: CB, type: "single", kt: ["autonomy"],
+  stem: "A 2-year-old insists on pouring his own juice and spills it. The parent looks to the nurse. Which guidance best supports development?",
+  opts: [
+    O("Let him try with a small pitcher, praise the effort, and matter-of-factly help clean up.", true, "This is Erikson's autonomy vs. shame and doubt in action: the child practicing independence needs safe opportunities plus acceptance of imperfect results — the virtue of will grows from trying, not from perfect pouring."),
+    O("Take the pitcher away and pour for him to prevent messes and frustration.", false, "Doing everything for the toddler teaches dependence and can foster shame about his own abilities — the opposite of autonomy."),
+    O("Scold him for spilling so he learns to be more careful.", false, "Scolding a developmentally normal attempt shames the child for practicing independence — exactly what this stage warns against."),
+    O("Remove the juice entirely until he can pour without spilling.", false, "Withholding the task until perfection removes the practice the stage requires; mastery comes from supervised attempts.")
+  ],
+  tp: "Autonomy (1-3 years, virtue: will): offer safe chances to 'do it myself,' tolerate the mess, praise effort — never shame the attempt." });
+
+BANK.push({ cat: CB, type: "single", kt: ["negativism"],
+  stem: "Parents report their 2-year-old says 'no' to everything, including favorite foods and activities. Which is the nurse's best response?",
+  opts: [
+    O("This negativism is a normal assertion of autonomy; offer limited choices instead of yes-or-no questions.", true, "'No' is the toddler's declaration of separateness. Asking 'apple or banana?' instead of 'want an apple?' sidesteps the reflexive no while preserving the child's sense of control."),
+    O("Punish the refusals consistently so the child learns that 'no' is unacceptable.", false, "Punishing a normal developmental behavior damages autonomy and teaches the child that asserting himself brings shame."),
+    O("Give in to the refusals to avoid power struggles.", false, "Chronic giving-in teaches the child that refusal controls the household — limits still matter."),
+    O("This suggests an oppositional disorder and warrants a behavioral referral.", false, "Saying 'no' at age 2 is textbook negativism, not pathology — referral would be a serious overreaction.")
+  ],
+  tp: "Negativism = healthy autonomy assertion. Counter it with limited choices, not punishment or surrender." });
+
+BANK.push({ cat: CB, type: "single", kt: ["ritualism"],
+  stem: "A 28-month-old screams if the bedtime story is read in a different order. Which guidance is correct?",
+  opts: [
+    O("Ritualism provides security during a stage of rapid change; keep routines consistent and don't ridicule them.", true, "Toddlers cling to sameness because their world is expanding so fast — rituals are anchors, not misbehavior, and mocking them wounds the child's security."),
+    O("Deliberately vary the routine nightly to teach flexibility.", false, "Forcing unpredictability on a ritualistic toddler spikes anxiety; flexibility develops later, not by dismantling security."),
+    O("This rigidity is an early sign of obsessive-compulsive disorder.", false, "Ritualism at 28 months is developmentally normal — pathologizing it alarms parents over nothing."),
+    O("Ignore the screaming; the child must learn the world doesn't follow scripts.", false, "Ignoring distress over a disrupted ritual misses the point: the ritual meets a real security need at this stage.")
+  ],
+  tp: "Ritualism is a security strategy, not defiance. Protect the routine; never ridicule it." });
+
+BANK.push({ cat: CB, type: "single",
+  stem: "A 16-month-old repeatedly drops a spoon from the high chair, watches it fall, and laughs. Which explanation fits?",
+  opts: [
+    O("The child is learning cause and effect through trial-and-error exploration.", true, "Repeating an action to observe its result is classic toddler cognitive work — 'I drop, it falls, every time.' Provide safe outlets for this experimentation rather than treating it as misbehavior."),
+    O("The child is deliberately misbehaving and testing parental authority.", false, "Framing cognitive exploration as defiance leads to punishment for learning — the behavior is curiosity, not disobedience."),
+    O("This indicates delayed object permanence, since the child keeps losing the spoon.", false, "The child watches it fall and expects the result — that demonstrates object permanence and cause-effect understanding, not delay."),
+    O("The behavior reflects egocentrism and should be redirected with a firm 'no.'", false, "Egocentrism is about perspective-taking, not this behavior; a firm 'no' for exploration discourages the learning the stage requires.")
+  ],
+  tp: "Repeated drop-and-watch = cause-and-effect learning. It's cognition, not defiance — redirect, don't punish." });
+
+BANK.push({ cat: CB, type: "single", kt: ["object permanence"],
+  stem: "An 18-month-old cries when mother leaves the room but is comforted by her worn T-shirt. Which concept does this demonstrate?",
+  opts: [
+    O("Object permanence — the child knows the mother exists when out of sight, and the shirt bridges the separation.", true, "Object permanence, completed in late sensorimotor development, lets the toddler hold the absent parent in mind — which is precisely why separation hurts and why a transitional object comforts."),
+    O("Magical thinking, since the child believes the shirt is the mother.", false, "The child isn't confusing the shirt with the mother; the shirt is a comfort object that represents her — that's object permanence at work, not magical thinking."),
+    O("Egocentrism, because the child cannot consider the mother's perspective.", false, "Egocentrism doesn't explain this behavior; the key mechanism is the mental representation of an absent person."),
+    O("Regression, because an 18-month-old should tolerate separations calmly.", false, "Distress at separation is expected in toddlerhood, not regression — object permanence actually makes separations harder to bear.")
+  ],
+  tp: "Object permanence lets the toddler 'keep' the absent parent in mind — fueling both separation protest and comfort from transitional objects." });
+
+BANK.push({ cat: CB, type: "multi",
+  stem: "Which behaviors reflect expected toddler cognitive development? Select all that apply.",
+  opts: [
+    O("Repeatedly filling and dumping a container of blocks.", true, "Trial-and-error repetition is how toddlers assimilate knowledge — expected cognitive work."),
+    O("Assuming a parent knows what the child is thinking without being told.", true, "Egocentric thinking: the toddler cannot yet take another's perspective."),
+    O("Searching behind the couch for a ball that rolled out of sight.", true, "Searching for a hidden object demonstrates object permanence."),
+    O("Using a banana as a telephone during play.", true, "Symbolic/pretend play emerges in the preconceptual period — using one object to represent another."),
+    O("Explaining that the tower fell because the base was too narrow.", false, "Causal reasoning about why events happen is beyond the toddler; they observe cause and effect through action, not abstract explanation.")
+  ],
+  tp: "Toddler cognition: trial-and-error, egocentrism, object permanence, emerging symbolism — but no abstract causal reasoning yet." });
+
+BANK.push({ cat: CB, type: "order",
+  stem: "Place these cognitive achievements in the order they typically emerge.",
+  items: [
+    { t: "Searching for an object hidden from view", r: "Object permanence emerges in late infancy (~8-12 months) — the foundation." },
+    { t: "Using trial and error to solve a simple problem", r: "Active experimentation with objects follows, around 12-18 months." },
+    { t: "Imitating an adult's action seen earlier", r: "Deferred imitation appears around 18 months, built on mental representation." },
+    { t: "Engaging in pretend play with objects", r: "Symbolic pretend play consolidates around age 2 in the preconceptual period." }
+  ],
+  tp: "Sequence: object permanence → trial-and-error → deferred imitation → pretend play. Each builds on the mental representation before it." });
+
+/* ---------- MILESTONES, SPEECH, AND AUTISM SCREENING ---------- */
+BANK.push({ cat: CC, type: "single",
+  stem: "At an 18-month visit, which finding warrants further evaluation?",
+  opts: [
+    O("The child does not point to show the parent interesting objects.", true, "Failure to point-to-share (joint attention) by 18 months is a red flag for communication deficits, including autism spectrum — it needs follow-up, not reassurance."),
+    O("The child says about 12 words.", false, "Ten or more words at 18 months is the expected milestone — this is normal."),
+    O("The child walks up stairs holding the rail.", false, "Walking up/down stairs with support is expected at 18 months."),
+    O("The child builds a tower of 4 blocks.", false, "A 3- to 4-block tower is the 18-month expectation — right on target.")
+  ],
+  tp: "18-month red flag: no pointing to share interest. Word count (10+), rail-assisted stairs, and 3-4 block towers are all on track." });
+
+BANK.push({ cat: CC, type: "single",
+  stem: "Parents of a 2-year-old report he uses about 50 single words but no word combinations. Which is the correct nursing action?",
+  opts: [
+    O("Refer for evaluation; by age 2 the child should use 2- to 3-word sentences and a ~300-word vocabulary.", true, "Fifty single words with no combinations at 24 months falls well below the 2-year language expectation — this needs evaluation, and 'boys talk late' reassurance would delay needed help."),
+    O("Reassure the parents that boys often talk later and recheck at age 3.", false, "This classic reassurance delays intervention during the window when it helps most — the gap here is too large to watch and wait."),
+    O("Advise the parents to stop using baby talk, which is likely causing the delay.", false, "Parent speech style doesn't explain this degree of delay, and blaming the parents is both inaccurate and harmful."),
+    O("Recommend hearing screening only if the child also ignores loud noises.", false, "Hearing evaluation is part of the workup, but 'only if' sets the bar too high — the language gap alone warrants full evaluation now.")
+  ],
+  tp: "Age 2 language bar: 2- to 3-word sentences, ~300 words. Fifty single words with no combinations = evaluate now, never 'wait and see.'" });
+
+BANK.push({ cat: CC, type: "single",
+  stem: "Which finding at a 15-month well visit requires follow-up?",
+  opts: [
+    O("The child does not walk independently.", true, "Walking alone is expected by 15 months — inability to walk independently at this visit needs evaluation."),
+    O("The child says 5 words including 'mama' and 'dada.'", false, "Four to 6 words at 15 months is the expected milestone."),
+    O("The child creeps up stairs and uses a cup with help.", false, "Both are expected 15-month achievements."),
+    O("The child points to a named body part.", false, "Pointing on request is within the expected 15-month repertoire.")
+  ],
+  tp: "15-month musts: walks alone, 4-6 words, creeps up stairs, uses a cup. Missing independent walking triggers follow-up." });
+
+BANK.push({ cat: CC, type: "single",
+  stem: "During a 24-month visit, which observation warrants autism screening?",
+  opts: [
+    O("The child avoids eye contact, does not respond to his name, and spins the wheels of a toy car repetitively.", true, "The triad — impaired social gaze, poor response to name, and repetitive behaviors — is the classic autism screening trigger at 24 months."),
+    O("The child plays alongside another child without interacting.", false, "Parallel play is the expected play pattern at age 2, not a social deficit."),
+    O("The child says 'no' to most requests.", false, "Negativism is normal autonomy assertion at this age."),
+    O("The child is shy and clings to the parent in the exam room.", false, "Stranger wariness and clinging are expected toddler behaviors, not autism indicators.")
+  ],
+  tp: "Screen for autism: poor eye contact + not responding to name + repetitive behaviors. Parallel play, 'no,' and shyness are normal." });
+
+BANK.push({ cat: CC, type: "single",
+  stem: "A 2-year-old follows two-step commands ('get the ball and bring it here') but speaks only a few single words. Which interpretation is correct?",
+  opts: [
+    O("This fits the normal pattern: comprehension develops faster than verbal output, so receptive language exceeds expressive.", true, "Understanding running ahead of speaking is the expected toddler pattern — strong comprehension with limited output is reassuring, though continued monitoring is still appropriate."),
+    O("The gap between understanding and speaking indicates a hearing loss.", false, "A child who follows two-step commands hears well — the gap reflects the normal receptive-expressive sequence, not hearing loss."),
+    O("The child needs immediate speech therapy for an expressive language disorder.", false, "Immediate therapy overreacts to a normal developmental pattern; the priority is language-rich interaction and ongoing surveillance."),
+    O("Parents should stop giving multi-step directions until speech catches up.", false, "Withholding language input would deprive the child of exactly the stimulation that builds vocabulary.")
+  ],
+  tp: "Receptive > expressive is the rule in toddlers. Strong comprehension + few words = normal pattern; keep talking, reading, and monitoring." });
+
+BANK.push({ cat: CC, type: "single",
+  stem: "Which finding is NOT expected in a 3-year-old?",
+  opts: [
+    O("Draws a person with three recognizable body parts.", true, "Drawing a person with several parts is a 4- to 5-year skill — at 3, the expected drawing milestone is copying a circle and a cross."),
+    O("Rides a tricycle.", false, "Tricycle riding is a classic 3-year gross motor milestone."),
+    O("Uses four- to five-word sentences and asks constant questions.", false, "Expanding sentences and 'why' questions fit the ~900-word vocabulary of age 3."),
+    O("Walks up and down stairs alternating feet.", false, "Alternating feet on stairs is achieved by age 3.")
+  ],
+  tp: "Age 3 anchors: tricycle, alternating stair feet, circle + cross, ~900 words, endless questions. Drawing people comes later." });
+
+BANK.push({ cat: CC, type: "multi",
+  stem: "Parents describe their 2-year-old. Which reports indicate expected development? Select all that apply.",
+  opts: [
+    O("Stacks six or seven blocks into a tower.", true, "A 6- to 7-block tower is the 2-year fine motor expectation."),
+    O("Speaks in two- to three-word sentences.", true, "Word combinations at 2 years mark expected expressive language."),
+    O("Refers to himself by name and says 'me' and 'mine.'", true, "Self-reference by name with possessive language is typical at 2."),
+    O("Walks up stairs alternating feet without holding on.", false, "Alternating feet is a 3-year milestone — not expected at 2."),
+    O("Takes turns and shares toys cooperatively with peers.", false, "Play at 2 is parallel and egocentric; true cooperative turn-taking emerges later.")
+  ],
+  tp: "Age 2: 6-7 block tower, 2-3 word sentences, self by name. Alternating stairs and cooperative sharing wait until 3." });
+
+BANK.push({ cat: CC, type: "matrix",
+  stem: "Match each age with the milestone the nurse expects at the well visit.",
+  cols: ["Walks independently", "Builds a tower of 3 to 4 blocks", "Uses 2- to 3-word sentences", "Rides a tricycle"],
+  rows: [
+    { t: "15 months", a: 0, r: "Independent walking is the hallmark gross motor achievement expected by 15 months." },
+    { t: "18 months", a: 1, r: "A 3- to 4-block tower reflects expected 18-month fine motor control." },
+    { t: "2 years", a: 2, r: "Two- to three-word sentences mark the 2-year language leap." },
+    { t: "3 years", a: 3, r: "Tricycle riding demonstrates the bilateral coordination expected by age 3." }
+  ],
+  tp: "Anchor milestones: 15 mo walks alone; 18 mo 3-4 block tower; 2 yr short sentences; 3 yr tricycle." });
+
+/* ---------- SEPARATION, GUIDANCE, AND BEHAVIOR ---------- */
+BANK.push({ cat: CD, type: "single", kt: ["separation anxiety"],
+  stem: "A 2-year-old hospitalized for 3 days screamed and clung to parents on day 1, but today lies quietly, shows little interest in parents' visits, and accepts comfort from staff. Which is the correct interpretation?",
+  opts: [
+    O("The child is in the despair stage of separation; the nurse should facilitate parental presence and not mistake quiet for adjustment.", true, "Protest → despair → detachment: the quiet, withdrawn child who stops seeking parents has moved into despair, not recovery. Assuming 'he's adjusted' abandons the child in the most vulnerable stage."),
+    O("The child has adjusted well to hospitalization; no intervention is needed.", false, "This is the classic trap — withdrawal and disinterest signal despair, the stage where the child needs the most support, not the least."),
+    O("The child has reached detachment and should be discharged to prevent bonding problems.", false, "Detachment is the final, most concerning stage; and discharge decisions are medical, not based on separation stage."),
+    O("The parents should visit less often since their visits now upset the child.", false, "Reducing parental contact deepens the separation injury — the intervention is more presence and comfort, not less.")
+  ],
+  tp: "Protest → despair → detachment. A suddenly 'good,' withdrawn hospitalized toddler is in despair — increase support, never assume adjustment." });
+
+BANK.push({ cat: CD, type: "single",
+  stem: "Parents of a 2-year-old who fears dogs ask for advice. Which guidance is correct?",
+  opts: [
+    O("Never shame or tease the child about the fear; allow gradual, controlled exposure at the child's pace.", true, "Fears are real to the toddler. Shaming damages self-esteem and intensifies fear; gradual exposure paired with calm parental modeling builds mastery."),
+    O("Force brief contact with a friendly dog so the child learns there is nothing to fear.", false, "Forced flooding overwhelms the toddler and typically strengthens the fear — exposure must be gradual and child-led."),
+    O("Tell the child that big kids aren't afraid of dogs.", false, "This shames the child for a normal emotion and teaches him to hide fear rather than master it."),
+    O("Avoid all dogs completely until the fear passes on its own.", false, "Total avoidance prevents the corrective experiences that resolve normal fears; gentle graded exposure is the goal.")
+  ],
+  tp: "Fear rules: never shame or tease, no forced flooding, no total avoidance — gradual child-paced exposure with calm modeling." });
+
+BANK.push({ cat: CD, type: "single",
+  stem: "A mother asks the best way to leave her 20-month-old at daycare each morning. Which advice is correct?",
+  opts: [
+    O("Say goodbye briefly, state return in concrete terms ('I'll be back after nap'), and leave.", true, "Toddlers can't use clock time — 'after nap' is meaningful. A brief, honest goodbye with a concrete return marker builds trust; sneaking out destroys it."),
+    O("Slip out quietly while the child is distracted to avoid a scene.", false, "Sneaking out teaches the child that parents vanish without warning, which intensifies separation anxiety instead of preventing it."),
+    O("Tell the child you'll return at 5 o'clock sharp.", false, "Clock times are meaningless to a toddler — concrete events like meals and naps are the only 'time' they understand."),
+    O("Stay until the child stops crying, however long that takes.", false, "Prolonged goodbyes prolong distress; a brief confident departure lets the child settle faster.")
+  ],
+  tp: "Goodbyes: brief, honest, concrete ('after lunch'), then go. Never sneak out; never use clock times." });
+
+BANK.push({ cat: CD, type: "single", kt: ["time-out"],
+  stem: "A 3-year-old hits his sibling. Which disciplinary response is correct?",
+  opts: [
+    O("A brief time-out of about 3 minutes in a boring, safe spot, with a short explanation of the rule.", true, "Time-out works when it's brief (about 1 minute per year of age), immediate, and paired with a simple rule statement — it removes reinforcement without shaming."),
+    O("A 15-minute time-out so the child fully reflects on the behavior.", false, "Fifteen minutes exceeds a 3-year-old's comprehension window — long time-outs become confusing punishment rather than teaching."),
+    O("A quick spanking, since hitting is dangerous behavior.", false, "Corporal punishment models the very aggression it punishes and is discouraged — it teaches that hitting is how big people solve problems."),
+    O("Ignore the hitting to avoid giving it attention.", false, "Aggression that harms others must have a consistent limit — ignoring it tacitly permits it.")
+  ],
+  tp: "Time-out: ~1 minute per year, immediate, boring spot, brief rule statement. Never corporal punishment for hitting — it models aggression." });
+
+BANK.push({ cat: CD, type: "single", kt: ["temper tantrums"],
+  stem: "A 2-year-old throws herself on the grocery store floor screaming for candy. Which is the nurse's best guidance for the parents?",
+  opts: [
+    O("Ensure she is safe, stay calm, withhold the candy, and ignore the attention-seeking behavior.", true, "Tantrums peak at 2-3 years as autonomy collides with limits. Giving in teaches that screaming works; staying calm and ignoring the performance (while guarding safety) extinguishes it."),
+    O("Give her the candy this once to stop the scene, then discuss it at home.", false, "'Just this once' is the most powerful reinforcement schedule there is — intermittent rewards make tantrums stronger and more persistent."),
+    O("Pick her up and shake her gently to snap her out of it.", false, "Never shake a child — and physical responses to tantrums escalate rather than resolve them."),
+    O("Threaten to leave her in the store if she doesn't stop immediately.", false, "Abandonment threats terrify a toddler whose core fear is separation — they trade a tantrum for genuine trauma.")
+  ],
+  tp: "Tantrum protocol: safety first, calm parent, no payoff, ignore the show. Never give in 'just this once' — intermittent reinforcement is the strongest kind." });
+
+BANK.push({ cat: CD, type: "single",
+  stem: "Parents report their 3-year-old sits up screaming about 2 hours after falling asleep, is inconsolable for 10 minutes, then sleeps; in the morning he remembers nothing. Which is correct?",
+  opts: [
+    O("These are night terrors; reassure the parents, keep the child safe during episodes, and avoid waking him.", true, "Night terrors occur in the first third of the night during deep sleep, the child is inconsolable and amnesic afterward — waking him prolongs confusion. They are benign and usually resolve with time."),
+    O("These are nightmares; the parents should comfort him and discuss the dream in the morning.", false, "Nightmares happen later in the night during REM, the child wakes fully and recalls content — this presentation is the opposite: early night, no recall, inconsolable."),
+    O("This pattern suggests a seizure disorder and needs neurologic referral.", false, "Stereotyped early-night screaming with amnesia and normal daytime behavior is classic night terror, not epilepsy — referral would be an overreaction."),
+    O("The parents should wake the child fully at the first scream to break the cycle.", false, "Forcibly waking a child in a night terror increases agitation and prolongs the episode; quiet safety monitoring is correct.")
+  ],
+  tp: "Night terrors: early night, inconsolable, no morning recall — don't wake, keep safe, reassure. Nightmares: late night, wakes, remembers, comfort helps." });
+
+BANK.push({ cat: CD, type: "multi",
+  stem: "The nurse teaches effective discipline for toddlers. Which parent statements indicate correct understanding? Select all that apply.",
+  opts: [
+    O("We praise the behaviors we want to see more of.", true, "Positive reinforcement of desired behavior is the most powerful discipline tool in toddlerhood."),
+    O("We set a few clear, consistent limits and enforce them the same way every time.", true, "Consistent limits give the toddler the predictable boundaries this stage requires."),
+    O("We use brief time-outs when she breaks an important rule.", true, "Short, immediate time-outs remove reinforcement without shaming."),
+    O("We spank when he does something dangerous, so he remembers.", false, "Corporal punishment is discouraged at every level — it models aggression and damages the parent-child relationship."),
+    O("We compare him to his sister so he learns what good behavior looks like.", false, "Comparisons breed sibling rivalry and shame; each child's behavior is addressed on its own terms.")
+  ],
+  tp: "Discipline that works: praise the good, few consistent limits, brief time-outs. Never spank, shame, or compare siblings." });
+
+BANK.push({ cat: CD, type: "dropdown",
+  stem: "Parents expecting a second child ask how to minimize sibling rivalry. The nurse advises [[0]] and specifically cautions them to avoid [[1]].",
+  blanks: [
+    { o: [O("involving the toddler in preparations and keeping his routines stable", true, "Participation plus preserved routines tells the toddler he is not being displaced — the core fear behind rivalry."),
+           O("sending the toddler to stay with grandparents for the first month", false, "Exile during the transition confirms the toddler's fear of displacement and deepens rivalry."),
+           O("telling the toddler the baby will be his new best friend", false, "Setting up a fantasy friendship guarantees disappointment when the newborn mostly sleeps and cries.")] },
+    { o: [O("comparing the children or abruptly displacing the toddler from his crib or room", true, "Comparisons and sudden displacement are the two fastest ways to manufacture rivalry and resentment."),
+           O("letting the toddler help with simple baby care tasks", false, "Supervised helping builds the sibling bond — this is encouraged, not avoided."),
+           O("spending one-on-one time with the toddler", false, "Protected individual attention reassures the toddler and reduces rivalry.")]
+    }
+  ],
+  tp: "Rivalry prevention: involve + keep routines + one-on-one time. Never compare children or abruptly displace the toddler." });
+
+/* ---------- TOILET INDEPENDENCE, NUTRITION, AND DAILY CARE ---------- */
+BANK.push({ cat: CE, type: "single", kt: ["toilet training"],
+  stem: "Which finding indicates a 26-month-old is ready to begin toilet training?",
+  opts: [
+    O("The child stays dry for 2 hours at a time and can pull pants up and down.", true, "Staying dry 2 hours signals bladder capacity and sphincter control; managing clothing shows the motor and cognitive readiness — together they mark true readiness."),
+    O("The child's parents are eager to be done with diapers.", false, "Parental eagerness is not a readiness sign — training on the parents' timetable rather than the child's invites power struggles."),
+    O("The child's older sibling trained at 24 months.", false, "Siblings' timelines don't transfer; readiness is individual and neurologic."),
+    O("The child is 26 months old, which is the recommended starting age.", false, "There is no magic age — readiness signs, not the calendar, determine when to begin.")
+  ],
+  tp: "Readiness = the child's signs: dry 2+ hours, regular bowel pattern, can undress, follows directions, signals need. Never the parents' schedule." });
+
+BANK.push({ cat: CE, type: "single",
+  stem: "A 2.5-year-old, toilet trained for 3 months, begins having daily accidents 2 weeks after a baby sibling arrives. Which is the correct guidance?",
+  opts: [
+    O("This regression is a normal response to stress; avoid punishment, offer reassurance, and maintain routines.", true, "Regression under stress — new sibling, move, illness — is expected in toddlers. Punishing accidents shames the child for a normal coping response; support and routine restore the skill."),
+    O("Restart formal training immediately with a stricter schedule.", false, "Intensifying training during a stress regression turns the potty into a battleground and prolongs the setback."),
+    O("Evaluate for a urinary tract infection before anything else.", false, "The timing — 2 weeks after a new sibling — points to behavioral regression, not infection; medical workup without behavioral context misses the cause."),
+    O("Return to diapers full-time until the child asks to train again.", false, "Full retreat can entrench the regression; the goal is low-pressure continuation with support, not abandonment of the skill.")
+  ],
+  tp: "Stress regression is normal — new sibling, move, hospitalization. Respond with reassurance and routine, never punishment or boot-camp retraining." });
+
+BANK.push({ cat: CE, type: "single",
+  stem: "An 18-month-old drinks about 40 oz of whole milk daily, eats few solids, and looks pale. Labs show microcytic anemia. Which teaching is the priority?",
+  opts: [
+    O("Limit milk to 16-24 oz per day; excessive milk displaces iron-rich foods and causes iron deficiency anemia.", true, "This is textbook milk-induced iron deficiency: the toddler fills up on milk, skips iron sources, and milk's calcium further inhibits iron absorption. Cutting milk to 16-24 oz/day is the pivotal intervention."),
+    O("Switch to skim milk to reduce the fat blocking iron absorption.", false, "The problem isn't milk fat — it's milk volume displacing iron-rich foods. Skim milk before age 2 is also inappropriate."),
+    O("The pallor and anemia indicate a likely gastrointestinal bleed needing workup.", false, "With 40 oz of daily milk and poor solid intake, dietary iron deficiency is the overwhelming likelihood — the history makes the diagnosis."),
+    O("Increase milk intake further, since milk builds strong bones and blood.", false, "More milk worsens the exact mechanism causing the anemia — this advice would deepen the deficiency.")
+  ],
+  tp: "40 oz milk + pale toddler + microcytic anemia = iron deficiency from milk displacing iron foods. Cap milk at 16-24 oz/day." });
+
+BANK.push({ cat: CE, type: "single",
+  stem: "Parents of a 2-year-old ask how much food to put on his plate. Which guidance is correct?",
+  opts: [
+    O("About 1 tablespoon of each food per year of age.", true, "A 2-year-old's serving is roughly 2 tablespoons per food — small, non-intimidating portions the child can finish, with seconds available. Adult-size servings overwhelm and get rejected."),
+    O("Adult-size portions so the child learns proper meal sizes.", false, "Adult portions guarantee waste and power struggles; toddler stomachs and appetites are small by design."),
+    O("As much as the child wants at the first serving.", false, "Unlimited first servings encourage grazing on favorites and food waste; small initial portions with offered seconds work better."),
+    O("One-half cup of each food group at every meal.", false, "Half-cup servings are roughly quadruple the appropriate toddler portion — far too much per sitting.")
+  ],
+  tp: "Toddler portions: 1 tablespoon per year of age per food. Small plates, seconds offered — never adult servings." });
+
+BANK.push({ cat: CE, type: "single",
+  stem: "Parents ask what matters most when choosing day care for their 18-month-old. Which factor should the nurse emphasize?",
+  opts: [
+    O("State licensing with low child-to-staff ratios and a safe, clean environment.", true, "Licensing sets the floor for safety standards, and low ratios determine whether a toddler actually gets supervision and responsive care — these outweigh every other feature."),
+    O("The lowest cost, since all licensed centers are equivalent.", false, "Licensing is a minimum, not a guarantee of quality — ratios, staff training, and environment vary widely and matter enormously."),
+    O("The most academically advanced curriculum available.", false, "Toddlers learn through play and relationships, not curricula — an 'academic' program for 18-month-olds misses how this age actually develops."),
+    O("Proximity to home, so pickup is convenient.", false, "Convenience never outranks safety and quality of care in the selection hierarchy.")
+  ],
+  tp: "Day care hierarchy: licensing + low ratios + safe environment first. Cost, curriculum flash, and convenience come after." });
+
+BANK.push({ cat: CE, type: "multi",
+  stem: "Which daily-care practices are appropriate for toddlers? Select all that apply.",
+  opts: [
+    O("Choose simple clothing the toddler can manage independently.", true, "Easy-on clothes support the autonomy drive — the child can practice dressing instead of fighting complicated fasteners."),
+    O("Buy shoes that fit properly and are flexible, replacing them as feet grow.", true, "Toddler feet grow fast; flexible, well-fitting shoes protect developing arches and gait."),
+    O("Get down to eye level when speaking with the toddler.", true, "Eye-level communication respects the child and dramatically improves cooperation and comprehension."),
+    O("Gently guide posture without harsh correction.", true, "Posture guidance works through modeling and gentle reminders, not rigid correction."),
+    O("Buy shoes a full size too big so the child can grow into them.", false, "Oversized shoes cause tripping and abnormal gait — shoes must fit now, and be replaced often.")
+  ],
+  tp: "Daily care: simple clothes, properly fitting flexible shoes (never sized up 'to grow into'), eye-level talk, gentle posture guidance." });
+
+BANK.push({ cat: CE, type: "order",
+  stem: "Place the steps of toilet training in the order the nurse should teach them.",
+  items: [
+    { t: "Confirm the child shows readiness signs", r: "Readiness comes first — training before readiness fails." },
+    { t: "Introduce the potty chair and let the child explore it", r: "Familiarization without pressure follows readiness." },
+    { t: "Establish regular, relaxed sitting times", r: "Routine sits (after meals, before bath) build the habit." },
+    { t: "Praise successes and stay neutral about accidents", r: "Positive reinforcement cements the skill; neutrality about accidents prevents shame." }
+  ],
+  tp: "Toilet training sequence: readiness → introduce the chair → routine sits → praise success, stay neutral on accidents." });
+
+/* ---------- INJURY PREVENTION ---------- */
+BANK.push({ cat: CF, type: "single",
+  stem: "Parents ask when their 20-month-old, 25 lb, can face forward in the car. Which response is correct?",
+  opts: [
+    O("Keep him rear-facing in the back seat as long as possible, up to the seat's limits of about 35 lb.", true, "Rear-facing protects the toddler's disproportionately large head and weak neck in a crash — the guidance is 'as long as possible' to the seat's limits, not a birthday."),
+    O("He can face forward now that he is past 20 months.", false, "Age alone doesn't determine the switch — weight and the seat's limits do, and rear-facing remains safer."),
+    O("He may ride in the front seat facing forward if the airbag is turned off.", false, "The back seat is the required location; the front seat near any airbag is dangerous for a child restraint."),
+    O("Switch to a booster seat since he is over 20 lb.", false, "A 20-month-old needs a convertible safety seat, not a booster — boosters are for much older, larger children.")
+  ],
+  tp: "Rear-facing in the back seat as long as possible (to ~35 lb per seat limits). Front seat and boosters are not toddler options." });
+
+BANK.push({ cat: CF, type: "single",
+  stem: "The nurse observes a parent buckling a toddler into a car seat. Which observation requires correction?",
+  opts: [
+    O("The harness chest clip is positioned on the child's abdomen.", true, "The clip must rest firmly across the chest at armpit level — on the abdomen it allows the straps to slip off the shoulders and the child to be ejected."),
+    O("The harness straps lie flat without twists.", false, "Flat, untwisted straps are correct — they distribute crash forces evenly."),
+    O("The seat is installed in the back seat.", false, "The back seat is the correct location, away from front airbags."),
+    O("The parent buckles the seat for every trip, including short ones.", false, "Restraints are required for every single trip — most crashes happen close to home.")
+  ],
+  tp: "Chest clip: firm across the chest at armpit level — never on the abdomen, never up under the chin." });
+
+BANK.push({ cat: CF, type: "single",
+  stem: "Which burn-prevention teaching is correct for parents of a toddler?",
+  opts: [
+    O("Set the water heater to 120°F or lower and turn pot handles toward the back of the stove.", true, "120°F is the scald-prevention threshold, and inward handles keep curious hands from pulling hot pots down — the two highest-yield burn interventions."),
+    O("Set the water heater to 140°F for proper dish sanitation.", false, "140°F water scalds toddler skin in seconds — sanitation never outranks scald prevention."),
+    O("Let the toddler help stir pots on the stove to learn kitchen safety.", false, "Toddlers lack the impulse control and coordination for stove tasks — this invites the exact burn the teaching should prevent."),
+    O("Microwave bottles until hot, then shake to distribute heat.", false, "Microwaves create dangerous hot spots in liquids; bottles should not be microwaved.")
+  ],
+  tp: "Burn anchors: water heater ≤120°F, pot handles in, no microwave bottles, stove tasks off-limits for toddlers." });
+
+BANK.push({ cat: CF, type: "single",
+  stem: "A parent calls: her 2-year-old swallowed an unknown number of grandmother's pills 10 minutes ago. The child is alert. What is the nurse's priority instruction?",
+  opts: [
+    O("Call Poison Control immediately; do not induce vomiting.", true, "Poison Control (1-800-222-1222) directs specific care by substance — inducing vomiting can cause a second chemical burn of the esophagus or aspiration, so it is never the first move."),
+    O("Give syrup of ipecac right away to empty the stomach.", false, "Ipecac is no longer recommended — it doesn't reliably remove poison and adds vomiting-related harm."),
+    O("Give the child a large glass of milk to dilute the pills.", false, "Milk doesn't neutralize most medications and can interfere with subsequent treatment — call Poison Control first."),
+    O("Watch the child at home since he is alert and acting normally.", false, "Many toxins have delayed effects; an alert appearance 10 minutes post-ingestion never rules out danger.")
+  ],
+  tp: "Pill ingestion: Poison Control first, never induce vomiting, no ipecac, no home 'dilution.' Alert now doesn't mean safe later." });
+
+BANK.push({ cat: CF, type: "single",
+  stem: "Which statement about toddler drowning prevention is correct?",
+  opts: [
+    O("Never leave the toddler alone in the bathtub, even briefly, and empty buckets immediately after use.", true, "Toddlers drown silently in inches of water — tubs and buckets are the top household risks. 'Just for a second' is when it happens."),
+    O("Swimming lessons make toddlers safe around water without supervision.", false, "No lesson makes a toddler water-safe — lessons never replace constant supervision."),
+    O("Only pools and lakes pose real drowning risks for toddlers.", false, "Bathtubs, buckets, and toilets kill more toddlers than pools do — the small-volume hazards are the overlooked killers."),
+    O("A toddler who can hold his breath underwater is safe in the tub.", false, "Breath-holding is not drowning protection; silent aspiration happens regardless.")
+  ],
+  tp: "Drowning: constant tub supervision, empty buckets, fence pools. Toddlers drown silently in inches — lessons never replace supervision." });
+
+BANK.push({ cat: CF, type: "multi",
+  stem: "Which choking-prevention measures should the nurse teach? Select all that apply.",
+  opts: [
+    O("Cut hot dogs lengthwise and into small pieces.", true, "Whole or coin-cut hot dogs perfectly plug a toddler airway — lengthwise cuts break the plug shape."),
+    O("Avoid popcorn, nuts, hard candy, and chewing gum.", true, "These are the classic toddler choking foods — small, hard, and easily aspirated."),
+    O("Keep small objects, balloons, and plastic bags out of reach.", true, "Non-food airway hazards kill too — balloons and bags cause suffocation as well as choking."),
+    O("Check toys for small detachable parts and age recommendations.", true, "Toy safety screening is choking prevention — small parts and wrong age grading are red flags."),
+    O("Allow the toddler to eat while running if an adult is watching.", false, "Supervision doesn't prevent aspiration during running — toddlers must sit to eat, always.")
+  ],
+  tp: "Choking prevention: cut high-risk foods small, ban the classic choking foods, clear small objects, screen toys, and always sit to eat." });
+
+BANK.push({ cat: CF, type: "matrix",
+  stem: "Match each injury hazard with its key prevention measure.",
+  cols: ["Gates at the top and bottom of stairs", "Covers on all electrical outlets", "Constant supervision around animals; never approach strange animals", "Keep plastic bags, balloons, and small objects out of reach"],
+  rows: [
+    { t: "Falls", a: 0, r: "Stair gates top and bottom plus window guards are the core fall interventions for mobile toddlers." },
+    { t: "Electric shock", a: 1, r: "Outlet covers block the toddler's favorite exploration target — small holes at exactly their height." },
+    { t: "Animal bites", a: 2, r: "Even familiar pets need supervision, and strange animals are never approached — toddlers can't read animal warning signs." },
+    { t: "Suffocation", a: 3, r: "Bags, balloons, and small objects are silent suffocation hazards — removal is the intervention." }
+  ],
+  tp: "Hazard-measure pairs: falls→stair gates, electric→outlet covers, animals→supervision, suffocation→remove bags/balloons/small objects." });
+
+/* ---------- PLAY AND TOYS ---------- */
+BANK.push({ cat: CG, type: "single", kt: ["parallel play"],
+  stem: "A parent worries because her 2-year-old plays beside other children but doesn't play with them. Which is the correct response?",
+  opts: [
+    O("This parallel play is the expected play pattern at age 2; the child is learning by observing peers.", true, "Playing alongside without interacting is textbook parallel play — the toddler watches, imitates, and absorbs social learning even without direct interaction."),
+    O("This suggests a social developmental delay needing evaluation.", false, "Parallel play at 2 is a milestone, not a delay — expecting interactive play now misapplies the 3-year standard."),
+    O("Force shared activities so the child learns to interact.", false, "Forcing interaction frustrates the toddler and disrupts the observational learning parallel play provides."),
+    O("Limit peer contact until the child shows interest in others.", false, "Withdrawing peer exposure removes the very models the toddler learns from — parallel play needs peers present.")
+  ],
+  tp: "Age 2 play = parallel: side-by-side, learning through observation. Interactive/cooperative play builds toward age 3." });
+
+BANK.push({ cat: CG, type: "single",
+  stem: "Which toy choice is best for a 2-year-old?",
+  opts: [
+    O("Large wooden blocks and a push-pull toy.", true, "Big blocks build fine motor and spatial skills safely, and push-pull toys match the toddler's love of motion — both fit the developmental stage and the safety rules."),
+    O("A marble collection for sorting by color.", false, "Marbles are a perfect choking size — sorting skills don't justify an airway hazard."),
+    O("A detailed model kit with small assembly parts.", false, "Small parts plus a task beyond toddler cognition and fine motor ability — unsafe and frustrating."),
+    O("A tablet with educational games for independent learning.", false, "Screens displace the active, hands-on play toddlers need; they are not the developmental tool at this age.")
+  ],
+  tp: "Best toddler toys: large, sturdy, simple — blocks, push-pull toys, balls, crayons. No small parts, no screens as substitutes for play." });
+
+BANK.push({ cat: CG, type: "single", kt: ["egocentric"],
+  stem: "A 2-year-old screams 'mine!' and grabs a toy from a peer. Which guidance is correct?",
+  opts: [
+    O("This egocentric response is expected; calmly model sharing and set the limit without punishing.", true, "The toddler genuinely cannot yet take the peer's perspective — 'mine' is developmental egocentrism, not selfishness. Modeling and brief limits teach what lectures can't."),
+    O("Punish the grabbing so the child learns stealing is wrong.", false, "Punishing egocentrism punishes a cognitive stage — the child lacks the perspective-taking the punishment assumes."),
+    O("Explain to the child how the other child feels when toys are taken.", false, "Perspective-based explanations require the very egocentrism-transcending ability the toddler doesn't have yet — the words wash past."),
+    O("Take all the toys away until the children learn to share.", false, "Removing all toys punishes both children and eliminates the practice ground where sharing is learned.")
+  ],
+  tp: "'Mine!' at 2 is egocentrism, not moral failure. Model sharing, hold brief limits, and let the stage mature." });
+
+BANK.push({ cat: CG, type: "single",
+  stem: "While inspecting a toddler's playroom, which finding requires immediate action?",
+  opts: [
+    O("A hand-me-down toy with small detachable eyes.", true, "Detachable small parts are choking hazards — the single most urgent toy safety issue, requiring immediate removal."),
+    O("A washable stuffed bear with embroidered features.", false, "Washable with no detachable parts is the safe choice — embroidered features can't be pulled off and aspirated."),
+    O("Large interlocking blocks with rounded edges.", false, "Large, smooth blocks are developmentally ideal and safe."),
+    O("A sturdy push toy with a wide base.", false, "Stable push toys support gross motor development safely.")
+  ],
+  tp: "Toy triage: small detachable parts = remove now. Safe = large, sturdy, washable, nontoxic, age-graded." });
+
+BANK.push({ cat: CG, type: "multi",
+  stem: "Which statements about toddler play are correct? Select all that apply.",
+  opts: [
+    O("Parallel play is the expected pattern at age 2.", true, "Side-by-side play without interaction is the 2-year norm."),
+    O("Cooperative play with shared goals emerges around age 3.", true, "True interactive, cooperative play develops as egocentrism fades toward age 3."),
+    O("Pretend play, such as feeding a doll, typically appears by age 2.", true, "Symbolic play is a preconceptual-period achievement emerging around the second birthday."),
+    O("Play with water, sand, and containers teaches cause and effect.", true, "Sensory pouring-and-filling play is cognitive laboratory work for toddlers."),
+    O("Toddlers readily share toys and take turns without adult help.", false, "Sharing and turn-taking require perspective-taking toddlers don't have — adult modeling and limits are still needed.")
+  ],
+  tp: "Play progression: parallel (2) → cooperative (~3). Pretend play by 2; sensory play teaches cause-effect; sharing still needs adult help." });
+
+BANK.push({ cat: CG, type: "order",
+  stem: "Place these stages of play development in the order they typically emerge.",
+  items: [
+    { t: "Playing alone with toys, unaware of other children", r: "Solitary play comes first — the infant/toddler plays alone." },
+    { t: "Watching other children play without joining in", r: "Onlooker play follows — watching becomes interesting before joining." },
+    { t: "Playing beside other children without interacting", r: "Parallel play dominates the toddler years — together but separate." },
+    { t: "Playing with others toward a shared goal", r: "Cooperative play emerges last, around age 3, as egocentrism fades." }
+  ],
+  tp: "Play sequence: solitary → onlooker → parallel → cooperative. Parallel is the toddler's home base; cooperative waits for ~3." });
+/* ============ ENGINE (ES5) ============ */
+var Q = [];
+var S = { screen: "start", mode: "practice", shuf: true, cur: 0, resp: [], touched: [], checked: [], flag: [], review: false, onlyMissed: false };
+
+function $(id) { return document.getElementById(id); }
+function shuffle(a) { var i, j, t; for (i = a.length - 1; i > 0; i--) { j = Math.floor(Math.random() * (i + 1)); t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function copy(o) { return JSON.parse(JSON.stringify(o)); }
+function letter(i) { return String.fromCharCode(65 + i); }
+
+function build() {
+  var units = [], gmap = {}, i, k, q, flat = [];
+  for (i = 0; i < BANK.length; i++) {
+    q = copy(BANK[i]);
+    if (q.grp) {
+      if (!gmap[q.grp]) { gmap[q.grp] = []; units.push(gmap[q.grp]); }
+      gmap[q.grp].push(q);
+    } else { units.push([q]); }
+  }
+  if (S.shuf) { shuffle(units); }
+  for (i = 0; i < units.length; i++) { for (k = 0; k < units[i].length; k++) { flat.push(units[i][k]); } }
+  Q = flat;
+  S.resp = []; S.touched = []; S.checked = []; S.flag = [];
+  for (i = 0; i < Q.length; i++) {
+    q = Q[i];
+    S.touched.push(false); S.checked.push(false); S.flag.push(false);
+    if (q.type === "single") { shuffle(q.opts); S.resp.push(-1); }
+    else if (q.type === "multi") { shuffle(q.opts); S.resp.push(falseArr(q.opts.length)); }
+    else if (q.type === "order") {
+      var n = q.items.length, p = [], t, tries = 0, same;
+      for (k = 0; k < n; k++) { p.push(k); }
+      if (S.shuf) {
+        do { shuffle(p); same = true; for (k = 0; k < n; k++) { if (p[k] !== k) { same = false; } } tries++; } while (same && tries < 20);
+      } else { p.reverse(); }
+      S.resp.push(p);
+    }
+    else if (q.type === "dropdown") {
+      var d = [];
+      for (k = 0; k < q.blanks.length; k++) { shuffle(q.blanks[k].o); d.push(-1); }
+      S.resp.push(d);
+    }
+    else { var m = []; for (k = 0; k < q.rows.length; k++) { m.push(-1); } S.resp.push(m); }
+  }
+}
+function falseArr(n) { var a = [], i; for (i = 0; i < n; i++) { a.push(false); } return a; }
+
+function isAnswered(i) {
+  var q = Q[i], r = S.resp[i], k;
+  if (q.type === "single") { return r >= 0; }
+  if (q.type === "multi") { for (k = 0; k < r.length; k++) { if (r[k]) { return true; } } return false; }
+  if (q.type === "order") { return S.touched[i]; }
+  for (k = 0; k < r.length; k++) { if (r[k] < 0) { return false; } }
+  return true;
+}
+function score(i) {
+  var q = Q[i], r = S.resp[i], k, s = 0, tot = 0, hit = 0, wr = 0;
+  if (q.type === "single") { return (r >= 0 && q.opts[r].c) ? 1 : 0; }
+  if (q.type === "multi") {
+    for (k = 0; k < q.opts.length; k++) { if (q.opts[k].c) { tot++; } if (r[k]) { if (q.opts[k].c) { hit++; } else { wr++; } } }
+    return Math.max(0, (hit - wr) / tot);
+  }
+  if (q.type === "order") { for (k = 0; k < r.length; k++) { if (r[k] === k) { s++; } } return s / r.length; }
+  if (q.type === "dropdown") { for (k = 0; k < q.blanks.length; k++) { if (r[k] >= 0 && q.blanks[k].o[r[k]].c) { s++; } } return s / q.blanks.length; }
+  for (k = 0; k < q.rows.length; k++) { if (r[k] === q.rows[k].a) { s++; } }
+  return s / q.rows.length;
+}
+function isLocked() { return S.review || (S.mode === "practice" && S.checked[S.cur]); }
+function showFb() { return S.review || (S.mode === "practice" && S.checked[S.cur]); }
+
+/* ---------- screens ---------- */
+function renderStart() {
+  var counts = {}, i, k, h = "", kt = {};
+  for (i = 0; i < CATS.length; i++) { counts[CATS[i]] = 0; }
+  for (i = 0; i < BANK.length; i++) {
+    counts[BANK[i].cat]++;
+    if (BANK[i].kt) { for (k = 0; k < BANK[i].kt.length; k++) { kt[BANK[i].kt[k]] = (kt[BANK[i].kt[k]] || 0) + 1; } }
+  }
+  h += '<div class="wrap"><div class="card">';
+  h += '<h1>Chapter 17: The Toddler</h1>';
+  h += '<div class="sub">Brutal mode | Leifer, Introduction to Maternity and Pediatric Nursing | ' + BANK.length + ' questions</div>';
+  h += '<h2>Question blueprint</h2><table class="bp"><tr><th>Content area</th><th>Questions</th></tr>';
+  for (i = 0; i < CATS.length; i++) { h += '<tr><td>' + CATS[i] + '</td><td>' + counts[CATS[i]] + '</td></tr>'; }
+  h += '<tr><td><b>Total</b></td><td><b>' + BANK.length + '</b></td></tr></table>';
+  h += '<div class="small"><b>Key Terms tested:</b> ';
+  for (i = 0; i < KEYTERMS.length; i++) { h += KEYTERMS[i] + ' (' + (kt[KEYTERMS[i]] || 0) + ')' + (i < KEYTERMS.length - 1 ? ', ' : ''); }
+  h += '</div>';
+  h += '<div class="small" style="margin-top:6px"><b>Item formats:</b> single best answer, select all that apply, ordering, dropdown sentences, and matching tables. Select-all, ordering, dropdown, and matching items earn partial credit.</div>';
+  h += '<h2>Mode</h2>';
+  h += '<label class="modebox"><input type="radio" name="mode" value="practice" checked> <b>Practice mode</b><br><span class="small">Check each answer and see rationales right away.</span></label>';
+  h += '<label class="modebox"><input type="radio" name="mode" value="exam"> <b>Exam mode</b><br><span class="small">No feedback until you finish. Full review afterward.</span></label>';
+  h += '<label class="modebox"><input type="checkbox" id="shf" checked> <b>Shuffle</b> question order<br><span class="small">Answer choices always shuffle, even dropdowns. Case-study questions stay together.</span></label>';
+  h += '<button class="btn" onclick="startTest()">Start test</button>';
+  h += '</div></div>';
+  $("app").innerHTML = h;
+  window.scrollTo(0, 0);
+}
+
+function startTest() {
+  var ms = document.getElementsByName("mode"), i;
+  for (i = 0; i < ms.length; i++) { if (ms[i].checked) { S.mode = ms[i].value; } }
+  S.shuf = $("shf").checked;
+  build();
+  S.cur = 0; S.review = false; S.onlyMissed = false; S.screen = "quiz";
+  renderShell();
+  renderQ();
+}
+
+function renderShell() {
+  var h = '<div class="top"><div class="pb"><div class="pf" id="pf"></div></div><div id="pt"></div></div>';
+  h += '<div class="wrap"><div id="qarea"></div><div class="card"><div class="small" style="margin-bottom:6px">Question navigator</div><div class="nav" id="nav"></div></div></div>';
+  h += '<div class="bot" id="bot"></div>';
+  $("app").innerHTML = h;
+}
+
+function answeredCount() { var c = 0, i; for (i = 0; i < Q.length; i++) { if (isAnswered(i)) { c++; } } return c; }
+function flagCount() { var c = 0, i; for (i = 0; i < Q.length; i++) { if (S.flag[i]) { c++; } } return c; }
+
+function updateBars() {
+  var a = answeredCount(), n = Q.length, i, h = "", cls, pts = 0, cnt = 0, tot = 0;
+  $("pf").style.width = Math.round(a / n * 100) + "%";
+  $("pt").innerHTML = (S.review ? "Review mode" : (S.mode === "practice" ? "Practice mode" : "Exam mode")) + " | Question " + (S.cur + 1) + " of " + n + " | Answered " + a + " of " + n;
+  for (i = 0; i < n; i++) {
+    cls = "";
+    if (S.review) { var sc = score(i); cls = sc === 1 ? "ok" : (sc > 0 ? "part" : "bad"); }
+    else if (isAnswered(i)) { cls = "ans"; }
+    if (S.flag[i]) { cls += " fl"; }
+    if (i === S.cur) { cls += " cur"; }
+    h += '<button class="' + cls + '" onclick="goTo(' + i + ')">' + (i + 1) + '</button>';
+  }
+  $("nav").innerHTML = h;
+  var b = "";
+  if (S.review) {
+    for (i = 0; i < n; i++) { tot += score(i); }
+    b = 'Final score: ' + tot.toFixed(1) + ' / ' + n + ' (' + Math.round(tot / n * 100) + '%) &nbsp; <button class="btn ghost" style="padding:6px 12px;font-size:13px;margin:0" onclick="renderResult()">Results</button>';
+  } else if (S.mode === "practice") {
+    for (i = 0; i < n; i++) { if (S.checked[i]) { pts += score(i); cnt++; } }
+    b = cnt ? ('Running score: ' + pts.toFixed(1) + ' / ' + cnt + ' (' + Math.round(pts / cnt * 100) + '%) | Flagged ' + flagCount()) : ('Checked 0 | Flagged ' + flagCount());
+  } else {
+    b = 'Answered ' + a + ' of ' + n + ' | Flagged ' + flagCount();
+  }
+  $("bot").innerHTML = b;
+}
+
+function typeText(t) {
+  if (t === "single") { return "Select the best answer."; }
+  if (t === "multi") { return "Select all that apply."; }
+  if (t === "order") { return "Arrange the items in the correct order using the arrows."; }
+  if (t === "dropdown") { return "Choose the best option for each blank."; }
+  return "Choose the best match for each item.";
+}
+
+function renderQ() {
+  var i = S.cur, q = Q[i], r = S.resp[i], fb = showFb(), lock = isLocked(), h = "", k, o, cls;
+  h += '<div class="card"><div class="qh"><span class="qn">Question ' + (i + 1) + ' of ' + Q.length + '</span><span class="chip">' + q.cat + '</span>';
+  h += '<button class="flag' + (S.flag[i] ? ' on' : '') + '" onclick="toggleFlag()">' + (S.flag[i] ? 'Flagged' : 'Flag') + '</button></div>';
+  if (q.scen) { h += '<div class="scen">' + q.scen + '</div>'; }
+  h += '<div class="qt">' + typeText(q.type) + '</div>';
+
+  if (q.type === "single") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < q.opts.length; k++) {
+      o = q.opts[k]; cls = "opt" + (r === k ? " sel" : "");
+      if (fb) { if (o.c) { cls += " good"; } else if (r === k) { cls += " bad"; } }
+      h += '<div class="' + cls + '" onclick="pickS(' + k + ')"><span class="lt">' + letter(k) + '</span><span class="ot">' + o.t;
+      if (fb) { h += '<span class="rat">' + (o.c ? 'Correct. ' : (r === k ? 'Your answer. ' : '')) + o.r + '</span>'; }
+      h += '</span></div>';
+    }
+  } else if (q.type === "multi") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < q.opts.length; k++) {
+      o = q.opts[k]; cls = "opt" + (r[k] ? " sel" : "");
+      if (fb) { if (o.c && r[k]) { cls += " good"; } else if (o.c && !r[k]) { cls += " miss"; } else if (!o.c && r[k]) { cls += " bad"; } }
+      h += '<div class="' + cls + '" onclick="pickM(' + k + ')"><span class="lt">' + (r[k] ? '&#10003;' : letter(k)) + '</span><span class="ot">' + o.t;
+      if (fb) { h += '<span class="rat">' + (o.c ? (r[k] ? 'Correct. ' : 'Missed - this is correct. ') : (r[k] ? 'Incorrect choice. ' : 'Not correct. ')) + o.r + '</span>'; }
+      h += '</span></div>';
+    }
+  } else if (q.type === "order") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < r.length; k++) {
+      cls = "oi"; if (fb) { cls += (r[k] === k ? " good" : " bad"); }
+      h += '<div class="' + cls + '"><span class="num">' + (k + 1) + '</span><span class="ot">' + q.items[r[k]].t + '</span>';
+      if (!lock) { h += '<button onclick="mv(' + k + ',-1)">&#9650;</button><button onclick="mv(' + k + ',1)">&#9660;</button>'; }
+      h += '</div>';
+    }
+    if (fb) {
+      h += '<div class="small" style="margin:8px 0 4px"><b>Correct order:</b></div>';
+      for (k = 0; k < q.items.length; k++) { h += '<div class="fbx">' + (k + 1) + '. ' + q.items[k].t + ' - ' + q.items[k].r + '</div>'; }
+    }
+  } else if (q.type === "dropdown") {
+    var st = q.stem, b, sel, j, bo;
+    for (b = 0; b < q.blanks.length; b++) {
+      cls = ""; if (fb) { cls = (r[b] >= 0 && q.blanks[b].o[r[b]].c) ? "good" : "bad"; }
+      sel = '<select class="' + cls + '"' + (lock ? ' disabled' : '') + ' onchange="pickD(' + b + ',this.value)"><option value="-1">Select...</option>';
+      for (j = 0; j < q.blanks[b].o.length; j++) { sel += '<option value="' + j + '"' + (r[b] === j ? ' selected' : '') + '>' + q.blanks[b].o[j].t + '</option>'; }
+      sel += '</select>';
+      st = st.replace('[[' + b + ']]', sel);
+    }
+    h += '<div class="ddstem">' + st + '</div>';
+    if (fb) {
+      for (b = 0; b < q.blanks.length; b++) {
+        h += '<div class="small" style="margin-top:6px"><b>Blank ' + (b + 1) + '</b></div>';
+        for (j = 0; j < q.blanks[b].o.length; j++) {
+          bo = q.blanks[b].o[j];
+          h += '<div class="fbx">' + (bo.c ? 'Correct: ' : (r[b] === j ? 'Your choice: ' : '')) + bo.t + ' - ' + bo.r + '</div>';
+        }
+      }
+    }
+  } else {
+    h += '<div class="stem">' + q.stem + '</div><div class="leg">';
+    for (k = 0; k < q.cols.length; k++) { h += '<div><b>' + letter(k) + '.</b> ' + q.cols[k] + '</div>'; }
+    h += '</div>';
+    for (k = 0; k < q.rows.length; k++) {
+      cls = "mrow"; if (fb) { cls += (r[k] === q.rows[k].a ? " good" : " bad"); }
+      h += '<div class="' + cls + '"><span class="mt">' + q.rows[k].t + '</span><select' + (lock ? ' disabled' : '') + ' onchange="pickX(' + k + ',this.value)"><option value="-1">Select</option>';
+      for (j = 0; j < q.cols.length; j++) { h += '<option value="' + j + '"' + (r[k] === j ? ' selected' : '') + '>' + letter(j) + '</option>'; }
+      h += '</select></div>';
+      if (fb) { h += '<div class="fbx">Answer: ' + letter(q.rows[k].a) + ' - ' + q.rows[k].r + '</div>'; }
+    }
+  }
+
+  if (fb) {
+    var sc = score(i);
+    h += '<div class="res ' + (sc === 1 ? 'ok' : (sc > 0 ? 'part' : 'no')) + '">' + (sc === 1 ? 'Correct' : (sc > 0 ? 'Partial credit' : 'Incorrect')) + ' - ' + sc.toFixed(2) + ' / 1</div>';
+    h += '<div class="tp"><b>Teaching point:</b> ' + q.tp + '</div>';
+  }
+
+  h += '<div>';
+  h += '<button class="btn ghost" onclick="step(-1)">Back</button>';
+  if (!S.review && S.mode === "practice" && !S.checked[i]) { h += '<button class="btn alt" onclick="checkAns()">Check answer</button>'; }
+  if (!S.review && i === Q.length - 1) { h += '<button class="btn" onclick="finish()">Finish and score</button>'; }
+  else { h += '<button class="btn" onclick="step(1)">Next</button>'; }
+  h += '</div></div>';
+  $("qarea").innerHTML = h;
+  updateBars();
+}
+
+/* ---------- interactions ---------- */
+function pickS(k) { if (isLocked()) { return; } S.resp[S.cur] = k; renderQ(); }
+function pickM(k) { if (isLocked()) { return; } S.resp[S.cur][k] = !S.resp[S.cur][k]; renderQ(); }
+function pickD(b, v) { if (isLocked()) { return; } S.resp[S.cur][b] = parseInt(v, 10); renderQ(); }
+function pickX(rw, v) { if (isLocked()) { return; } S.resp[S.cur][rw] = parseInt(v, 10); renderQ(); }
+function mv(pos, d) {
+  var r = S.resp[S.cur], t, np = pos + d;
+  if (isLocked() || np < 0 || np >= r.length) { return; }
+  t = r[pos]; r[pos] = r[np]; r[np] = t; S.touched[S.cur] = true; renderQ();
+}
+function toggleFlag() { S.flag[S.cur] = !S.flag[S.cur]; renderQ(); }
+function checkAns() {
+  var i = S.cur;
+  if (Q[i].type === "order") { S.touched[i] = true; }
+  if (!isAnswered(i)) { alert("Select or complete your answer first."); return; }
+  S.checked[i] = true; renderQ();
+}
+function goTo(i) { S.cur = i; renderQ(); window.scrollTo(0, 0); }
+function step(d) {
+  var n = S.cur + d;
+  while (n >= 0 && n < Q.length && S.review && S.onlyMissed && score(n) === 1) { n += d; }
+  if (n < 0 || n >= Q.length) { return; }
+  S.cur = n; renderQ(); window.scrollTo(0, 0);
+}
+function finish() {
+  var un = Q.length - answeredCount();
+  if (un > 0 && !confirm(un + " question(s) are unanswered. Finish anyway?")) { return; }
+  renderResult();
+}
+
+function renderResult() {
+  var i, tot = 0, n = Q.length, cat = {}, h = "", c, fullyCorrect = 0;
+  S.screen = "result"; S.review = false;
+  for (i = 0; i < CATS.length; i++) { cat[CATS[i]] = { p: 0, n: 0 }; }
+  for (i = 0; i < n; i++) { var sc = score(i); tot += sc; cat[Q[i].cat].p += sc; cat[Q[i].cat].n++; if (sc === 1) { fullyCorrect++; } }
+  h += '<div class="wrap"><div class="card"><h1>Results</h1>';
+  h += '<div class="big">' + Math.round(tot / n * 100) + '%</div>';
+  h += '<div class="sub">' + tot.toFixed(1) + ' of ' + n + ' points (partial credit included) | ' + fullyCorrect + ' fully correct</div>';
+  h += '<h2>By content area</h2>';
+  for (i = 0; i < CATS.length; i++) {
+    c = cat[CATS[i]];
+    h += '<div class="small">' + CATS[i] + ': ' + c.p.toFixed(1) + ' / ' + c.n + ' (' + Math.round(c.p / c.n * 100) + '%)</div><div class="cb"><div style="width:' + Math.round(c.p / c.n * 100) + '%"></div></div>';
+  }
+  h += '<button class="btn" onclick="startReview(false)">Review all</button>';
+  h += '<button class="btn alt" onclick="startReview(true)">Review missed only</button>';
+  h += '<button class="btn ghost" onclick="renderStart()">Home</button>';
+  h += '</div></div>';
+  $("app").innerHTML = h;
+  window.scrollTo(0, 0);
+}
+function startReview(missed) {
+  var i, first = 0;
+  S.review = true; S.onlyMissed = missed; S.screen = "quiz";
+  if (missed) { for (i = 0; i < Q.length; i++) { if (score(i) < 1) { first = i; break; } } }
+  S.cur = first;
+  renderShell(); renderQ();
+}
+
+renderStart();
+</script>
+</body>
+</html>

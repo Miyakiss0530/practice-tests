@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peds Ch 15-20 - Keyword Test Combined - 60 Questions (Brutal Mode)</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:#1f1b3a;background:#4c1d95;background:-webkit-linear-gradient(135deg,#4c1d95,#6d28d9 55%,#4338ca);background:linear-gradient(135deg,#4c1d95,#6d28d9 55%,#4338ca);background-attachment:fixed;min-height:100vh;padding-bottom:84px;line-height:1.45}
+.wrap{max-width:820px;margin:0 auto;padding:12px}
+.card{background:#fff;border-radius:16px;padding:18px;margin-bottom:14px;box-shadow:0 6px 24px rgba(30,10,80,.28)}
+h1{font-size:24px;margin:0 0 6px;color:#3b1a8a}
+h2{font-size:18px;margin:16px 0 8px;color:#3b1a8a}
+.sub{color:#5b5486;font-size:14px;margin-bottom:10px}
+table.bp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}
+table.bp td,table.bp th{border-bottom:1px solid #e6e1f7;padding:7px 6px;text-align:left}
+table.bp th{background:#efeafd;color:#3b1a8a}
+.btn{display:inline-block;border:0;border-radius:12px;padding:12px 18px;font-size:16px;font-weight:600;cursor:pointer;color:#fff;background:#6d28d9;margin:4px 6px 4px 0}
+.btn.alt{background:#4338ca}
+.btn.ghost{background:#ece7fb;color:#3b1a8a}
+.btn:disabled{opacity:.4}
+.modebox{border:2px solid #ddd5f7;border-radius:12px;padding:10px 12px;margin:8px 0;display:block;cursor:pointer;font-size:15px}
+.modebox b{color:#3b1a8a}
+.top{position:-webkit-sticky;position:sticky;top:0;z-index:20;background:#3b1a8a;padding:8px 12px;color:#fff;font-size:13px}
+.pb{height:8px;background:#7c5bd6;border-radius:6px;overflow:hidden;margin-bottom:5px}
+.pf{height:8px;background:#fbbf24;width:0%}
+.bot{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#2e1065;color:#fff;padding:10px 14px;font-size:14px;text-align:center;box-shadow:0 -4px 14px rgba(0,0,0,.3)}
+.qh{display:flex;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.qn{font-weight:700;color:#3b1a8a;margin-right:10px}
+.chip{background:#ece7fb;color:#4c1d95;border-radius:20px;padding:3px 10px;font-size:12px;margin-right:auto}
+.flag{border:1px solid #c9bdf0;background:#fff;border-radius:10px;padding:6px 10px;font-size:13px;color:#4c1d95;cursor:pointer}
+.flag.on{background:#fde68a;border-color:#f59e0b;color:#7c4a03}
+.scen{background:#f5f2ff;border-left:4px solid #6d28d9;padding:10px 12px;border-radius:8px;margin-bottom:10px;font-size:15px}
+.qt{font-size:12px;color:#6b64a0;margin-bottom:4px}
+.stem{font-size:17px;font-weight:600;margin-bottom:12px}
+.opt{display:flex;border:2px solid #ddd5f7;border-radius:12px;padding:10px;margin-bottom:8px;cursor:pointer;background:#fff}
+.opt .lt{min-width:28px;height:28px;border-radius:50%;background:#ece7fb;color:#4c1d95;font-weight:700;text-align:center;line-height:28px;margin-right:10px;font-size:14px;flex-shrink:0}
+.opt .ot{font-size:15px;flex:1}
+.opt.sel{border-color:#6d28d9;background:#f3eefe}
+.opt.sel .lt{background:#6d28d9;color:#fff}
+.opt.good{border-color:#16a34a;background:#ecfdf3}
+.opt.good .lt{background:#16a34a;color:#fff}
+.opt.bad{border-color:#dc2626;background:#fef2f2}
+.opt.bad .lt{background:#dc2626;color:#fff}
+.opt.miss{border-color:#16a34a;border-style:dashed}
+.rat{display:block;font-size:13px;color:#3d3a55;margin-top:5px}
+.oi{display:flex;align-items:center;border:2px solid #ddd5f7;border-radius:12px;padding:8px;margin-bottom:8px}
+.oi .num{min-width:28px;height:28px;border-radius:50%;background:#6d28d9;color:#fff;text-align:center;line-height:28px;font-weight:700;margin-right:10px;font-size:14px}
+.oi .ot{flex:1;font-size:15px}
+.oi button{border:1px solid #c9bdf0;background:#f5f2ff;border-radius:8px;font-size:16px;width:40px;height:40px;margin-left:6px;color:#4c1d95}
+.oi.good{border-color:#16a34a;background:#ecfdf3}
+.oi.bad{border-color:#dc2626;background:#fef2f2}
+select{font-size:15px;padding:6px 8px;border-radius:8px;border:2px solid #b9a8ee;background:#fff;color:#1f1b3a;max-width:100%}
+select.good{border-color:#16a34a;background:#ecfdf3}
+select.bad{border-color:#dc2626;background:#fef2f2}
+.ddstem{font-size:17px;line-height:2.1;margin-bottom:10px}
+.leg{background:#f5f2ff;border-radius:10px;padding:8px 12px;font-size:14px;margin-bottom:10px}
+.leg div{margin:3px 0}
+.mrow{display:flex;align-items:center;justify-content:space-between;border:2px solid #ddd5f7;border-radius:12px;padding:8px 10px;margin-bottom:8px;font-size:15px}
+.mrow.good{border-color:#16a34a;background:#ecfdf3}
+.mrow.bad{border-color:#dc2626;background:#fef2f2}
+.mrow span.mt{flex:1;margin-right:10px}
+.fbx{font-size:13px;color:#3d3a55;margin:-2px 0 8px 4px}
+.res{border-radius:10px;padding:8px 12px;font-weight:700;margin:10px 0 8px}
+.res.ok{background:#dcfce7;color:#14532d}
+.res.part{background:#fef3c7;color:#78350f}
+.res.no{background:#fee2e2;color:#7f1d1d}
+.tp{background:#eef2ff;border-left:4px solid #4338ca;border-radius:8px;padding:10px 12px;font-size:14px;margin-bottom:10px}
+.nav{display:flex;flex-wrap:wrap}
+.nav button{width:38px;height:38px;margin:3px;border-radius:9px;border:2px solid #ddd5f7;background:#fff;color:#3b1a8a;font-weight:700;font-size:13px}
+.nav button.ans{background:#ddd5f7}
+.nav button.fl{border-color:#f59e0b;box-shadow:inset 0 -4px 0 #f59e0b}
+.nav button.cur{background:#6d28d9;color:#fff;border-color:#6d28d9}
+.nav button.ok{background:#bbf7d0;border-color:#16a34a}
+.nav button.part{background:#fde68a;border-color:#f59e0b}
+.nav button.bad{background:#fecaca;border-color:#dc2626}
+.big{font-size:42px;font-weight:800;color:#4c1d95}
+.cb{height:12px;background:#e6e1f7;border-radius:6px;overflow:hidden;margin:3px 0 10px}
+.cb div{height:12px;background:#6d28d9}
+.small{font-size:13px;color:#5b5486}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* ============ QUESTION BANK ============ */
+var BANK = [];
+function O(t, c, r) { return { t: t, c: c, r: r }; }
+var CA="Ch 15 Key Terms"; var CB="Ch 16 Key Terms"; var CC="Ch 17 Key Terms"; var CD="Ch 18 Key Terms"; var CE="Ch 19 Key Terms"; var CF="Ch 20 Key Terms";
+var CATS = [CA, CB, CC, CD, CE, CF];
+var KEYTERMS = ["cephalocaudal", "proximodistal", "percentile", "catch-up growth", "Denver II (developmental screening)", "object permanence", "parallel play", "nursing caries (bottle-mouth caries)", "fluorosis", "maturation", "stranger anxiety", "separation anxiety", "fontanel (anterior/posterior)", "rooting reflex", "Moro reflex", "Babinski reflex", "pincer grasp", "solitary play", "anticipatory guidance", "colic", "autonomy", "negativism", "ritualism", "egocentrism", "temper tantrum", "toilet training readiness / sphincter control", "regression", "transitional object", "food jag", "initiative", "magical thinking", "animism", "centration", "imaginary companion", "associative play", "superego/conscience", "transductive reasoning", "irreversibility", "body image / fear of mutilation", "industry", "conservation", "classification", "seriation", "concrete operations", "cooperative play", "latchkey child", "bullying", "enuresis", "school phobia", "identity vs role confusion", "formal operations", "Tanner staging / puberty", "peer group", "body image", "anorexia nervosa", "bulimia nervosa", "risk-taking / sense of invincibility", "scoliosis", "confidentiality"];
+
+/* ================= Ch 15 ================= */
+BANK.push({cat:CA, type:"single", stem:"A 4-month-old lifts and steadies her head well, but she cannot yet sit without support, and standing is months away. Her skills are appearing first in the upper body and only later in the lower body. Which pattern does this sequence illustrate?", opts:[
+O("Proximodistal pattern",false,"Proximodistal pattern is growth and control moving outward from the center of the body to the extremities, such as shoulder control before finger control. This vignette shows control moving downward from the head, not outward from the trunk."),
+O("Cephalocaudal pattern",true,"Correct. Cephalocaudal pattern means development proceeds from head to tail: an infant gains head control first, then trunk control for sitting, then leg control for standing, exactly as described here."),
+O("Catch-up growth",false,"Catch-up growth is the accelerated rate of growth a child shows after a period of growth failure from illness or malnutrition. Nothing here describes recovery after slowed growth."),
+O("Maturation",false,"Maturation is the general emergence of genetically programmed skills with age. It is too broad here; the question asks about the specific head-first direction of development, which is the cephalocaudal pattern.")],
+tp:"Head control comes before sitting, and sitting before walking, because development follows a head-to-tail direction.", kt:["cephalocaudal"]});
+
+BANK.push({cat:CA, type:"single", stem:"A 7-month-old can wave both arms and bat at a hanging toy, but she cannot yet pick up a small object with her fingers. Control is strong near the center of her body and still clumsy at the far ends. Which pattern does this illustrate?", opts:[
+O("Cephalocaudal pattern",false,"Cephalocaudal pattern describes head-to-tail progression, such as head control before leg control. This infant's issue is center-versus-extremity control, not top-versus-bottom."),
+O("Symmetric growth pattern",false,"Symmetric growth simply means the two sides of the body grow at the same rate. It does not describe the order in which central control precedes fine finger control."),
+O("Proximodistal pattern",true,"Correct. Proximodistal pattern means development proceeds from the center of the body outward: shoulder and trunk control come first, then arm movements, and last the fine finger skills needed for a precise grasp."),
+O("Percentile ranking",false,"A percentile is a child's position on a growth chart compared with other children the same age and sex. It says nothing about the direction of motor control development.")],
+tp:"Control moves from the trunk outward to the fingertips; central, gross movements mature before peripheral, fine ones.", kt:["proximodistal"]});
+
+BANK.push({cat:CA, type:"single", stem:"At a well-child visit, the nurse plots a 2-year-old's weight on the growth chart and tells the mother, 'He falls on the curved line that means 75 out of 100 healthy children his age weigh the same as or less than he does.' Which chart concept is the nurse explaining?", opts:[
+O("Percentile",true,"Correct. A percentile ranks a child's measurement against 100 children of the same age and sex; the 75th percentile means 75% of peers measure the same or less. Tracking a child along a consistent percentile channel matters more than any single point."),
+O("Maturation",false,"Maturation is the unfolding of genetically determined abilities over time. It does not describe a plotted position on a growth chart."),
+O("Catch-up growth",false,"Catch-up growth is faster-than-normal growth after illness or undernutrition slows a child down. This child is simply being plotted at a routine visit."),
+O("Proximodistal pattern",false,"Proximodistal pattern is the center-to-extremity direction of development. It is a pattern of control, not a growth-chart ranking.")],
+tp:"Growth charts rank a child against peers; a steady channel over time is reassuring, while crossing channels up or down needs follow-up.", kt:["percentile"]});
+
+BANK.push({cat:CA, type:"single", stem:"A toddler who was hospitalized for weeks with a serious illness lost ground on his growth curve. Over the next few months at home, he gains weight much faster than expected for his age until his curve climbs back toward the channel he was on before he got sick. Which process is occurring?", opts:[
+O("Maturation",false,"Maturation refers to skills and body changes emerging on a genetic timetable. It does not explain a period of unusually rapid weight gain after an illness."),
+O("Percentile shift from genetics",false,"A percentile is only a ranking on a chart; it is not itself a growth process, and a genetic channel would not explain rapid gain right after recovery."),
+O("Cephalocaudal pattern",false,"Cephalocaudal pattern is the head-to-tail order of development. It says nothing about the rate of weight gain after illness."),
+O("Catch-up growth",true,"Correct. Catch-up growth is the body's accelerated growth rate after a period of growth suppression from illness or malnutrition, bringing the child back toward the original growth channel.")],
+tp:"After illness or malnutrition slows growth, children often grow faster than normal until they return to their previous growth channel.", kt:["catch-up growth"]});
+
+BANK.push({cat:CA, type:"single", stem:"A clinic uses a standardized tool in which a trained examiner asks a 3-year-old to copy shapes, name pictures, jump, and answer simple questions, then scores the results against what most children that age can do, to flag children who may need a fuller developmental evaluation. Which tool is this?", opts:[
+O("Object permanence task",false,"Object permanence is a cognitive concept: knowing something still exists when out of sight, tested informally with hiding games. It is not a standardized screening instrument."),
+O("Denver II",true,"Correct. The Denver II is a standardized developmental screening test for children from birth to 6 years covering personal-social, fine motor-adaptive, language, and gross motor skills. It screens for possible delays; it does not diagnose them."),
+O("Growth percentile chart",false,"A growth chart tracks physical measurements such as weight and height. It does not test language, motor tasks, or social skills."),
+O("Vision screening chart",false,"A vision chart tests visual acuity only. The tool described samples behavior across several developmental domains.")],
+tp:"The Denver II screens development in four domains in young children; a failed screen means refer for full evaluation, not label the child delayed.", kt:["Denver II (developmental screening)"]});
+
+BANK.push({cat:CA, type:"single", stem:"An 8-month-old laughs and keeps reaching toward the spot where her father hid a toy under a blanket, pulling the blanket aside to get it. Two months ago she lost interest the moment a toy was covered. Which new understanding does her searching show?", opts:[
+O("Parallel play",false,"Parallel play is playing beside another child without interacting. No other child is involved in this hiding game."),
+O("Maturation of the pincer grasp",false,"A pincer grasp is a fine motor skill using thumb and forefinger. Reaching for the blanket is motor action, but the new behavior here is searching for something she cannot see, a cognitive change."),
+O("Object permanence",true,"Correct. Object permanence is the understanding that objects and people continue to exist when out of sight. Searching for a hidden toy, rather than acting as if it vanished, shows this concept has developed."),
+O("Separation anxiety",false,"Separation anxiety is distress when a familiar caregiver leaves. This infant is happily playing a hiding game, not protesting a departure.")],
+tp:"Searching for a hidden object shows the infant knows it still exists; this same understanding is why peekaboo delights older infants.", kt:["object permanence"]});
+
+BANK.push({cat:CA, type:"single", stem:"In the clinic waiting room, two 2-year-olds sit side by side, each pushing a toy truck and occasionally glancing at the other, but they never hand each other a truck, talk, or try to play a shared game. How should the nurse describe what the children are doing?", opts:[
+O("Cooperative play",false,"Cooperative play involves organized group play with shared goals and roles, typical of older school-age children. These toddlers have no shared goal."),
+O("Associative play",false,"Associative play, seen in preschoolers, involves interacting, sharing materials, and loosely following each other without formal organization. These children are not interacting at all."),
+O("Solitary play",false,"Solitary play is playing alone, apart from others, as infants typically do. These toddlers chose to sit beside each other and watch each other, which is more social than solitary play."),
+O("Parallel play",true,"Correct. Parallel play is the toddler pattern of playing alongside another child with similar toys but without interacting or cooperating. It is normal at this age, not a sign of poor social skills.")],
+tp:"Toddlers play beside, not with, each other; interaction and sharing come later in the preschool years.", kt:["parallel play"]});
+
+BANK.push({cat:CA, type:"single", stem:"A 14-month-old brought in for a dental concern has several upper front teeth with brownish decay along the gum line. His mother says he falls asleep every night with a bottle of milk and carries a bottle of juice during the day. What is the most likely explanation for the decay pattern?", opts:[
+O("Nursing caries",true,"Correct. Nursing caries, also called bottle-mouth caries, result from prolonged contact of teeth with milk, formula, or juice, especially when a child sleeps with a bottle so sugars pool around the upper front teeth. The bottle at bedtime should be stopped or filled only with water."),
+O("Fluorosis",false,"Fluorosis causes mottled, discolored enamel from too much fluoride during tooth development. It does not cause rapid decay concentrated on the upper front teeth."),
+O("Normal teething changes",false,"Teething can cause drooling and irritability, but it does not decay tooth enamel. Brown, crumbling front teeth are pathologic."),
+O("Calcium deficiency",false,"Dietary calcium deficiency does not produce this classic pattern of decay in a bottle-fed toddler; prolonged sugar contact with the teeth does.")],
+tp:"Falling asleep with a bottle lets sugars bathe the upper front teeth for hours; offer only water at bedtime and wean the bottle by about 12 to 15 months.", kt:["nursing caries (bottle-mouth caries)"]});
+
+BANK.push({cat:CA, type:"single", stem:"A 6-year-old who has taken a fluoride supplement for years while also drinking well water that is naturally high in fluoride has permanent teeth coming in with chalky white patches and brown mottling of the enamel, but no cavities or pain. What condition do these findings suggest?", opts:[
+O("Nursing caries",false,"Nursing caries are actual decay from prolonged bottle feeding with sugary liquids, usually in toddlers. This child's enamel is discolored and mottled but not decayed."),
+O("Fluorosis",true,"Correct. Fluorosis is mottling and discoloration of enamel caused by excessive fluoride intake while teeth are developing. It is cosmetic in mild cases and is why fluoride supplements must be matched to the fluoride content of the local water supply."),
+O("Enamel erosion from reflux",false,"Reflux erosion thins enamel, often on the inner surfaces of teeth, and does not produce the symmetric white-and-brown mottling described here."),
+O("Tetracycline staining",false,"Tetracycline given during tooth development causes gray-yellow banding, not chalky white patches and brown mottling, and no such drug history is given.")],
+tp:"Too much fluoride during enamel formation mottles the teeth; check the water supply before prescribing fluoride supplements.", kt:["fluorosis"]});
+
+BANK.push({cat:CA, type:"multi", stem:"A healthy term infant is seen over her first year. Which findings best reflect skills and body changes emerging on an inborn timetable, largely independent of practice or teaching? Select all that apply.", opts:[
+O("She walks alone at 12 months after weeks of being coached to walk by her parents",false,"Walking coached and practiced by parents is learned behavior shaped by experience. The timetable concept being tested refers to abilities that unfold on a genetic schedule rather than through deliberate teaching."),
+O("Her first tooth erupts at 6 months, in the usual sequence seen in most infants",true,"Correct for maturation: tooth eruption follows a genetically programmed sequence and timing that teaching cannot change, a classic example of an inborn developmental timetable."),
+O("She learns to say a word in a second language because her grandmother speaks it daily",false,"Language learned from daily exposure is environmental learning, not an inborn timetable process."),
+O("Her head circumference grows rapidly in the first months as her brain grows on its programmed schedule",true,"Correct for maturation: early brain and head growth proceed on a genetically directed schedule, independent of practice."),
+O("Puberty-related hormones are already scheduled to trigger body changes years later, at a genetically set age range",true,"Correct for maturation: the timing of puberty is strongly genetically programmed, another example of development unfolding on an internal timetable.")],
+tp:"Maturation is development directed from within on a genetic timetable; learning, by contrast, depends on experience and practice.", kt:["maturation"]});
+
+/* ================= Ch 16 ================= */
+BANK.push({cat:CB, type:"single", stem:"A 7-month-old who happily went to anyone last month now cries and clings to her mother when a friendly neighbor she does not know reaches out to hold her. She calms as soon as she is back in her mother's arms. What is this new behavior?", opts:[
+O("Separation anxiety",false,"Separation anxiety is distress at being parted from a familiar caregiver. Here the mother is present; the distress is triggered by an unfamiliar person approaching."),
+O("Stranger anxiety",true,"Correct. Stranger anxiety is the wariness and distress an infant shows toward unfamiliar people, typically appearing around 6 to 8 months. It signals healthy attachment and recognition of familiar faces."),
+O("Colic",false,"Colic is prolonged, inconsolable crying in an otherwise healthy young infant, usually in the evening. This crying has a clear trigger and stops when the stranger backs off."),
+O("Regression",false,"Regression is returning to earlier behavior under stress, seen more in toddlers and preschoolers. This infant is showing a new, age-expected behavior, not losing a skill.")],
+tp:"Wariness of unfamiliar people at about 6 to 8 months is normal and reflects attachment; warn parents it is a healthy sign, not spoiling.", kt:["stranger anxiety"]});
+
+BANK.push({cat:CB, type:"single", stem:"An 11-month-old screams every time his mother sets him down and walks toward the door at child care, and he crawls after her crying, though he settles with the teacher after several minutes. His grandmother calls it bad behavior. Which concept should the nurse explain instead?", opts:[
+O("Stranger anxiety",false,"Stranger anxiety is distress caused by unfamiliar people. This child's distress is caused by his mother leaving, even though the teacher is familiar."),
+O("Temper tantrum",false,"A temper tantrum is a toddler's frustrated outburst, often with kicking and screaming on the floor. This infant's crying is protest at a departure, not a frustration outburst."),
+O("Negativism",false,"Negativism is the toddler's habitual 'no' as he asserts independence. An 11-month-old protesting a parent's exit is not asserting independence."),
+O("Separation anxiety",true,"Correct. Separation anxiety is the distress an infant or young child shows when separated from the primary caregiver, peaking in late infancy and toddlerhood. Brief protest at drop-off, followed by settling, is a normal expression of attachment.")],
+tp:"Protest when a trusted caregiver leaves is a normal attachment behavior in late infancy; a predictable goodbye routine and prompt return help.", kt:["separation anxiety"]});
+
+BANK.push({cat:CB, type:"single", stem:"During a newborn exam, the nurse palpates a diamond-shaped soft spot on the top front of the skull where the bones have not yet joined, and a smaller triangular one at the back of the head. The mother asks when these spots close. Which response about these structures is correct?", opts:[
+O("Both close within the first 2 months of life",false,"Only the smaller posterior one closes that early, at about 2 to 3 months. The larger anterior one stays open much longer, so 'both' makes this wrong."),
+O("The back one closes at about 18 months and the front one at 2 months",false,"This reverses the true timing. The posterior structure closes first; the anterior one is the one that remains open into the second year."),
+O("Fontanels: the posterior closes by about 2 to 3 months and the anterior by about 12 to 18 months",true,"Correct. Fontanels are the soft spots where skull bones have not yet fused. The posterior fontanel closes by about 2 to 3 months, and the anterior fontanel closes by about 12 to 18 months; a bulging or sunken anterior fontanel can signal pressure or hydration problems."),
+O("They remain open until the child starts school",false,"Both fontanels close in infancy or early toddlerhood to allow skull growth while the brain grows; neither normally stays open until school age.")],
+tp:"Posterior soft spot closes at about 2 to 3 months; anterior at about 12 to 18 months. Bulging suggests raised pressure, sunken suggests dehydration.", kt:["fontanel (anterior/posterior)"]});
+
+BANK.push({cat:CB, type:"single", stem:"When the nurse gently strokes a hungry newborn's cheek, the baby turns her head toward that side and opens her mouth as if searching for a nipple. Which response is the nurse observing?", opts:[
+O("Moro reflex",false,"The Moro reflex is a startle response to a loud noise or sudden position change, with the arms flinging out and then coming back in. A cheek stroke does not trigger it."),
+O("Rooting reflex",true,"Correct. The rooting reflex is triggered by stroking the cheek or corner of the mouth; the newborn turns toward the stimulus and opens the mouth, helping her find the nipple for feeding. It fades by about 3 to 4 months."),
+O("Babinski reflex",false,"The Babinski reflex is elicited by stroking the sole of the foot, causing the toes to fan out. The stimulus here was to the cheek."),
+O("Palmar grasp reflex",false,"The palmar grasp reflex occurs when an object is placed in the palm and the fingers curl around it. Nothing was placed in this baby's hand.")],
+tp:"Stroke the cheek and a young infant turns and opens the mouth to find food; this feeding reflex disappears by about 3 to 4 months.", kt:["rooting reflex"]});
+
+BANK.push({cat:CB, type:"single", stem:"A loud door slam startles a 6-week-old. She throws both arms out to the sides with fingers spread, then brings them back in toward her body in an embracing motion and begins to cry. Which response has the nurse witnessed?", opts:[
+O("Rooting reflex",false,"Rooting is turning the head and opening the mouth when the cheek is stroked. The trigger here was a loud noise, and the response was in the arms, not the head."),
+O("Babinski reflex",false,"Babinski is fanning of the toes when the sole of the foot is stroked. The foot was not stimulated in this scenario."),
+O("Tonic neck reflex",false,"The tonic neck reflex is the fencing posture, with arm and leg extended on the side the head is turned toward. It is not a startle response to noise."),
+O("Moro reflex",true,"Correct. The Moro reflex is the startle response to a loud noise or sudden loss of support: the arms abduct and extend, then adduct in an embrace, often with crying. It disappears by about 3 to 6 months, and absence or asymmetry can signal neurologic or injury problems.")],
+tp:"A startle that throws the arms out and then pulls them back in is the Moro; it should be symmetric and gone by about 6 months.", kt:["Moro reflex"]});
+
+BANK.push({cat:CB, type:"single", stem:"The nurse strokes the outer sole of a 3-month-old's foot from heel to toes, and the baby's big toe bends back while the other toes fan outward. The mother worries something is wrong with the foot. Which explanation is correct?", opts:[
+O("Babinski reflex, a normal finding in infants",true,"Correct. The Babinski reflex, fanning of the toes with dorsiflexion of the great toe when the sole is stroked, is normal in infants because the nervous system is immature. It disappears by about 12 months; the same response in an older child or adult suggests an upper motor neuron problem."),
+O("Plantar grasp reflex, a normal finding in infants",false,"The plantar grasp reflex is curling of the toes around an object pressed into the sole, the opposite movement from the fanning described here."),
+O("Moro reflex, a normal finding in infants",false,"The Moro reflex involves the arms in response to a startle, not toe movements from stroking the foot."),
+O("A sign of a foot deformity needing casting",false,"Toe fanning on sole stimulation in a young infant is an expected primitive reflex, not a structural deformity.")],
+tp:"Toes that fan when the sole is stroked are normal in babies under about 12 months; in adults that same sign points to brain or cord damage.", kt:["Babinski reflex"]});
+
+BANK.push({cat:CB, type:"order", stem:"An infant's hand skills develop in a predictable sequence during the first year. Place the following grasp milestones in the order they normally appear, from earliest to latest.", items:[
+{t:"Reflexively curls the fingers around anything placed in the palm", r:"Earliest: the palmar grasp reflex is present at birth and is involuntary."},
+{t:"Rakes at a small object with a sweeping motion of the whole hand", r:"Second: by about 5 to 6 months the infant rakes objects toward herself before she can grasp them deliberately."},
+{t:"Holds an object in the palm, pressing it with all the fingers together", r:"Third: the palmar grasp, around 6 to 7 months, lets her hold objects against the palm but without thumb use."},
+{t:"Picks up a small object using the thumb against the side of the index finger", r:"Fourth: an early, crude thumb-finger grasp appears around 8 to 9 months, a step toward precision."},
+{t:"Picks up a raisin neatly between the tips of the thumb and forefinger", r:"Latest: the neat pincer grasp, using thumb and forefinger tips, matures at about 10 to 12 months and shows advanced fine motor control."}],
+tp:"Grasping progresses from reflex, to raking, to whole-palm holding, to a neat thumb-and-forefinger pick-up by the end of the first year.", kt:["pincer grasp"]});
+
+BANK.push({cat:CB, type:"single", stem:"A 5-month-old in the waiting room happily shakes a rattle and chews on a teething ring, paying no attention at all to the baby in the next seat who has the same toys. The nurse charts that this play behavior is expected for the age. Which type of play is it?", opts:[
+O("Parallel play",false,"Parallel play means playing beside another child while aware of that child, typical of toddlers. This infant is unaware of and uninterested in the other baby."),
+O("Associative play",false,"Associative play involves children interacting and sharing materials, a preschool pattern. A 5-month-old does not interact in play with peers."),
+O("Solitary play",true,"Correct. Solitary play is playing alone, independent of others nearby, and it is the characteristic play of infancy. The infant entertains herself with the rattle and ring and ignores the other child entirely."),
+O("Cooperative play",false,"Cooperative play is organized group play with rules and roles, seen in school-age children. It is far beyond a 5-month-old's abilities.")],
+tp:"Infants entertain themselves alone; playing beside peers comes in toddlerhood, and playing with peers comes later still.", kt:["solitary play"]});
+
+BANK.push({cat:CB, type:"single", stem:"At a 4-month visit, the nurse teaches the parents that in a few months their baby will put everything in her mouth, roll off surfaces, and should never be left alone in the tub, and she explains which foods and toys will be safe when solids start. What is this forward-looking teaching called?", opts:[
+O("Developmental screening",false,"Developmental screening, such as the Denver II, tests what a child can do now to detect possible delay. This nurse is teaching about future hazards, not testing the child."),
+O("Anticipatory guidance",true,"Correct. Anticipatory guidance is teaching parents ahead of time what to expect in the next stage of development, including upcoming safety risks and care needs, so they can prepare before problems occur. It is a core part of every well-child visit."),
+O("Health maintenance scheduling",false,"Scheduling the next immunization visit is an administrative task. The teaching about future mouthing, rolling, and water safety is guidance, not scheduling."),
+O("Regression counseling",false,"Regression is a child's return to earlier behavior under stress. Nothing in this visit involves a child losing previously gained skills.")],
+tp:"Teach parents about the next stage's risks before the child reaches it; prevention works because the warning came early.", kt:["anticipatory guidance"]});
+
+BANK.push({cat:CB, type:"multi", stem:"A 6-week-old, well-fed and otherwise healthy infant has daily episodes that worry her parents. Which findings fit the pattern the nurse suspects? Select all that apply.", opts:[
+O("Loud, intense crying for about 3 hours, mostly in the late afternoon and evening",true,"Correct for colic: the classic pattern is paroxysms of intense crying lasting 3 or more hours a day, often at the same time of day, usually evening, in an otherwise thriving infant."),
+O("A fever of 101.8 F (38.8 C) during the crying episodes",false,"Fever is not part of colic. A febrile 6-week-old needs prompt evaluation for infection; colic is a diagnosis made only when the infant is otherwise well."),
+O("Drawing the knees up to the abdomen and passing gas during episodes",true,"Correct for colic: infants often pull their legs up, clench their fists, and pass flatus, appearing to have abdominal pain during the episodes."),
+O("Episodes occurring on most days of the week for the past 3 weeks, with normal growth between them",true,"Correct for colic: the rule-of-threes pattern is crying more than 3 hours a day, more than 3 days a week, for more than 3 weeks, in a baby who feeds and grows normally between episodes."),
+O("Bloody stools and a swollen abdomen during episodes",false,"Bloody stools and abdominal swelling are red flags for conditions such as intussusception or allergy, not colic, and require evaluation."),
+O("The infant is inconsolable even when held, rocked, and offered a feeding",true,"Correct for colic: the hallmark that distresses parents most is that the crying resists the usual comforting measures, yet the infant is fine between episodes.")],
+tp:"Think of the rule of threes in a thriving, afebrile infant; any fever, poor feeding, or blood in the stool means look for another cause.", kt:["colic"]});
+
+/* ================= Ch 17 ================= */
+BANK.push({cat:CC, type:"single", stem:"A 2-year-old insists on feeding himself even though half the food lands on the floor, pushes his mother's hands away, and cries 'Me do it!' when she tries to help him with his shoes. His mother asks if he is becoming spoiled. Which developmental drive should the nurse explain?", opts:[
+O("Initiative",false,"Initiative is the preschooler's drive to plan and carry out activities and is Erikson's task for ages 3 to 6. This child is 2, and the struggle is about doing things himself, not planning activities."),
+O("Industry",false,"Industry is the school-age child's drive to master skills and produce work. A 2-year-old's insistence on self-feeding is an earlier task."),
+O("Autonomy",true,"Correct. Autonomy is the toddler's developmental task in Erikson's theory: asserting independence and self-control, shown by insisting on feeding, dressing, and doing tasks alone. Supporting safe choices helps the child gain autonomy rather than shame and doubt."),
+O("Egocentrism",false,"Egocentrism is the toddler's inability to see another person's viewpoint. It explains not sharing, but the drive to do things independently described here is autonomy.")],
+tp:"Toddlers need chances to do things themselves; overprotection or ridicule of messy attempts can produce shame and doubt instead of independence.", kt:["autonomy"]});
+
+BANK.push({cat:CC, type:"single", stem:"A mother reports that her 22-month-old answers 'No!' to nearly everything, including offers of his favorite snack, even while reaching out to take it. She wonders if he is deliberately defying her. Which explanation fits this behavior?", opts:[
+O("Temper tantrum disorder",false,"A temper tantrum is an outburst of frustration with crying or kicking. A reflexive 'no' to every request, even while accepting the item, is a different, verbal behavior."),
+O("Negativism",true,"Correct. Negativism is the toddler's characteristic tendency to respond with 'no' to requests as a way of asserting independence and control. It is a normal part of developing autonomy, not deliberate defiance, and offering simple choices reduces it."),
+O("Regression",false,"Regression is returning to earlier behaviors, such as thumb sucking after a new sibling arrives. Saying 'no' while reaching for a snack is not a loss of a gained skill."),
+O("Magical thinking",false,"Magical thinking is the preschool belief that thoughts cause events. It does not explain a toddler's automatic negative responses.")],
+tp:"The constant 'no' is independence practice, not defiance; limit questions that can be answered 'no' and offer two acceptable choices instead.", kt:["negativism"]});
+
+BANK.push({cat:CC, type:"single", stem:"A hospitalized 2-year-old becomes extremely upset because his bedtime story was read before his bath instead of after it, and he cannot settle until the nurse repeats the steps in his usual home order: bath, pajamas, story, song. Which toddler characteristic is this?", opts:[
+O("Egocentrism",false,"Egocentrism is seeing the world only from one's own viewpoint. It would explain difficulty sharing, not distress when a routine changes order."),
+O("Food jag",false,"A food jag is eating only one food for days. No eating behavior is described here."),
+O("Separation anxiety",false,"Separation anxiety is distress when a caregiver leaves. This child's distress is about the changed order of his routine, with the nurse present."),
+O("Ritualism",true,"Correct. Ritualism is the toddler's rigid insistence on sameness: the same routines, order, and objects provide security and control. Maintaining the child's home rituals in the hospital reduces anxiety.")],
+tp:"Keeping the same sequence for meals, baths, and bedtime makes toddlers feel safe; in the hospital, follow the home routine as closely as possible.", kt:["ritualism"]});
+
+BANK.push({cat:CC, type:"single", stem:"A 2-and-a-half-year-old grabs a toy from another child, announcing 'Mine!' and seems genuinely unable to understand why the other child cries, saying 'He can play with his own truck' while pointing to the truck he just took. Which way of thinking explains this?", opts:[
+O("Egocentrism",true,"Correct. Egocentrism is the young child's inability to perceive a situation from anyone else's point of view. The toddler assumes others see, feel, and want exactly what he does, which is why sharing is so difficult at this age."),
+O("Negativism",false,"Negativism is answering 'no' to assert independence. This child is not refusing a request; he cannot grasp the other child's feelings."),
+O("Animism",false,"Animism is attributing lifelike feelings to inanimate objects, a preschool pattern. The toddler here is failing to take a real child's perspective."),
+O("Regression",false,"Regression is slipping back to earlier behavior under stress. Taking a toy and declaring it 'mine' is typical toddler behavior, not a stress-related loss of skill.")],
+tp:"Toddlers are not being selfish on purpose; they literally cannot yet see an event from another person's side, so sharing must be taught gradually.", kt:["egocentrism"]});
+
+BANK.push({cat:CC, type:"single", stem:"At a playgroup, two toddlers sit next to each other at a sand table. Each scoops and pours sand with his own cup, watches the other briefly, and imitates pouring, but they do not talk, share cups, or build anything together. Which play pattern is this?", opts:[
+O("Solitary play",false,"Solitary play is playing alone and ignoring nearby children, as infants do. These toddlers are aware of each other and even imitate each other."),
+O("Parallel play",true,"Correct. Parallel play is playing alongside another child with similar materials, aware of the other but not interacting or cooperating. It is the characteristic play of toddlerhood."),
+O("Associative play",false,"Associative play, a preschool pattern, involves real interaction, conversation, and sharing materials without a common goal. These toddlers are not interacting."),
+O("Cooperative play",false,"Cooperative play requires organized group activity with shared goals and roles, seen in school-age children. No joint project exists here.")],
+tp:"Toddlers play next to each other with similar toys but no true interaction; this is expected and precedes interactive play.", kt:["parallel play"]});
+
+BANK.push({cat:CC, type:"multi", stem:"In a grocery store, a 2-year-old who was refused a candy bar throws himself on the floor, kicking, screaming, and holding his breath until his face turns red. Which nursing guidance for handling this episode is appropriate? Select all that apply.", opts:[
+O("Give him the candy bar quickly so the scene ends and other shoppers are not disturbed",false,"Giving in teaches the child that this behavior works and makes future episodes more likely. A temper tantrum should never be rewarded with the desired item."),
+O("Stay nearby, make sure he cannot hurt himself, and avoid giving the behavior attention",true,"Correct for a temper tantrum: the priorities are safety and not reinforcing the outburst. Staying calm and nearby while withholding attention lets the episode burn itself out."),
+O("Tell the parents this behavior is expected when a toddler's frustration overwhelms limited language skills",true,"Correct for a temper tantrum: toddlers have few words for frustration, so outbursts are common at this age. Reassuring parents of this helps them respond calmly."),
+O("Warn the parents that breath-holding during the episode always indicates a seizure disorder",false,"Brief breath-holding during a tantrum is common and usually harmless; the child resumes breathing automatically. It does not by itself indicate seizures."),
+O("Suggest the parents discuss the episode and punish the child as soon as they get home",false,"Delayed punishment is meaningless to a toddler, who cannot connect it to the earlier event. Discipline at this age must be immediate, brief, and calm.")],
+tp:"During a tantrum: protect from injury, stay calm, give no reward and little attention; toddlers outburst because frustration exceeds their words.", kt:["temper tantrum"]});
+
+BANK.push({cat:CC, type:"single", stem:"A mother asks when she should start teaching her 26-month-old to use the toilet. The nurse notes the child stays dry for 2 to 3 hours at a time, walks to the bathroom, pulls her pants down, tells her mother when she has wet, and wants to copy her older sister. Which assessment should guide the nurse's answer?", opts:[
+O("The child should have started at 18 months regardless of signs",false,"Starting before a child is physically and emotionally ready usually prolongs the process and creates power struggles. Chronologic age alone is not the guide."),
+O("Training should wait until the child can read simple instructions",false,"Reading is a school-age skill and has nothing to do with readiness to use the toilet."),
+O("Signs of readiness, including voluntary control of the sphincter muscles",true,"Correct. Toilet training should begin when readiness signs are present: staying dry for a couple of hours shows the sphincter control needed to hold urine, and interest, communication, and motor skills show emotional and physical readiness. This child shows those signs."),
+O("Training should begin only after the child stops having temper tantrums",false,"Tantrums are normal throughout toddlerhood and do not need to resolve before training; readiness signs are the deciding factor.")],
+tp:"Dry for 2 hours, awareness of wetting, ability to pull clothes down, and interest in copying others signal it is time; starting earlier usually backfires.", kt:["toilet training readiness / sphincter control"]});
+
+BANK.push({cat:CC, type:"single", stem:"A 3-year-old who has been fully toilet trained for months starts wetting her pants and demanding a bottle again two weeks after her baby brother comes home from the hospital. She is otherwise healthy and a urine test is normal. Which behavior is this?", opts:[
+O("Negativism",false,"Negativism is the automatic 'no' of toddlerhood. This child is not refusing requests; she has returned to babyish behaviors after a stressful family change."),
+O("A food jag",false,"A food jag is eating only one preferred food for a period of days. No eating pattern is described."),
+O("Ritualism",false,"Ritualism is insistence on sameness of routine. This child's change is a backward step in achieved skills, not rigidity about routines."),
+O("Regression",true,"Correct. Regression is the return to an earlier, more comfortable level of behavior in response to stress, such as a new sibling, hospitalization, or family change. It is temporary and best handled with patience and extra attention rather than punishment.")],
+tp:"Stress often sends a young child back to baby behaviors for a while; meet the need for attention and the newer skills return.", kt:["regression"]});
+
+BANK.push({cat:CC, type:"single", stem:"A hospitalized 2-year-old refuses to sleep unless his worn, one-eyed stuffed dog is tucked under his arm, and he calms noticeably when his mother brings it from home. The staff should recognize the stuffed dog as which of the following?", opts:[
+O("An imaginary companion",false,"An imaginary companion is an invented friend, typical of preschoolers, who exists only in the child's mind. This comfort item is a real, physical object."),
+O("A transitional object",true,"Correct. A transitional object is a treasured item, such as a blanket or stuffed animal, that represents the security of home and caregivers and comforts the child during separations and stressful experiences like hospitalization."),
+O("A ritual object used in ritualism",false,"Ritualism is insistence on the same routines and order of events. This item provides comfort and security itself; it is not about the sequence of a routine."),
+O("A sign of a food jag",false,"A food jag concerns eating one food exclusively. A stuffed animal has nothing to do with eating behavior.")],
+tp:"A beloved blanket or stuffed animal carries the security of home into strange settings; never withhold it as punishment and keep it close during procedures.", kt:["transitional object"]});
+
+BANK.push({cat:CC, type:"multi", stem:"A mother is worried because her 30-month-old's eating pattern has changed over the past two weeks. Which findings fit the pattern the nurse suspects? Select all that apply.", opts:[
+O("She demands macaroni and cheese at every meal and refuses almost everything else",true,"Correct for a food jag: the toddler fixes on one favorite food and eats it repeatedly, meal after meal, to the exclusion of other foods."),
+O("She has lost 10% of her body weight and looks pale and tired",false,"Significant weight loss and pallor are not part of a food jag and suggest illness or true nutritional deficiency that needs evaluation."),
+O("Last month she went through the same phase with grilled cheese sandwiches, then moved on",true,"Correct for a food jag: these one-food phases are temporary and rotate; the favored food changes over time and overall growth stays normal."),
+O("She is growing steadily along her usual curve and is active and playful",true,"Correct for a food jag: despite the narrow menu, the child remains well nourished overall because the phase is brief; parents should keep offering other foods without forcing them."),
+O("She vomits after every meal and has watery diarrhea",false,"Vomiting and diarrhea point to gastrointestinal illness or intolerance, not a normal toddler eating phase.")],
+tp:"Eating only one food for days, then switching favorites, is a normal toddler phase; keep offering variety calmly and watch the growth curve, not each meal.", kt:["food jag"]});
+
+/* ================= Ch 18 ================= */
+BANK.push({cat:CD, type:"single", stem:"A 4-year-old proudly plans a lemonade stand, recruits a friend to help, and announces, 'I am going to make the best lemonade on the street.' He eagerly starts tasks and asks endless questions about how things work. Which developmental task is he showing?", opts:[
+O("Autonomy",false,"Autonomy is the toddler's task of asserting independence in basic self-care. This preschooler's eagerness to plan and launch projects goes beyond self-care independence."),
+O("Initiative",true,"Correct. Initiative is Erikson's task for the preschool years: the child eagerly plans, initiates, and carries out activities and takes pride in accomplishments. Supporting this without ridicule builds purpose; excessive criticism produces guilt."),
+O("Industry",false,"Industry is the school-age task of mastering skills and completing real work. A 4-year-old's play-based projects reflect the earlier task of initiative."),
+O("Identity",false,"Identity is the adolescent task of forming a stable sense of self. It is far later than the preschool behavior described.")],
+tp:"Preschoolers thrive on launching their own projects; guide and praise the effort so enthusiasm does not turn into guilt about overstepping.", kt:["initiative"]});
+
+BANK.push({cat:CD, type:"single", stem:"A 4-year-old whose grandfather died last week tells the nurse, 'Grandpa died because I was mad at him and wished he would go away. It is my fault.' Which way of thinking produced this conclusion?", opts:[
+O("Centration",false,"Centration is focusing on only one aspect of a situation. It does not explain a child believing her own angry wish caused a death."),
+O("Irreversibility",false,"Irreversibility is the inability to mentally undo an action. The child's guilt comes from believing thoughts cause events, not from failing to reverse a process."),
+O("Animism",false,"Animism is giving lifelike qualities to objects. The grandfather is a person, and the issue is the child crediting her wish with causing his death."),
+O("Magical thinking",true,"Correct. Magical thinking is the preschooler's belief that thoughts, wishes, and words can cause events to happen. Children this age often blame themselves for illness, divorce, or death, and they need clear reassurance that their thoughts did not cause it.")],
+tp:"Preschoolers believe their wishes make things happen, so after any family loss or illness, tell the child directly: it was not your fault and your thoughts did not cause it.", kt:["magical thinking"]});
+
+BANK.push({cat:CD, type:"single", stem:"A 5-year-old scolds the sidewalk for making her fall, says her teddy bear is sad because it was left alone, and insists the moon is following her home because it likes her. Which concept explains all three statements?", opts:[
+O("Magical thinking",false,"Magical thinking is believing one's own thoughts or wishes cause events. These statements instead give human feelings and intentions to objects, which is a different concept."),
+O("Transductive reasoning",false,"Transductive reasoning is linking two events that occur together into a cause-and-effect conclusion. The child here is attributing life to nonliving things, not linking events."),
+O("Animism",true,"Correct. Animism is the preschooler's tendency to attribute lifelike qualities, feelings, and intentions to inanimate objects: the sidewalk is blamed, the bear feels sad, and the moon follows on purpose. It explains why a child may worry that a doll feels pain during a procedure."),
+O("Egocentrism",false,"Egocentrism is inability to take another's viewpoint. These statements are about objects having feelings, not about viewpoints.")],
+tp:"Young children treat objects as alive and feeling, so explain procedures for dolls too and avoid phrases that imply objects are angry or punishing.", kt:["animism"]});
+
+BANK.push({cat:CD, type:"single", stem:"A 4-year-old is shown two identical glasses of juice. The juice from one is poured into a taller, narrower glass. He insists the tall glass now has more juice 'because it is higher,' even though he watched the pouring and nothing was added or removed. Which feature of his thinking is this?", opts:[
+O("Centration",true,"Correct. Centration is focusing on one single aspect of an object or situation while ignoring all others. The child centers only on the height of the liquid and ignores the width of the glass and the fact that the amount never changed."),
+O("Conservation",false,"Conservation is the understanding that quantity stays the same despite a change in shape or arrangement; it develops in the school-age years. This child has failed to show it, and the feature he displays is centration."),
+O("Classification",false,"Classification is grouping objects by shared characteristics, a concrete-operations skill of school-age children. No grouping is happening here."),
+O("Transductive reasoning",false,"Transductive reasoning draws a causal link between two simultaneous events. The error here is attention fixed on one feature, height, not a false causal link.")],
+tp:"Preschoolers judge by the one feature that stands out most; they cannot yet weigh height against width at the same time.", kt:["centration"]});
+
+BANK.push({cat:CD, type:"single", stem:"A 5-year-old sets an extra plate at lunch for 'Captain Blue,' a friend no one else can see, talks to him during the day, and blames him when a lamp gets knocked over. Her parents ask if this means something is wrong with her. What should the nurse explain?", opts:[
+O("This is animism and should be discouraged firmly",false,"Animism is attributing life to objects. This invented person is not an object, and firm discouragement is not the right response to a normal preschool behavior."),
+O("An imaginary companion is a normal, often creative part of preschool development",true,"Correct. An imaginary companion is an invented friend common in preschool children; it reflects creativity and developing social understanding and is not a sign of disturbance. Parents can accept the friend matter-of-factly without insisting the child admit the friend is pretend."),
+O("This indicates the child is lonely and socially delayed",false,"Imaginary friends occur in socially normal, often outgoing children and are not evidence of delay or loneliness."),
+O("The child is showing magical thinking that needs correction",false,"Magical thinking is believing thoughts cause real events. Having an invented playmate is a separate, normal phenomenon and does not require correction.")],
+tp:"Invented friends are common and healthy in preschoolers; worry only if imaginary companionship replaces all real interaction or persists with other concerning signs.", kt:["imaginary companion"]});
+
+BANK.push({cat:CD, type:"single", stem:"In a preschool classroom, four children play 'grocery store' together. They chat, hand each other play food and money, and drift in and out of the game, but there are no assigned roles, no rules, and no shared goal; each child does his own version of shopping. Which play pattern is this?", opts:[
+O("Parallel play",false,"Parallel play is toddlers playing side by side without interacting. These children are talking and exchanging materials, so they have moved beyond parallel play."),
+O("Cooperative play",false,"Cooperative play requires organized play with assigned roles, rules, and a group goal, typical of school-age children. This game has none of that structure."),
+O("Solitary play",false,"Solitary play is playing alone, as infants do. These children are clearly engaged with one another."),
+O("Associative play",true,"Correct. Associative play is the preschool pattern: children play together, interact, and share materials, but without formal organization, rules, or a common goal. It is a bridge between parallel play and true cooperative play.")],
+tp:"Preschoolers play together and share toys but make up the game as they go; assigned roles and rules arrive with school-age cooperative play.", kt:["associative play"]});
+
+BANK.push({cat:CD, type:"single", stem:"A 5-year-old who took a cookie after being told not to hides it, looks miserable when his mother finds out, and says, 'I am a bad boy.' He now sometimes stops himself from misbehaving even when no adult is watching. Which development explains this change?", opts:[
+O("Egocentrism fading",false,"Losing egocentrism means gaining perspective-taking. It does not by itself produce guilt or self-policing behavior."),
+O("Magical thinking",false,"Magical thinking is believing thoughts cause events. This child's guilt and self-restraint reflect an internalized sense of right and wrong, not belief in thought power."),
+O("Superego development (conscience)",true,"Correct. The superego, or conscience, develops during the preschool years as the child internalizes parents' rules and values. Its emergence produces guilt for wrongdoing and self-control even when no one is watching."),
+O("Initiative",false,"Initiative is the drive to plan and start activities. It explains eagerness to act, not the guilt and internal rule-following described here.")],
+tp:"Guilt over misbehavior in a preschooler signals a developing conscience; discipline should target the act, teaching that the behavior was bad, not that the child is bad.", kt:["superego/conscience"]});
+
+BANK.push({cat:CD, type:"single", stem:"A 4-year-old reasons, 'I have a runny nose, and my friend has a runny nose, so I must have caught it from sitting next to her at lunch today,' and also insists, 'It rained because I wore my rain boots.' Which reasoning pattern is she using?", opts:[
+O("Centration",false,"Centration is focusing on one feature of a situation. These statements instead draw cause-and-effect conclusions from events that simply happened together."),
+O("Transductive reasoning",true,"Correct. Transductive reasoning is the preschooler's pattern of reasoning from one particular event to another, concluding that two things that occur together must be causally related, or that unrelated specifics prove each other. It produces conclusions that sound logical to the child but are not."),
+O("Conservation",false,"Conservation is understanding that quantity remains the same when appearance changes. No quantities are being compared here."),
+O("Formal operations",false,"Formal operations is abstract, hypothetical reasoning of adolescence, the opposite of this young child's concrete, event-to-event leaps.")],
+tp:"Preschoolers connect events just because they happened at the same time; give simple, concrete explanations of real causes for illness and events.", kt:["transductive reasoning"]});
+
+BANK.push({cat:CD, type:"single", stem:"A 5-year-old watches the nurse flatten a ball of clay into a pancake. He insists there is now more clay 'because it is bigger across,' and when asked to show how to make it a ball again to prove it is the same, he says that cannot be done because 'you already smashed it.' Which feature of preschool thought does this show?", opts:[
+O("Animism",false,"Animism gives lifelike feelings to objects. The clay is not being treated as alive; the child is failing to mentally reverse a change."),
+O("Magical thinking",false,"Magical thinking attributes real effects to thoughts and wishes. No wish or thought is involved in this clay task."),
+O("Egocentrism",false,"Egocentrism is failure to take another's viewpoint. The difficulty here is reversing a transformation in his own mind."),
+O("Irreversibility",true,"Correct. Irreversibility is the preschooler's inability to mentally reverse the direction of a sequence or undo a change. Because he cannot reverse the flattening in his mind, he also cannot grasp that the amount of clay stayed the same.")],
+tp:"Young children cannot yet run a process backward in their minds, which is why they fail quantity tasks that school-age children find obvious.", kt:["irreversibility"]});
+
+BANK.push({cat:CD, type:"multi", stem:"A 4-year-old is scheduled for an IV start and a dressing change. Which statements and behaviors fit the concern the nurse most needs to address in this age group? Select all that apply.", opts:[
+O("He cries, 'Do not let my blood leak out,' when he sees the IV tubing",true,"Correct for body image and fear of mutilation: preschoolers have a fragile sense of body integrity and fear that their insides, including blood, will leak out through any opening in the skin."),
+O("He asks whether the needle will make a hole that stays in him forever",true,"Correct for body image and fear of mutilation: children this age view skin as a container and fear permanent holes or damage from injections, cuts, and procedures."),
+O("He is mainly worried that the procedure will keep him from finishing his science project",false,"Concern about competence and completing projects reflects school-age industry, not the preschooler's dominant fear about body damage."),
+O("Covering his small scrapes with adhesive bandages comforts him greatly, even for tiny injuries",true,"Correct for body image and fear of mutilation: bandages reassure preschoolers that their insides are safely held in, which is why they request them for even trivial injuries."),
+O("He calmly reasons through the steps of the procedure and weighs the risks like an adult",false,"Abstract, adult-like reasoning is formal operations, an adolescent ability. A 4-year-old thinks concretely and fears bodily harm.")],
+tp:"Preschoolers fear that procedures will damage their bodies or let their insides leak out; bandages, honest simple explanations, and medical play help.", kt:["body image / fear of mutilation"]});
+
+/* ================= Ch 19 ================= */
+BANK.push({cat:CE, type:"single", stem:"A 9-year-old spends weeks building a model bridge for the school fair, practices his soccer skills daily to make the team, and beams when his teacher displays his report with the top projects. He compares his work with classmates' and wants to be 'the best builder in class.' Which developmental task is this?", opts:[
+O("Initiative",false,"Initiative is the preschooler's drive to launch activities and ideas. This child's sustained effort to master real skills and earn recognition for competent work is a later task."),
+O("Autonomy",false,"Autonomy is the toddler's drive for independence in self-care. Practicing skills and competing on quality of work is not toddler independence."),
+O("Industry",true,"Correct. Industry is Erikson's task for the school-age years: the child takes pride in mastering skills, completing projects, and producing work that earns recognition. Failure or ridicule at this stage risks a sense of inferiority."),
+O("Identity",false,"Identity is the adolescent task of forming a stable sense of self and values. A 9-year-old focused on competence and praise for his work is showing industry.")],
+tp:"School-age children measure themselves by what they can make and master; give real tasks, honest praise, and chances to succeed to build industry over inferiority.", kt:["industry"]});
+
+BANK.push({cat:CE, type:"single", stem:"A 7-year-old watches her brother pour the same amount of water from a short, wide glass into a tall, thin one and says, 'It is still the same water. It only looks like more because the glass is skinnier.' Her 4-year-old cousin insists there is more now. Which concept has the older child gained?", opts:[
+O("Centration",false,"Centration is the preschool error of focusing on one feature, which the cousin is showing. The older child is doing the opposite: considering the whole situation."),
+O("Conservation",true,"Correct. Conservation is the understanding that the quantity of a substance stays the same even when its shape or container changes, as long as nothing is added or removed. It is a hallmark of concrete operations in the school-age child."),
+O("Animism",false,"Animism is attributing life to objects, a preschool pattern. Judging amounts of water involves no lifelike attributions."),
+O("Magical thinking",false,"Magical thinking is believing thoughts cause events. This is a logical judgment about quantity, not a belief about wishes.")],
+tp:"Once children grasp that amount stays the same through a change in appearance, they have entered concrete operational thought.", kt:["conservation"]});
+
+BANK.push({cat:CE, type:"single", stem:"An 8-year-old sorts her rock collection first by color, then re-sorts the same rocks by size, and then by whether they are smooth or rough, explaining each system to her father. She can also say which group a new rock belongs in and why. Which ability is she demonstrating?", opts:[
+O("Seriation",false,"Seriation is arranging objects in order along a single dimension, such as by length. This child is grouping objects into categories by shared traits, not ordering them in a series."),
+O("Centration",false,"Centration is the preschool limitation of focusing on one feature and being unable to shift. This child flexibly uses several features, the opposite of centration."),
+O("Transductive reasoning",false,"Transductive reasoning links unrelated events as cause and effect, a preschool pattern. Sorting rocks by their actual shared characteristics is logical grouping."),
+O("Classification",true,"Correct. Classification is the concrete-operational ability to group objects according to shared characteristics and to understand that an object can belong to a category and subcategory at once. Sorting and re-sorting a collection by different traits shows this skill.")],
+tp:"School-age children can group by several traits at once and understand categories within categories, which is why collections and sorting games fascinate them.", kt:["classification"]});
+
+BANK.push({cat:CE, type:"order", stem:"A teacher asks a child to arrange a set of sticks in a row by length. Place the sticks in the order the child would produce, from first position to last, if the task is done correctly.", items:[
+{t:"The 2-inch stick", r:"First position: seriation begins with the shortest item when ordering from shortest to longest."},
+{t:"The 4-inch stick", r:"Second position: each next stick is slightly longer than the one before it."},
+{t:"The 6-inch stick", r:"Third position: the middle stick continues the steady increase in length."},
+{t:"The 8-inch stick", r:"Fourth position: seriation requires holding the whole sequence in mind, not just comparing pairs."},
+{t:"The 10-inch stick", r:"Last position: the longest stick completes the ordered series. The ability to arrange items in a graded series like this is seriation, a concrete-operational skill."}],
+tp:"Ordering objects along one dimension, shortest to longest or lightest to heaviest, shows the child can build a whole graded series mentally.", kt:["seriation"]});
+
+BANK.push({cat:CE, type:"single", stem:"A 10-year-old can explain why a seesaw balances, work backward through a math problem to check his answer, and sort out a disagreement by considering what actually happened, but he struggles when asked to debate a purely hypothetical 'what if there were no gravity' question with no objects to handle. Which stage of thought is he in?", opts:[
+O("Concrete operations",true,"Correct. Concrete operations, Piaget's stage for ages about 7 to 11, brings logical thinking about real, tangible situations: the child can reverse operations, classify, and reason about actual events, but still needs concrete examples and cannot yet reason purely abstractly or hypothetically."),
+O("Formal operations",false,"Formal operations is adolescent abstract and hypothetical reasoning. This child specifically struggles with a purely hypothetical question, so he has not reached that stage."),
+O("Preoperational thought",false,"Preoperational thought, ages 2 to 7, is marked by centration, irreversibility, and egocentrism. This child reverses operations and reasons logically about real events, well beyond that stage."),
+O("Sensorimotor thought",false,"Sensorimotor thought is the infant stage of learning through senses and actions. A 10-year-old doing math and logic is far beyond it.")],
+tp:"School-age thinkers are logical about real things they can see or handle, but abstract and hypothetical reasoning waits for adolescence.", kt:["concrete operations"]});
+
+BANK.push({cat:CE, type:"single", stem:"A group of 10-year-olds organizes a soccer game: they choose captains, assign positions, agree on rules, settle a dispute by voting, and keep playing toward the shared goal of winning. Which play pattern is this?", opts:[
+O("Associative play",false,"Associative play is the preschool pattern of playing together without rules, roles, or a common goal. This game has all three, so it is more advanced."),
+O("Cooperative play",true,"Correct. Cooperative play is organized group play with assigned roles, agreed rules, leadership, and a shared goal, characteristic of school-age children. Team sports and board games with rules are classic examples."),
+O("Parallel play",false,"Parallel play is toddlers playing side by side without interacting. These children are interacting intensely and coordinating their play."),
+O("Solitary play",false,"Solitary play is playing alone, typical of infancy. This is a coordinated group activity.")],
+tp:"Rules, roles, teams, and a shared goal mark school-age play; this is also why rule changes mid-game cause such outrage at this age.", kt:["cooperative play"]});
+
+BANK.push({cat:CE, type:"single", stem:"An 8-year-old lets herself into an empty house with her own key after school, fixes a snack, and stays alone for two hours until her mother gets home from work. She has started having stomachaches on school mornings. Which term describes her after-school situation?", opts:[
+O("School phobia",false,"School phobia is intense fear of attending school itself. This child's symptoms occur on school mornings, but the defining feature of the vignette is that she spends afternoons home alone, which has its own term."),
+O("Enuresis",false,"Enuresis is repeated bedwetting or wetting beyond the expected age. No wetting is described."),
+O("Bullying victimization",false,"Nothing describes her being targeted by peers. Her stress is linked to being unsupervised at home after school."),
+O("Latchkey child",true,"Correct. A latchkey child is a school-age child who is home alone, unsupervised, for part of the day while parents work, named for the key the child carries. These children may show anxiety, loneliness, or somatic complaints and need safety rules, check-in calls, and structured activities.")],
+tp:"Children home alone after school need a safety plan, emergency contacts, and a check-in routine; watch for anxiety signs like Monday-morning stomachaches.", kt:["latchkey child"]});
+
+BANK.push({cat:CE, type:"multi", stem:"Parents of a 9-year-old report a cluster of recent changes and ask whether they should be concerned. Which findings should the nurse flag as possible warning signs of the problem she suspects? Select all that apply.", opts:[
+O("Torn clothing and unexplained bruises on several occasions in the past month",true,"Correct as a bullying warning sign: repeated unexplained injuries and damaged belongings are classic indicators that a child is being physically targeted by peers."),
+O("His lunch money and a favorite cap have repeatedly gone missing at school",true,"Correct as a bullying warning sign: belongings and money repeatedly disappearing suggests they are being taken by other children."),
+O("He begs to stay home, reports headaches and stomachaches on school mornings, and his grades are slipping",true,"Correct as a bullying warning sign: school avoidance, somatic complaints, and falling grades commonly accompany victimization."),
+O("He has joined a new soccer team and spends more time with a wider group of friends",false,"Expanding friendships and joining activities are healthy social signs, the opposite of the withdrawal and fear seen in victimized children."),
+O("He has become withdrawn, sleeps poorly, and says nobody at school likes him",true,"Correct as a bullying warning sign: withdrawal, sleep disturbance, low mood, and statements of being disliked are common emotional effects of being targeted.")],
+tp:"Repeated injuries, missing belongings, school-morning aches, falling grades, and withdrawal together should trigger a private, supportive conversation about peer victimization.", kt:["bullying"]});
+
+BANK.push({cat:CE, type:"single", stem:"The parents of a healthy 7-year-old are embarrassed that he still wets the bed three or four nights a week. He has never had a sustained dry period at night, he is dry during the day, and his urinalysis is normal. Which term describes this pattern?", opts:[
+O("Urinary tract infection",false,"An infection usually causes frequency, urgency, burning, or new daytime symptoms, and the urinalysis here is normal. This is a longstanding nighttime-only pattern."),
+O("Regression",false,"Regression is returning to an earlier behavior after having achieved it, usually under stress. This child has never achieved nighttime dryness, so nothing has been lost."),
+O("Enuresis",true,"Correct. Enuresis is repeated involuntary urination, most often at night during sleep, beyond the age when control is expected, usually taken as after age 5. Primary nocturnal enuresis, as here, means the child has never been consistently dry at night; management includes limiting evening fluids, voiding before bed, moisture alarms, and never punishing the child."),
+O("School phobia",false,"School phobia is refusal to attend school because of intense fear. Bedwetting at night in a child who attends school normally is unrelated.")],
+tp:"Nighttime wetting after age 5 that has never resolved is primary nocturnal enuresis; it is involuntary, common in boys, and punishment only adds shame.", kt:["enuresis"]});
+
+BANK.push({cat:CE, type:"single", stem:"A 7-year-old who did well in first grade now cries every morning, complains of nausea and headaches that vanish by mid-morning on weekends, begs to stay home, and once hid in the garage to miss the bus. There is no report of peer problems, and she does her homework willingly at home. Which problem best fits?", opts:[
+O("Latchkey child stress",false,"A latchkey child's stress centers on being home alone after school. This child's distress is specifically about going to school in the morning and disappears at home."),
+O("School phobia",true,"Correct. School phobia, or school refusal, is an intense, irrational fear of attending school, often with physical complaints that appear on school mornings and resolve when the child stays home or on weekends. The treatment principle is prompt, consistent return to school with support, since staying home reinforces the fear."),
+O("Bullying",false,"Bullying can cause school avoidance, but the vignette states there are no peer problems, and the classic pattern of morning-only symptoms that clear on weekends points to school phobia. The nurse would still screen for peer problems in practice."),
+O("Separation anxiety of infancy",false,"Separation anxiety is the infant and toddler's distress at a caregiver's departure. A 7-year-old's organized avoidance of school with somatic complaints is classified as school phobia.")],
+tp:"Morning aches that disappear on weekends plus desperate avoidance of school point to school refusal; the longer the child stays home, the harder returning becomes.", kt:["school phobia"]});
+
+/* ================= Ch 20 ================= */
+BANK.push({cat:CF, type:"single", stem:"A 16-year-old tries out different styles of dress, argues for political views opposite to her parents', quits the swim team to join a theater group, and says she is 'trying to figure out who I actually am.' Her parents worry she is confused and unstable. Which developmental task should the nurse describe?", opts:[
+O("Industry versus inferiority",false,"Industry is the school-age task of mastering skills and earning recognition. This adolescent's experimentation is about self-definition, not competence at tasks."),
+O("Initiative versus guilt",false,"Initiative is the preschool task of launching activities. A teenager testing identities and values is working on a much later task."),
+O("Autonomy versus shame and doubt",false,"Autonomy is the toddler task of independence in self-care. Although teens also seek independence, the identity experimentation described is the hallmark of adolescence in Erikson's theory."),
+O("Identity vs. role confusion",true,"Correct. Identity vs. role confusion is Erikson's adolescent task: trying on roles, styles, beliefs, and groups to form a stable sense of self. Experimentation is the normal work of this stage; failure to integrate a sense of self leads to role confusion.")],
+tp:"Trying on styles, groups, and beliefs is how adolescents build a stable sense of self; it is the work of the stage, not instability.", kt:["identity vs role confusion"]});
+
+BANK.push({cat:CF, type:"single", stem:"A 15-year-old in a health class debates what justice would require in a country that does not exist, designs a science experiment by listing variables he would change one at a time, and argues about the idea of freedom in the abstract. Which new thinking ability is he using?", opts:[
+O("Concrete operations",false,"Concrete operations is logical thought tied to real objects and events in school-age children. Debating abstract ideas and imaginary countries goes beyond concrete operations."),
+O("Formal operations",true,"Correct. Formal operations is Piaget's adolescent stage of abstract, hypothetical, and systematic reasoning: thinking about ideas rather than only objects, considering possibilities, and testing hypotheses methodically."),
+O("Transductive reasoning",false,"Transductive reasoning is the preschooler's faulty linking of co-occurring events. This teen's reasoning is systematic and abstract, the opposite end of development."),
+O("Conservation",false,"Conservation is a single concrete-operational skill about quantity staying the same. It does not describe abstract hypothetical debate.")],
+tp:"Adolescents can reason about ideas, possibilities, and 'what if' questions without anything concrete in front of them; this is why they argue ideals so passionately.", kt:["formal operations"]});
+
+BANK.push({cat:CF, type:"single", stem:"During a sports physical, the nurse documents a 13-year-old girl's development by noting breast and pubic hair changes on a standardized 1-to-5 scale so her progress can be compared at future visits. Which assessment method is the nurse using?", opts:[
+O("Growth percentile tracking",false,"Percentiles track height and weight against peers on a growth chart. The 1-to-5 scale of sexual characteristics is a different, specific system."),
+O("Denver II screening",false,"The Denver II screens developmental skills in children under 6. It does not stage sexual maturation in adolescents."),
+O("Tanner staging",true,"Correct. Tanner staging rates sexual maturity from stage 1 (prepubertal) to stage 5 (adult) using breast and pubic hair development in girls and genital and pubic hair development in boys. It tracks the progress of puberty more precisely than age alone."),
+O("Bone age radiography",false,"Bone age is read from a hand X-ray to estimate skeletal maturity. The nurse here is staging physical sexual characteristics by examination, not imaging.")],
+tp:"Sexual maturity is rated on a 1-to-5 scale from prepubertal to adult; stage, not birthday, tells you where an adolescent is in development.", kt:["Tanner staging / puberty"]});
+
+BANK.push({cat:CF, type:"single", stem:"A 14-year-old tells the nurse she would rather miss a family vacation than be seen without her friends, dresses exactly like her closest friends, and says, 'What they think of me is the most important thing.' Which influence is dominant in this behavior?", opts:[
+O("Peer group",true,"Correct. The peer group becomes the primary social influence in adolescence, shaping dress, behavior, and self-esteem, and providing the acceptance and belonging teens need while they separate from family. Belonging to a peer group is normal and important at this age."),
+O("Imaginary companion",false,"An imaginary companion is an invented friend of preschoolers. This teen is describing real friends whose opinions dominate her choices."),
+O("Superego",false,"The superego is the internalized conscience that develops in the preschool years. It governs guilt and rules, not the drive to match friends' clothing and win their approval."),
+O("Transitional object",false,"A transitional object is a comfort item of toddlers, like a stuffed animal. It has nothing to do with an adolescent's social priorities.")],
+tp:"Friends' acceptance outweighs family opinion in adolescence; a teen with no peer connections is more concerning than one devoted to them.", kt:["peer group"]});
+
+BANK.push({cat:CF, type:"single", stem:"A 15-year-old spends long periods examining himself in the mirror, is distressed by mild acne, changes outfits three times before school, and says, 'Everyone will stare at my skin all day; I look terrible.' His acne is minor and his appearance is typical for his age. Which concern dominates his thinking?", opts:[
+O("Fear of mutilation",false,"Fear of mutilation is the preschooler's fear that procedures will damage the body. This teen's distress is about how he looks to others, not about bodily injury."),
+O("Egocentrism of toddlerhood",false,"Toddler egocentrism is inability to take viewpoints in early childhood. Although teens can be self-conscious, the specific preoccupation here is with appearance and others' judgments of it."),
+O("Industry",false,"Industry is the school-age drive for competence and recognition for work. This teen is focused on appearance and perceived judgment, not on mastering skills."),
+O("Body image",true,"Correct. Body image is a person's perception and feelings about his or her own appearance, and it becomes intensely important in adolescence. Teens often magnify minor flaws and believe others scrutinize them, which strongly affects self-esteem.")],
+tp:"How teens believe they look matters more than how they actually look; minor acne can feel enormous, so take appearance concerns seriously rather than dismissing them.", kt:["body image"]});
+
+BANK.push({cat:CF, type:"multi", stem:"A 17-year-old girl is brought in after fainting at school. Her family says she has become intensely preoccupied with weight and food over the past year. Which findings support the eating disorder the nurse suspects? Select all that apply.", opts:[
+O("Weight 25% below the minimum expected for her height, with a BMI in the severely low range",true,"Correct for anorexia nervosa: significantly low body weight from self-starvation is the defining feature of the disorder."),
+O("She insists she is fat and is terrified of gaining weight, even though she is visibly emaciated",true,"Correct for anorexia nervosa: an intense fear of weight gain and a distorted perception of body size persist even at dangerously low weight."),
+O("Her menstrual periods stopped several months ago",true,"Correct for anorexia nervosa: amenorrhea commonly results from severe energy deficiency and low body fat in this disorder."),
+O("Fine, downy hair has appeared on her face and back, and her heart rate is 48 beats per minute",true,"Correct for anorexia nervosa: lanugo and bradycardia are physiologic adaptations to starvation and signal medical risk in this disorder."),
+O("She reports eating large amounts of food in secret several times a week, followed by self-induced vomiting, and her weight is in the normal range",false,"Binge eating with purging at a normal weight describes bulimia nervosa, not the disorder suspected here, which is defined by restriction and low weight."),
+O("Her parotid glands are swollen and the enamel on her front teeth is eroded",false,"Swollen parotid glands and enamel erosion come from repeated vomiting and point to bulimia nervosa rather than the restrictive disorder in this vignette.")],
+tp:"Restriction, significantly low weight, terror of gaining, and starvation signs such as lanugo, bradycardia, and missed periods define this disorder; refeeding and cardiac monitoring can be lifesaving.", kt:["anorexia nervosa"]});
+
+BANK.push({cat:CF, type:"single", stem:"An 18-year-old with a weight in the normal range confides that several times a week she eats an entire pizza and a carton of ice cream in under an hour, feeling unable to stop, then makes herself vomit and takes laxatives because she feels disgusted and terrified of gaining weight. Which disorder fits this pattern?", opts:[
+O("Anorexia nervosa",false,"Anorexia nervosa is defined by restriction and significantly low weight. This patient binges and purges and her weight is normal, which is a different disorder."),
+O("Bulimia nervosa",true,"Correct. Bulimia nervosa is recurrent binge eating with a sense of lost control, followed by compensatory behaviors such as self-induced vomiting, laxative misuse, fasting, or excessive exercise, in a person usually of normal weight. Risks include electrolyte imbalance, cardiac arrhythmia, and dental erosion."),
+O("A food jag",false,"A food jag is a toddler's harmless phase of eating one favorite food. Secret bingeing with purging and distress in an older teen is pathologic, not a phase."),
+O("School phobia",false,"School phobia is fear of attending school. Nothing in this vignette concerns school attendance.")],
+tp:"Binge, then purge, at a normal weight is the signature pattern; the most dangerous complications are potassium loss and cardiac rhythm problems.", kt:["bulimia nervosa"]});
+
+BANK.push({cat:CF, type:"single", stem:"A 17-year-old tells the nurse, 'I drive fast and skip my seat belt all the time. Nothing bad will happen to me; that stuff only happens to other people.' He also tried a friend's vaping device because 'everyone says it cannot hurt you once.' Which adolescent characteristic underlies this thinking?", opts:[
+O("Magical thinking",false,"Magical thinking is the preschool belief that thoughts and wishes cause events. This teen's belief is specifically that he personally is exempt from harm, an adolescent pattern."),
+O("Concrete operations",false,"Concrete operations is the school-age stage of logical thought about real events. It does not explain a teenager's sense of personal exemption from risk."),
+O("Sense of invincibility (risk-taking behavior)",true,"Correct. Adolescents commonly show a sense of invincibility, believing bad outcomes happen only to others, which fuels risk-taking such as reckless driving, unprotected sex, and substance experimentation. It reflects the personal fable of adolescent egocentrism, and injury is the leading cause of death in this age group."),
+O("Negativism",false,"Negativism is the toddler's automatic 'no.' Refusing a seat belt as a teen is driven by perceived invulnerability and peer influence, not toddler negativism.")],
+tp:"'It cannot happen to me' is the most dangerous sentence in adolescent health; focus safety teaching on real consequences and peer norms, not lectures.", kt:["risk-taking / sense of invincibility"]});
+
+BANK.push({cat:CF, type:"single", stem:"During a school screening, a 13-year-old bends forward at the waist with arms hanging down, and the nurse observes that one side of her rib cage is higher than the other and her shoulder blades are uneven. Her spine also shows a sideways curve when she stands. Which condition does this screening detect?", opts:[
+O("Kyphosis",false,"Kyphosis is an exaggerated forward rounding of the upper back, best seen from the side. The findings here are lateral: a sideways curve and one-sided rib elevation on forward bending."),
+O("Scoliosis",true,"Correct. Scoliosis is a lateral (sideways) curvature of the spine, most often appearing in adolescent girls during the growth spurt. The forward-bend test reveals rib asymmetry, or a rib hump, on the convex side; progression is monitored and bracing is used for moderate curves in growing children."),
+O("Lordosis",false,"Lordosis is an exaggerated inward curve of the lower back, seen in profile. It does not cause a rib hump on forward bending."),
+O("Leg length discrepancy",false,"Unequal leg length can tilt the pelvis and mimic a curve, but it does not produce a fixed rib hump when the child bends forward.")],
+tp:"Screen for a sideways spinal curve at the adolescent growth spurt, especially in girls; the forward-bend test makes the rib hump easy to see.", kt:["scoliosis"]});
+
+BANK.push({cat:CF, type:"multi", stem:"A 16-year-old asks to speak with the nurse alone and begins, 'You cannot tell my parents what I am about to say.' Which nursing responses correctly handle this request? Select all that apply.", opts:[
+O("Promise that absolutely everything she says will stay secret, no matter what it is",false,"An absolute promise cannot be kept. Confidentiality for adolescents has limits, and promising secrecy about serious safety risks would force the nurse to break either the promise or the duty to protect."),
+O("Explain, before she discloses anything, that what she shares stays private except when she is at risk of harming herself or others or someone is harming her",true,"Correct for confidentiality: adolescents are more likely to seek care and disclose honestly when their privacy is respected, and the nurse must state the safety limits of that privacy up front."),
+O("Encourage her to talk with her parents herself, and offer to be present or help her plan what to say",true,"Correct for confidentiality: the goal is to support the adolescent in involving parents on her own terms rather than the nurse reporting behind her back, which preserves trust."),
+O("Document and immediately report to her parents everything she is about to say, since minors have no right to privacy",false,"Adolescents do have recognized confidentiality rights in health care, and in many areas can consent to certain services, such as STI and substance use care, without parental notification. Routine reporting would destroy trust and deter care."),
+O("If she reveals a plan to seriously harm herself, break privacy and involve her parents and the care team",true,"Correct for confidentiality: safety overrides privacy. Imminent risk of self-harm or harm to others is exactly the exception the nurse described at the start.")],
+tp:"Teens disclose honestly only when privacy is real: state its safety limits first, protect everything else, and help the teen tell parents herself when possible.", kt:["confidentiality"]});
+
+/* ============ ENGINE (ES5) ============ */
+var Q = [];
+var S = { screen: "start", mode: "practice", shuf: true, cur: 0, resp: [], touched: [], checked: [], flag: [], review: false, onlyMissed: false };
+
+function $(id) { return document.getElementById(id); }
+function shuffle(a) { var i, j, t; for (i = a.length - 1; i > 0; i--) { j = Math.floor(Math.random() * (i + 1)); t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function copy(o) { return JSON.parse(JSON.stringify(o)); }
+function letter(i) { return String.fromCharCode(65 + i); }
+
+function build() {
+  var units = [], gmap = {}, i, k, q, flat = [];
+  for (i = 0; i < BANK.length; i++) {
+    q = copy(BANK[i]);
+    if (q.grp) {
+      if (!gmap[q.grp]) { gmap[q.grp] = []; units.push(gmap[q.grp]); }
+      gmap[q.grp].push(q);
+    } else { units.push([q]); }
+  }
+  if (S.shuf) { shuffle(units); }
+  for (i = 0; i < units.length; i++) { for (k = 0; k < units[i].length; k++) { flat.push(units[i][k]); } }
+  Q = flat;
+  S.resp = []; S.touched = []; S.checked = []; S.flag = [];
+  for (i = 0; i < Q.length; i++) {
+    q = Q[i];
+    S.touched.push(false); S.checked.push(false); S.flag.push(false);
+    if (q.type === "single") { shuffle(q.opts); S.resp.push(-1); }
+    else if (q.type === "multi") { shuffle(q.opts); S.resp.push(falseArr(q.opts.length)); }
+    else if (q.type === "order") {
+      var n = q.items.length, p = [], t, tries = 0, same;
+      for (k = 0; k < n; k++) { p.push(k); }
+      if (S.shuf) {
+        do { shuffle(p); same = true; for (k = 0; k < n; k++) { if (p[k] !== k) { same = false; } } tries++; } while (same && tries < 20);
+      } else { p.reverse(); }
+      S.resp.push(p);
+    }
+    else if (q.type === "dropdown") {
+      var d = [];
+      for (k = 0; k < q.blanks.length; k++) { shuffle(q.blanks[k].o); d.push(-1); }
+      S.resp.push(d);
+    }
+    else { var m = []; for (k = 0; k < q.rows.length; k++) { m.push(-1); } S.resp.push(m); }
+  }
+}
+function falseArr(n) { var a = [], i; for (i = 0; i < n; i++) { a.push(false); } return a; }
+
+function isAnswered(i) {
+  var q = Q[i], r = S.resp[i], k;
+  if (q.type === "single") { return r >= 0; }
+  if (q.type === "multi") { for (k = 0; k < r.length; k++) { if (r[k]) { return true; } } return false; }
+  if (q.type === "order") { return S.touched[i]; }
+  for (k = 0; k < r.length; k++) { if (r[k] < 0) { return false; } }
+  return true;
+}
+function score(i) {
+  var q = Q[i], r = S.resp[i], k, s = 0, tot = 0, hit = 0, wr = 0;
+  if (q.type === "single") { return (r >= 0 && q.opts[r].c) ? 1 : 0; }
+  if (q.type === "multi") {
+    for (k = 0; k < q.opts.length; k++) { if (q.opts[k].c) { tot++; } if (r[k]) { if (q.opts[k].c) { hit++; } else { wr++; } } }
+    return Math.max(0, (hit - wr) / tot);
+  }
+  if (q.type === "order") { for (k = 0; k < r.length; k++) { if (r[k] === k) { s++; } } return s / r.length; }
+  if (q.type === "dropdown") { for (k = 0; k < q.blanks.length; k++) { if (r[k] >= 0 && q.blanks[k].o[r[k]].c) { s++; } } return s / q.blanks.length; }
+  for (k = 0; k < q.rows.length; k++) { if (r[k] === q.rows[k].a) { s++; } }
+  return s / q.rows.length;
+}
+function isLocked() { return S.review || (S.mode === "practice" && S.checked[S.cur]); }
+function showFb() { return S.review || (S.mode === "practice" && S.checked[S.cur]); }
+
+/* ---------- screens ---------- */
+function renderStart() {
+  var counts = {}, i, k, h = "", kt = {};
+  for (i = 0; i < CATS.length; i++) { counts[CATS[i]] = 0; }
+  for (i = 0; i < BANK.length; i++) {
+    counts[BANK[i].cat]++;
+    if (BANK[i].kt) { for (k = 0; k < BANK[i].kt.length; k++) { kt[BANK[i].kt[k]] = (kt[BANK[i].kt[k]] || 0) + 1; } }
+  }
+  h += '<div class="wrap"><div class="card">';
+  h += '<h1>Peds Ch 15–20: Keyword Test Combined (60 Questions)</h1>';
+  h += '<div class="sub">Brutal mode | Leifer, Introduction to Maternity and Pediatric Nursing | ' + BANK.length + ' questions</div>';
+  h += '<h2>Question blueprint</h2><table class="bp"><tr><th>Content area</th><th>Questions</th></tr>';
+  for (i = 0; i < CATS.length; i++) { h += '<tr><td>' + CATS[i] + '</td><td>' + counts[CATS[i]] + '</td></tr>'; }
+  h += '<tr><td><b>Total</b></td><td><b>' + BANK.length + '</b></td></tr></table>';
+  h += '<div class="small"><b>Key Terms tested:</b> ';
+  for (i = 0; i < KEYTERMS.length; i++) { h += KEYTERMS[i] + ' (' + (kt[KEYTERMS[i]] || 0) + ')' + (i < KEYTERMS.length - 1 ? ', ' : ''); }
+  h += '</div>';
+  h += '<div class="small" style="margin-top:6px"><b>Item formats:</b> single best answer, select all that apply, ordering, dropdown sentences, and matching tables. Select-all, ordering, dropdown, and matching items earn partial credit.</div>';
+  h += '<h2>Mode</h2>';
+  h += '<label class="modebox"><input type="radio" name="mode" value="practice" checked> <b>Practice mode</b><br><span class="small">Check each answer and see rationales right away.</span></label>';
+  h += '<label class="modebox"><input type="radio" name="mode" value="exam"> <b>Exam mode</b><br><span class="small">No feedback until you finish. Full review afterward.</span></label>';
+  h += '<label class="modebox"><input type="checkbox" id="shf" checked> <b>Shuffle</b> question order<br><span class="small">Answer choices always shuffle, even dropdowns. Case-study questions stay together.</span></label>';
+  h += '<button class="btn" onclick="startTest()">Start test</button>';
+  h += '</div></div>';
+  $("app").innerHTML = h;
+  window.scrollTo(0, 0);
+}
+
+function startTest() {
+  var ms = document.getElementsByName("mode"), i;
+  for (i = 0; i < ms.length; i++) { if (ms[i].checked) { S.mode = ms[i].value; } }
+  S.shuf = $("shf").checked;
+  build();
+  S.cur = 0; S.review = false; S.onlyMissed = false; S.screen = "quiz";
+  renderShell();
+  renderQ();
+}
+
+function renderShell() {
+  var h = '<div class="top"><div class="pb"><div class="pf" id="pf"></div></div><div id="pt"></div></div>';
+  h += '<div class="wrap"><div id="qarea"></div><div class="card"><div class="small" style="margin-bottom:6px">Question navigator</div><div class="nav" id="nav"></div></div></div>';
+  h += '<div class="bot" id="bot"></div>';
+  $("app").innerHTML = h;
+}
+
+function answeredCount() { var c = 0, i; for (i = 0; i < Q.length; i++) { if (isAnswered(i)) { c++; } } return c; }
+function flagCount() { var c = 0, i; for (i = 0; i < Q.length; i++) { if (S.flag[i]) { c++; } } return c; }
+
+function updateBars() {
+  var a = answeredCount(), n = Q.length, i, h = "", cls, pts = 0, cnt = 0, tot = 0;
+  $("pf").style.width = Math.round(a / n * 100) + "%";
+  $("pt").innerHTML = (S.review ? "Review mode" : (S.mode === "practice" ? "Practice mode" : "Exam mode")) + " | Question " + (S.cur + 1) + " of " + n + " | Answered " + a + " of " + n;
+  for (i = 0; i < n; i++) {
+    cls = "";
+    if (S.review) { var sc = score(i); cls = sc === 1 ? "ok" : (sc > 0 ? "part" : "bad"); }
+    else if (isAnswered(i)) { cls = "ans"; }
+    if (S.flag[i]) { cls += " fl"; }
+    if (i === S.cur) { cls += " cur"; }
+    h += '<button class="' + cls + '" onclick="goTo(' + i + ')">' + (i + 1) + '</button>';
+  }
+  $("nav").innerHTML = h;
+  var b = "";
+  if (S.review) {
+    for (i = 0; i < n; i++) { tot += score(i); }
+    b = 'Final score: ' + tot.toFixed(1) + ' / ' + n + ' (' + Math.round(tot / n * 100) + '%) &nbsp; <button class="btn ghost" style="padding:6px 12px;font-size:13px;margin:0" onclick="renderResult()">Results</button>';
+  } else if (S.mode === "practice") {
+    for (i = 0; i < n; i++) { if (S.checked[i]) { pts += score(i); cnt++; } }
+    b = cnt ? ('Running score: ' + pts.toFixed(1) + ' / ' + cnt + ' (' + Math.round(pts / cnt * 100) + '%) | Flagged ' + flagCount()) : ('Checked 0 | Flagged ' + flagCount());
+  } else {
+    b = 'Answered ' + a + ' of ' + n + ' | Flagged ' + flagCount();
+  }
+  $("bot").innerHTML = b;
+}
+
+function typeText(t) {
+  if (t === "single") { return "Select the best answer."; }
+  if (t === "multi") { return "Select all that apply."; }
+  if (t === "order") { return "Arrange the items in the correct order using the arrows."; }
+  if (t === "dropdown") { return "Choose the best option for each blank."; }
+  return "Choose the best match for each item.";
+}
+
+function renderQ() {
+  var i = S.cur, q = Q[i], r = S.resp[i], fb = showFb(), lock = isLocked(), h = "", k, o, cls;
+  h += '<div class="card"><div class="qh"><span class="qn">Question ' + (i + 1) + ' of ' + Q.length + '</span><span class="chip">' + q.cat + '</span>';
+  h += '<button class="flag' + (S.flag[i] ? ' on' : '') + '" onclick="toggleFlag()">' + (S.flag[i] ? 'Flagged' : 'Flag') + '</button></div>';
+  if (q.scen) { h += '<div class="scen">' + q.scen + '</div>'; }
+  h += '<div class="qt">' + typeText(q.type) + '</div>';
+
+  if (q.type === "single") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < q.opts.length; k++) {
+      o = q.opts[k]; cls = "opt" + (r === k ? " sel" : "");
+      if (fb) { if (o.c) { cls += " good"; } else if (r === k) { cls += " bad"; } }
+      h += '<div class="' + cls + '" onclick="pickS(' + k + ')"><span class="lt">' + letter(k) + '</span><span class="ot">' + o.t;
+      if (fb) { h += '<span class="rat">' + (o.c ? 'Correct. ' : (r === k ? 'Your answer. ' : '')) + o.r + '</span>'; }
+      h += '</span></div>';
+    }
+  } else if (q.type === "multi") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < q.opts.length; k++) {
+      o = q.opts[k]; cls = "opt" + (r[k] ? " sel" : "");
+      if (fb) { if (o.c && r[k]) { cls += " good"; } else if (o.c && !r[k]) { cls += " miss"; } else if (!o.c && r[k]) { cls += " bad"; } }
+      h += '<div class="' + cls + '" onclick="pickM(' + k + ')"><span class="lt">' + (r[k] ? '&#10003;' : letter(k)) + '</span><span class="ot">' + o.t;
+      if (fb) { h += '<span class="rat">' + (o.c ? (r[k] ? 'Correct. ' : 'Missed - this is correct. ') : (r[k] ? 'Incorrect choice. ' : 'Not correct. ')) + o.r + '</span>'; }
+      h += '</span></div>';
+    }
+  } else if (q.type === "order") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < r.length; k++) {
+      cls = "oi"; if (fb) { cls += (r[k] === k ? " good" : " bad"); }
+      h += '<div class="' + cls + '"><span class="num">' + (k + 1) + '</span><span class="ot">' + q.items[r[k]].t + '</span>';
+      if (!lock) { h += '<button onclick="mv(' + k + ',-1)">&#9650;</button><button onclick="mv(' + k + ',1)">&#9660;</button>'; }
+      h += '</div>';
+    }
+    if (fb) {
+      h += '<div class="small" style="margin:8px 0 4px"><b>Correct order:</b></div>';
+      for (k = 0; k < q.items.length; k++) { h += '<div class="fbx">' + (k + 1) + '. ' + q.items[k].t + ' - ' + q.items[k].r + '</div>'; }
+    }
+  } else if (q.type === "dropdown") {
+    var st = q.stem, b, sel, j, bo;
+    for (b = 0; b < q.blanks.length; b++) {
+      cls = ""; if (fb) { cls = (r[b] >= 0 && q.blanks[b].o[r[b]].c) ? "good" : "bad"; }
+      sel = '<select class="' + cls + '"' + (lock ? ' disabled' : '') + ' onchange="pickD(' + b + ',this.value)"><option value="-1">Select...</option>';
+      for (j = 0; j < q.blanks[b].o.length; j++) { sel += '<option value="' + j + '"' + (r[b] === j ? ' selected' : '') + '>' + q.blanks[b].o[j].t + '</option>'; }
+      sel += '</select>';
+      st = st.replace('[[' + b + ']]', sel);
+    }
+    h += '<div class="ddstem">' + st + '</div>';
+    if (fb) {
+      for (b = 0; b < q.blanks.length; b++) {
+        h += '<div class="small" style="margin-top:6px"><b>Blank ' + (b + 1) + '</b></div>';
+        for (j = 0; j < q.blanks[b].o.length; j++) {
+          bo = q.blanks[b].o[j];
+          h += '<div class="fbx">' + (bo.c ? 'Correct: ' : (r[b] === j ? 'Your choice: ' : '')) + bo.t + ' - ' + bo.r + '</div>';
+        }
+      }
+    }
+  } else {
+    h += '<div class="stem">' + q.stem + '</div><div class="leg">';
+    for (k = 0; k < q.cols.length; k++) { h += '<div><b>' + letter(k) + '.</b> ' + q.cols[k] + '</div>'; }
+    h += '</div>';
+    for (k = 0; k < q.rows.length; k++) {
+      cls = "mrow"; if (fb) { cls += (r[k] === q.rows[k].a ? " good" : " bad"); }
+      h += '<div class="' + cls + '"><span class="mt">' + q.rows[k].t + '</span><select' + (lock ? ' disabled' : '') + ' onchange="pickX(' + k + ',this.value)"><option value="-1">Select</option>';
+      for (j = 0; j < q.cols.length; j++) { h += '<option value="' + j + '"' + (r[k] === j ? ' selected' : '') + '>' + letter(j) + '</option>'; }
+      h += '</select></div>';
+      if (fb) { h += '<div class="fbx">Answer: ' + letter(q.rows[k].a) + ' - ' + q.rows[k].r + '</div>'; }
+    }
+  }
+
+  if (fb) {
+    var sc = score(i);
+    h += '<div class="res ' + (sc === 1 ? 'ok' : (sc > 0 ? 'part' : 'no')) + '">' + (sc === 1 ? 'Correct' : (sc > 0 ? 'Partial credit' : 'Incorrect')) + ' - ' + sc.toFixed(2) + ' / 1</div>';
+    h += '<div class="tp"><b>Teaching point:</b> ' + q.tp + '</div>';
+  }
+
+  h += '<div>';
+  h += '<button class="btn ghost" onclick="step(-1)">Back</button>';
+  if (!S.review && S.mode === "practice" && !S.checked[i]) { h += '<button class="btn alt" onclick="checkAns()">Check answer</button>'; }
+  if (!S.review && i === Q.length - 1) { h += '<button class="btn" onclick="finish()">Finish and score</button>'; }
+  else { h += '<button class="btn" onclick="step(1)">Next</button>'; }
+  h += '</div></div>';
+  $("qarea").innerHTML = h;
+  updateBars();
+}
+
+/* ---------- interactions ---------- */
+function pickS(k) { if (isLocked()) { return; } S.resp[S.cur] = k; renderQ(); }
+function pickM(k) { if (isLocked()) { return; } S.resp[S.cur][k] = !S.resp[S.cur][k]; renderQ(); }
+function pickD(b, v) { if (isLocked()) { return; } S.resp[S.cur][b] = parseInt(v, 10); renderQ(); }
+function pickX(rw, v) { if (isLocked()) { return; } S.resp[S.cur][rw] = parseInt(v, 10); renderQ(); }
+function mv(pos, d) {
+  var r = S.resp[S.cur], t, np = pos + d;
+  if (isLocked() || np < 0 || np >= r.length) { return; }
+  t = r[pos]; r[pos] = r[np]; r[np] = t; S.touched[S.cur] = true; renderQ();
+}
+function toggleFlag() { S.flag[S.cur] = !S.flag[S.cur]; renderQ(); }
+function checkAns() {
+  var i = S.cur;
+  if (Q[i].type === "order") { S.touched[i] = true; }
+  if (!isAnswered(i)) { alert("Select or complete your answer first."); return; }
+  S.checked[i] = true; renderQ();
+}
+function goTo(i) { S.cur = i; renderQ(); window.scrollTo(0, 0); }
+function step(d) {
+  var n = S.cur + d;
+  while (n >= 0 && n < Q.length && S.review && S.onlyMissed && score(n) === 1) { n += d; }
+  if (n < 0 || n >= Q.length) { return; }
+  S.cur = n; renderQ(); window.scrollTo(0, 0);
+}
+function finish() {
+  var un = Q.length - answeredCount();
+  if (un > 0 && !confirm(un + " question(s) are unanswered. Finish anyway?")) { return; }
+  renderResult();
+}
+
+function renderResult() {
+  var i, tot = 0, n = Q.length, cat = {}, h = "", c, fullyCorrect = 0;
+  S.screen = "result"; S.review = false;
+  for (i = 0; i < CATS.length; i++) { cat[CATS[i]] = { p: 0, n: 0 }; }
+  for (i = 0; i < n; i++) { var sc = score(i); tot += sc; cat[Q[i].cat].p += sc; cat[Q[i].cat].n++; if (sc === 1) { fullyCorrect++; } }
+  h += '<div class="wrap"><div class="card"><h1>Results</h1>';
+  h += '<div class="big">' + Math.round(tot / n * 100) + '%</div>';
+  h += '<div class="sub">' + tot.toFixed(1) + ' of ' + n + ' points (partial credit included) | ' + fullyCorrect + ' fully correct</div>';
+  h += '<h2>By content area</h2>';
+  for (i = 0; i < CATS.length; i++) {
+    c = cat[CATS[i]];
+    h += '<div class="small">' + CATS[i] + ': ' + c.p.toFixed(1) + ' / ' + c.n + ' (' + Math.round(c.p / c.n * 100) + '%)</div><div class="cb"><div style="width:' + Math.round(c.p / c.n * 100) + '%"></div></div>';
+  }
+  h += '<button class="btn" onclick="startReview(false)">Review all</button>';
+  h += '<button class="btn alt" onclick="startReview(true)">Review missed only</button>';
+  h += '<button class="btn ghost" onclick="renderStart()">Home</button>';
+  h += '</div></div>';
+  $("app").innerHTML = h;
+  window.scrollTo(0, 0);
+}
+function startReview(missed) {
+  var i, first = 0;
+  S.review = true; S.onlyMissed = missed; S.screen = "quiz";
+  if (missed) { for (i = 0; i < Q.length; i++) { if (score(i) < 1) { first = i; break; } } }
+  S.cur = first;
+  renderShell(); renderQ();
+}
+
+renderStart();
+</script>
+</body>
+</html>
