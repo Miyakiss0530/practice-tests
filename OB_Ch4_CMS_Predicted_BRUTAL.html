@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OB Chapter 4 - CMS Predicted Practice Test (Brutal Mode)</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:#1f1b3a;background:#4c1d95;background:-webkit-linear-gradient(135deg,#4c1d95,#6d28d9 55%,#4338ca);background:linear-gradient(135deg,#4c1d95,#6d28d9 55%,#4338ca);background-attachment:fixed;min-height:100vh;padding-bottom:84px;line-height:1.45}
+.wrap{max-width:820px;margin:0 auto;padding:12px}
+.card{background:#fff;border-radius:16px;padding:18px;margin-bottom:14px;box-shadow:0 6px 24px rgba(30,10,80,.28)}
+h1{font-size:24px;margin:0 0 6px;color:#3b1a8a}
+h2{font-size:18px;margin:16px 0 8px;color:#3b1a8a}
+.sub{color:#5b5486;font-size:14px;margin-bottom:10px}
+table.bp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}
+table.bp td,table.bp th{border-bottom:1px solid #e6e1f7;padding:7px 6px;text-align:left}
+table.bp th{background:#efeafd;color:#3b1a8a}
+.btn{display:inline-block;border:0;border-radius:12px;padding:12px 18px;font-size:16px;font-weight:600;cursor:pointer;color:#fff;background:#6d28d9;margin:4px 6px 4px 0}
+.btn.alt{background:#4338ca}
+.btn.ghost{background:#ece7fb;color:#3b1a8a}
+.btn:disabled{opacity:.4}
+.modebox{border:2px solid #ddd5f7;border-radius:12px;padding:10px 12px;margin:8px 0;display:block;cursor:pointer;font-size:15px}
+.modebox b{color:#3b1a8a}
+.top{position:-webkit-sticky;position:sticky;top:0;z-index:20;background:#3b1a8a;padding:8px 12px;color:#fff;font-size:13px}
+.pb{height:8px;background:#7c5bd6;border-radius:6px;overflow:hidden;margin-bottom:5px}
+.pf{height:8px;background:#fbbf24;width:0%}
+.bot{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#2e1065;color:#fff;padding:10px 14px;font-size:14px;text-align:center;box-shadow:0 -4px 14px rgba(0,0,0,.3)}
+.qh{display:flex;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.qn{font-weight:700;color:#3b1a8a;margin-right:10px}
+.chip{background:#ece7fb;color:#4c1d95;border-radius:20px;padding:3px 10px;font-size:12px;margin-right:auto}
+.flag{border:1px solid #c9bdf0;background:#fff;border-radius:10px;padding:6px 10px;font-size:13px;color:#4c1d95;cursor:pointer}
+.flag.on{background:#fde68a;border-color:#f59e0b;color:#7c4a03}
+.scen{background:#f5f2ff;border-left:4px solid #6d28d9;padding:10px 12px;border-radius:8px;margin-bottom:10px;font-size:15px}
+.qt{font-size:12px;color:#6b64a0;margin-bottom:4px}
+.stem{font-size:17px;font-weight:600;margin-bottom:12px}
+.opt{display:flex;border:2px solid #ddd5f7;border-radius:12px;padding:10px;margin-bottom:8px;cursor:pointer;background:#fff}
+.opt .lt{min-width:28px;height:28px;border-radius:50%;background:#ece7fb;color:#4c1d95;font-weight:700;text-align:center;line-height:28px;margin-right:10px;font-size:14px;flex-shrink:0}
+.opt .ot{font-size:15px;flex:1}
+.opt.sel{border-color:#6d28d9;background:#f3eefe}
+.opt.sel .lt{background:#6d28d9;color:#fff}
+.opt.good{border-color:#16a34a;background:#ecfdf3}
+.opt.good .lt{background:#16a34a;color:#fff}
+.opt.bad{border-color:#dc2626;background:#fef2f2}
+.opt.bad .lt{background:#dc2626;color:#fff}
+.opt.miss{border-color:#16a34a;border-style:dashed}
+.rat{display:block;font-size:13px;color:#3d3a55;margin-top:5px}
+.oi{display:flex;align-items:center;border:2px solid #ddd5f7;border-radius:12px;padding:8px;margin-bottom:8px}
+.oi .num{min-width:28px;height:28px;border-radius:50%;background:#6d28d9;color:#fff;text-align:center;line-height:28px;font-weight:700;margin-right:10px;font-size:14px}
+.oi .ot{flex:1;font-size:15px}
+.oi button{border:1px solid #c9bdf0;background:#f5f2ff;border-radius:8px;font-size:16px;width:40px;height:40px;margin-left:6px;color:#4c1d95}
+.oi.good{border-color:#16a34a;background:#ecfdf3}
+.oi.bad{border-color:#dc2626;background:#fef2f2}
+select{font-size:15px;padding:6px 8px;border-radius:8px;border:2px solid #b9a8ee;background:#fff;color:#1f1b3a;max-width:100%}
+select.good{border-color:#16a34a;background:#ecfdf3}
+select.bad{border-color:#dc2626;background:#fef2f2}
+.ddstem{font-size:17px;line-height:2.1;margin-bottom:10px}
+.leg{background:#f5f2ff;border-radius:10px;padding:8px 12px;font-size:14px;margin-bottom:10px}
+.leg div{margin:3px 0}
+.mrow{display:flex;align-items:center;justify-content:space-between;border:2px solid #ddd5f7;border-radius:12px;padding:8px 10px;margin-bottom:8px;font-size:15px}
+.mrow.good{border-color:#16a34a;background:#ecfdf3}
+.mrow.bad{border-color:#dc2626;background:#fef2f2}
+.mrow span.mt{flex:1;margin-right:10px}
+.fbx{font-size:13px;color:#3d3a55;margin:-2px 0 8px 4px}
+.res{border-radius:10px;padding:8px 12px;font-weight:700;margin:10px 0 8px}
+.res.ok{background:#dcfce7;color:#14532d}
+.res.part{background:#fef3c7;color:#78350f}
+.res.no{background:#fee2e2;color:#7f1d1d}
+.tp{background:#eef2ff;border-left:4px solid #4338ca;border-radius:8px;padding:10px 12px;font-size:14px;margin-bottom:10px}
+.nav{display:flex;flex-wrap:wrap}
+.nav button{width:38px;height:38px;margin:3px;border-radius:9px;border:2px solid #ddd5f7;background:#fff;color:#3b1a8a;font-weight:700;font-size:13px}
+.nav button.ans{background:#ddd5f7}
+.nav button.fl{border-color:#f59e0b;box-shadow:inset 0 -4px 0 #f59e0b}
+.nav button.cur{background:#6d28d9;color:#fff;border-color:#6d28d9}
+.nav button.ok{background:#bbf7d0;border-color:#16a34a}
+.nav button.part{background:#fde68a;border-color:#f59e0b}
+.nav button.bad{background:#fecaca;border-color:#dc2626}
+.big{font-size:42px;font-weight:800;color:#4c1d95}
+.cb{height:12px;background:#e6e1f7;border-radius:6px;overflow:hidden;margin:3px 0 10px}
+.cb div{height:12px;background:#6d28d9}
+.small{font-size:13px;color:#5b5486}
+.calcinput{font-size:17px;padding:8px 10px;border-radius:8px;border:2px solid #b9a8ee;width:140px}
+.fw{background:#fdf2f8;border-left:4px solid #db2777;border-radius:8px;padding:10px 12px;font-size:14px;margin-bottom:10px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* ============ QUESTION BANK ============ */
+/* OB Chapter 4 CMS Predicted — ORIGINAL questions combining Leifer Ch 4 (Fetal Development) and ATI Maternal Newborn Ch 4 (Nutrition During Pregnancy). Not ATI questions, not verbatim. */
+var BANK = [];
+function O(t, c, r) { return { t: t, c: c, r: r }; }
+var CATS = ["Nutrition: Weight Gain & Calories", "Nutrition: Key Nutrients — Folic Acid, Iron, Calcium", "Nutrition: Risk Factors & Dietary Complications", "Nutrition: Postpartum & Special Diets", "Fetal Development: Fertilization, Implantation & Germ Layers", "Fetal Development: Milestones & Viability", "Fetal Development: Placenta, Membranes & Cord", "Fetal Development: Fetal Circulation & Transition at Birth"];
+var KEYTERMS = [];
+
+/* Part 1 — items 1-20, interleaved Nutrition (ATI Ch 4) + Fetal Development (Leifer Ch 4) */
+
+BANK.push({ cat: "Nutrition: Weight Gain & Calories", type: "single",
+  stem: "A nurse in a prenatal clinic reviews the weight records of four clients at their visits today. Each client had a normal pre-pregnancy weight. Which client's weight gain should the nurse report to the provider?",
+  opts: [
+    O("A client in the first trimester who has gained 1.8 kg (4 lb) so far.", false, "A gain of 2 to 4 lb across the whole first trimester is the expected pattern, so this total sits inside the normal range."),
+    O("A client in the first trimester who has gained 3.6 kg (8 lb) so far.", true, "The entire first trimester should bring only about 0.9 to 1.8 kg (2 to 4 lb). Double that amount this early is excessive and is reported."),
+    O("A client in the second trimester gaining about 0.5 kg (1 lb) a week.", false, "About 1 lb per week through the second and third trimesters is exactly the expected rate after the first trimester."),
+    O("A client in the third trimester who has gained 11.3 kg (25 lb) total.", false, "A total gain of 25 to 35 lb for the whole pregnancy is the recommended range, so 25 lb near term is not a concern.")
+  ],
+  fw: "Assessment before implementation — compare each gain against the trimester pattern before acting",
+  tp: "Weight-gain pattern: 2 to 4 lb in the first trimester, then about 1 lb a week, for a total of 25 to 35 lb. The 8 lb first-trimester gain is the one that breaks the pattern." });
+
+BANK.push({ cat: "Fetal Development: Fertilization, Implantation & Germ Layers", type: "single",
+  stem: "A client at her first prenatal visit asks how her baby can have 46 chromosomes when the egg and the sperm each carry only half that number. Which explanation should the nurse give?",
+  opts: [
+    O("Each gamete carries 23 chromosomes, and their union at fertilization restores the full 46.", true, "Egg and sperm are each haploid with 23 chromosomes. When the sperm penetrates the ovum, the two sets combine and the zygote is diploid with 46."),
+    O("The egg carries all 46 chromosomes, and the sperm adds only the sex chromosome on top.", false, "The ovum carries 23, not 46. Both parents contribute a half set, and the sperm contributes either an X or a Y as its sex chromosome."),
+    O("The chromosomes double during the trip down the tube, so the baby starts with 92.", false, "No doubling to 92 occurs. Division after fertilization is mitotic and keeps the restored total at 46 in each new cell."),
+    O("Each gamete carries 46 chromosomes, and half are discarded after the two unite.", false, "Gametes are formed by meiosis, which halves the number to 23 before fertilization. Nothing is discarded afterward.")
+  ],
+  fw: "Patient teaching — build the explanation from what each cell actually carries",
+  tp: "Meiosis halves 46 to 23 in each gamete; fertilization adds the two halves back to 46. Mitosis after that keeps 46 in every body cell." });
+
+BANK.push({ cat: "Nutrition: Key Nutrients — Folic Acid, Iron, Calcium", type: "single",
+  stem: "A 26-year-old client tells the nurse she plans to stop contraception next month and try to conceive. Her sister's baby was born with spina bifida. Which instruction about folic acid should the nurse reinforce first?",
+  opts: [
+    O("Start 400 mcg of folic acid daily now, before she conceives.", true, "Clients of childbearing age who wish to become pregnant take 400 mcg daily before conception, because the neural tube closes in the first weeks, often before a pregnancy is known."),
+    O("Wait until a pregnancy test is positive, then start 400 mcg daily.", false, "By the time a test turns positive, the neural tube is already closing or closed. Starting then misses the window this supplement protects."),
+    O("Start 600 mcg daily only after the first ultrasound confirms a baby.", false, "The 600 mcg dose is the pregnancy dose, but it is not a starting point. Preconception intake at 400 mcg comes first in the sequence."),
+    O("Rely on leafy vegetables alone and skip the supplement entirely.", false, "Folate-rich foods help, but the recommendation for a client planning pregnancy is a daily folic acid supplement, not diet alone.")
+  ],
+  fw: "Health promotion — timing of the intervention matters more than the dose debate",
+  tp: "Folic acid timing: 400 mcg daily before conception and for clients of childbearing age, 600 mcg once pregnant. The neural tube closes at week 4, so waiting for a positive test is too late." });
+
+BANK.push({ cat: "Fetal Development: Fetal Circulation & Transition at Birth", type: "single",
+  stem: "A nursing student tracing fetal circulation asks why so little fetal blood flows through the fetal lungs before birth. Which explanation should the nurse give about the foramen ovale?",
+  opts: [
+    O("It lets most blood pass from the right atrium straight to the left atrium, skipping the lungs.", true, "The foramen ovale is the opening between the atria. Most blood entering the right atrium crosses it into the left atrium, bypassing the nonworking fetal lungs."),
+    O("It carries blood from the pulmonary artery down into the aorta during each heartbeat.", false, "That vessel-to-vessel link is the ductus arteriosus. The foramen ovale sits between the two atria, not between two arteries."),
+    O("It diverts blood returning from the placenta away from the fetal liver and its veins.", false, "Bypassing the liver is the job of the ductus venosus. The foramen ovale works higher up, inside the heart itself."),
+    O("It closes off the umbilical vein once the cord is clamped at the time of delivery.", false, "Cord clamping stops flow in the cord vessels and the ductus venosus. The foramen ovale closes as lung pressures change after birth.")
+  ],
+  fw: "Assessment — match each shunt to the structure it bypasses",
+  tp: "Three shunts, three bypasses: foramen ovale skips the lungs at the atria, ductus arteriosus links pulmonary artery to aorta, ductus venosus skips the liver." });
+
+BANK.push({ cat: "Nutrition: Weight Gain & Calories", type: "calc",
+  stem: "A client with a normal pre-pregnancy weight gained exactly 3 lb during her first trimester. She is now at 24 weeks of gestation and has gained at the expected rate of about 1 lb per week since week 13. How many pounds should she have gained in total by today? (Enter the number only.)",
+  ans: 14, unit: "lb",
+  fw: "Calculation — add the first-trimester total to the weekly rate for the weeks since",
+  tp: "Work it in two parts: 3 lb from the first trimester plus 11 weeks (weeks 14 to 24) at 1 lb a week equals 14 lb total at 24 weeks." });
+
+BANK.push({ cat: "Fetal Development: Placenta, Membranes & Cord", type: "single",
+  stem: "A client at 20 weeks of gestation tells the nurse she still smokes half a pack of cigarettes a day and asks whether the placenta protects her baby from the nicotine. Which response should the nurse give?",
+  opts: [
+    O("The placenta does not block nicotine; substances she takes in can cross to the baby.", true, "The placenta is an exchange organ, not a protective barrier. Nicotine, many drugs, and viruses cross it and reach the fetus."),
+    O("The placenta filters out nicotine as long as she stays under a pack a day.", false, "There is no safe daily amount that the placenta screens out. Nicotine crosses regardless of the number smoked."),
+    O("Only substances taken after 30 weeks can reach the baby through the placenta.", false, "Exchange across the placenta happens throughout pregnancy once it is formed. Early exposure is a concern, not a protected period."),
+    O("Her blood and the baby's blood mix, so the nicotine is diluted before it harms.", false, "Maternal and fetal blood do not normally mix. Exchange happens across a thin membrane at the villi, and nicotine crosses it.")
+  ],
+  fw: "Patient teaching — correct the false picture of protection before it guides behavior",
+  tp: "The trap of the chapter: the placenta is NOT a barrier. Almost everything the mother ingests can cross — drugs, nicotine, and viruses." });
+
+BANK.push({ cat: "Nutrition: Risk Factors & Dietary Complications", type: "multi",
+  stem: "A nurse is collecting data at a first prenatal visit. Which findings in the client's history should the nurse identify as risk factors for inadequate nutrition during this pregnancy? Select all that apply.",
+  opts: [
+    O("The client is 16 years old and often skips prescribed iron tablets.", true, "Adolescents often have poor nutritional habits, with diets low in vitamins and protein, and may not take prescribed iron supplements."),
+    O("The client follows a vegetarian diet with no meat, eggs, or dairy.", true, "A vegetarian diet can run low in protein, calcium, iron, zinc, and vitamin B12, all nutrients this pregnancy needs."),
+    O("The client reports cravings to eat red clay several times a week.", true, "Craving and eating nonfood substances is pica, and it displaces nutritional food while signaling possible deficiency."),
+    O("The client lost her job and reports trouble affording groceries.", true, "Inability to purchase or access food is a socioeconomic risk factor that directly limits caloric and nutrient intake."),
+    O("The client keeps a daily journal of everything she eats and drinks.", false, "A food journal is a data-collection tool the nurse uses to assess intake. It supports nutrition rather than threatening it."),
+    O("The client gained 3 lb during her first trimester of this pregnancy.", false, "A 3 lb gain falls inside the expected 2 to 4 lb first-trimester range, so it is not a risk finding.")
+  ],
+  fw: "Assessment — sort history findings into risk factors and reassuring data",
+  tp: "Risk-factor set for this chapter: adolescent habits, vegetarian diet, pica, eating disorders, anemia, nausea and vomiting, and inability to buy food. A food journal and a normal gain are not on it." });
+
+BANK.push({ cat: "Fetal Development: Milestones & Viability", type: "single",
+  stem: "A client is admitted at 19 weeks of gestation with threatened preterm labor. She asks the nurse whether her baby could survive if born today. Based on this chapter, which response is accurate?",
+  opts: [
+    O("At 19 weeks the fetus is below the age of viability given in this chapter, which is 20 weeks.", true, "The chapter sets the age of viability at 20 weeks, when the lungs have matured enough for survival outside the uterus with intensive care. At 19 weeks she is just short of it."),
+    O("At 19 weeks the fetus is well past viability, since viability begins at the start of week 12.", false, "Week 12 is when maternal-fetal circulation and placental attachment are established. It is not the viability point in this chapter."),
+    O("Viability begins at 28 weeks, so a baby born at 25 weeks could not survive either.", false, "The chapter text keys viability at 20 weeks. A table row mentioning 25 weeks does not move the chapter's stated age."),
+    O("Survival at 19 weeks is expected because the eyes open and vernix appears by then.", false, "Eyes opening, vernix, and lanugo are week 25 findings. They are not present at 19 weeks and do not define viability.")
+  ],
+  fw: "Patient teaching — answer from the chapter's stated threshold, not a nearby milestone",
+  tp: "Age of viability in this chapter: 20 weeks, lungs mature enough, NICU care still needed. Do not let the week-25 table row move it." });
+
+BANK.push({ cat: "Nutrition: Key Nutrients — Folic Acid, Iron, Calcium", type: "single",
+  stem: "A client at 8 weeks of gestation tells the nurse, \"I don't like milk and I never drink it.\" Her diet record shows few dairy foods. Which food should the nurse recommend as a good source of calcium for this client?",
+  opts: [
+    O("Dark green leafy vegetables as a regular part of her meals.", true, "Dark green leafy vegetables are a listed calcium source and are the chapter's own answer for a client who does not like milk."),
+    O("Deep red and orange vegetables added to her evening meals.", false, "Red and orange vegetables supply other vitamins, but they are not the calcium source this chapter points to for this client."),
+    O("White bread and white rice served at most of her meals.", false, "Refined breads and rice are poor calcium sources. Fortified grains matter for folic acid, not for meeting calcium needs."),
+    O("Extra servings of meat, poultry, and fish at her meals.", false, "Meats are iron and protein sources in this chapter. They do not replace the calcium this client is missing.")
+  ],
+  fw: "Patient teaching — pick the food from the nutrient's own source list",
+  tp: "Calcium without milk: dark green leafy vegetables, fortified soy milk, fortified orange juice, nuts, and legumes. The milk-hater question always lands on the leafy greens." });
+
+BANK.push({ cat: "Fetal Development: Fertilization, Implantation & Germ Layers", type: "single",
+  stem: "A couple is trying to conceive. The client had unprotected intercourse 3 days before ovulation and asks whether pregnancy is still possible from that timing. Which response should the nurse give?",
+  opts: [
+    O("Yes. Sperm can live up to 5 days, so they can still be present when the ovum is released.", true, "Sperm keep their fertilizing ability for up to 5 days, while the ovum lives only about 24 hours. Intercourse before ovulation can therefore still lead to fertilization."),
+    O("No. Sperm live only about 24 hours, so none would remain by the day of ovulation.", false, "The 24-hour lifespan belongs to the ovum, not the sperm. Swapping the two lifespans is the classic trap in this chapter."),
+    O("Yes, but only because the ovum can survive in the tube for up to 5 full days.", false, "The ovum survives about 24 hours after release. It is the sperm that can wait up to 5 days for it."),
+    O("No. Fertilization can only occur when intercourse happens on the day of ovulation.", false, "Because sperm survive for days, the fertile window opens before ovulation. Limiting it to one day understates the window.")
+  ],
+  fw: "Patient teaching — keep the two gamete lifespans attached to the right cells",
+  tp: "Lifespan pair that exams swap: sperm up to 5 days, ovum 24 hours. Sex up to 5 days before ovulation can still cause pregnancy." });
+
+BANK.push({ cat: "Nutrition: Postpartum & Special Diets", type: "single",
+  stem: "A client who delivered 1 week ago is breastfeeding and well nourished. She asks how many extra calories she should eat each day while she continues to breastfeed. Which response should the nurse give?",
+  opts: [
+    O("Add about 450 to 500 calories a day to a balanced diet.", true, "Well-nourished breastfeeding clients are advised to add 450 to 500 calories a day, along with increased protein and fluids."),
+    O("Add about 340 calories a day, the same as the second trimester.", false, "The 340-calorie increase belongs to the second trimester of pregnancy, not to the breastfeeding period after birth."),
+    O("Add about 452 calories a day, the same as the third trimester.", false, "The 452-calorie figure is the third-trimester increase. Lactation carries its own, higher recommended addition."),
+    O("No extra calories are needed once the baby has been delivered.", false, "Milk production costs energy. A breastfeeding client who adds nothing risks shorting her own nutrition and supply.")
+  ],
+  fw: "Patient teaching — match the calorie number to the stage named in the stem",
+  tp: "Calorie ladder: +340 in the second trimester, +452 in the third, +450 to 500 while breastfeeding. Each number belongs to one stage only." });
+
+BANK.push({ cat: "Fetal Development: Fetal Circulation & Transition at Birth", type: "single",
+  stem: "A student nurse asks how fetal blood gets from the pulmonary artery into the aorta without passing through the lungs. Which explanation should the nurse give about the ductus arteriosus?",
+  opts: [
+    O("It is a vessel linking the pulmonary artery to the aorta, and most blood crosses through it.", true, "The ductus arteriosus connects the pulmonary artery directly to the aorta, so most right-sided blood bypasses the fluid-filled fetal lungs."),
+    O("It is an opening in the wall between the two atria of the fetal heart itself.", false, "The opening between the atria is the foramen ovale. The ductus arteriosus is a separate vessel outside the heart chambers."),
+    O("It is a channel in the liver that returns blood from the placenta to the heart.", false, "The liver channel is the ductus venosus, carrying umbilical vein blood toward the inferior vena cava. It does not touch the pulmonary artery."),
+    O("It is the segment of umbilical vein that runs inside the fetal abdomen.", false, "The umbilical vein carries blood from the placenta to the fetus. The ductus arteriosus sits between two fetal arteries.")
+  ],
+  fw: "Assessment — separate the three shunts by the structures they connect",
+  tp: "Ductus arteriosus: pulmonary artery into aorta. Foramen ovale: atrium to atrium. Ductus venosus: around the liver. Keep the connectors straight." });
+
+BANK.push({ cat: "Nutrition: Weight Gain & Calories", type: "single",
+  stem: "A client at 32 weeks of gestation has gained 19.5 kg (43 lb) so far, well above her recommended range. Her glucose screen is pending and the fetus measures large for gestational age. Which explanation should the nurse reinforce about excessive weight gain?",
+  opts: [
+    O("Gaining far above the range can lead to abnormal fetal growth and labor complications.", true, "Excessive weight gain is linked in this chapter to abnormal fetal growth and complications during labor, which matches this client's large-for-gestational-age fetus."),
+    O("Extra gain is harmless once the pregnancy passes the 30-week point safely.", false, "Late pregnancy is when excess gain shows its effects on fetal size and labor. Passing 30 weeks does not make the extra weight harmless."),
+    O("The main risk of extra gain is that the newborn will be born underweight.", false, "Low birth weight is the risk of too little gain, not too much. Excessive gain pushes growth in the opposite direction."),
+    O("Her gain only matters if her blood pressure also rises above normal.", false, "Blood pressure is a separate concern. Excessive gain carries its own risks for fetal growth and labor even with normal readings.")
+  ],
+  fw: "Patient teaching — pair each direction of abnormal gain with its own outcome",
+  tp: "Gain flips: too much leads to abnormal fetal growth and labor complications; too little leads to a low-birth-weight newborn. Exams swap these constantly." });
+
+BANK.push({ cat: "Fetal Development: Placenta, Membranes & Cord", type: "single",
+  stem: "After a vaginal birth, the nurse inspects the umbilical cord and counts its vessels before documenting. Which finding should the nurse record as the expected vessel pattern?",
+  opts: [
+    O("Two arteries and one vein, cushioned in Wharton jelly.", true, "The normal cord pattern is AVA: two arteries carrying blood away from the fetus and one vein carrying oxygenated blood to the fetus, all cushioned by Wharton jelly."),
+    O("Two veins and one artery, cushioned in Wharton jelly.", false, "The counts are reversed in this option. The single vessel is the vein; the paired vessels are the arteries."),
+    O("One artery and one vein, with no jelly around the vessels.", false, "A two-vessel cord is a variation to report, not the expected pattern, and Wharton jelly normally surrounds the vessels."),
+    O("Three arteries and no vein, surrounded by Wharton jelly.", false, "The cord must contain a vein, since that vessel is the fetus's supply line from the placenta. Three arteries is not a normal pattern.")
+  ],
+  fw: "Assessment — count the vessels and check the pattern against AVA",
+  tp: "AVA: Artery, Vein, Artery. The one vein brings oxygenated blood TO the fetus; the two arteries carry deoxygenated blood AWAY — reversed from the adult pattern." });
+
+BANK.push({ cat: "Nutrition: Key Nutrients — Folic Acid, Iron, Calcium", type: "single",
+  stem: "A client at 26 weeks of gestation has a hemoglobin of 10.4 g/dL. She takes her prescribed iron tablet each morning with a glass of milk and a cup of coffee, and her hemoglobin has not improved. Which instruction should the nurse reinforce?",
+  opts: [
+    O("Take the iron between meals with a glass of orange juice instead.", true, "Iron absorbs best between meals and with a source of vitamin C such as orange juice. Milk and caffeine both interfere with its absorption, which explains the flat hemoglobin."),
+    O("Keep taking the iron with milk so it does not upset her stomach.", false, "A settled stomach is not worth a poorly absorbed dose. Calcium in milk blocks the absorption this client depends on."),
+    O("Take the iron at bedtime with her cup of coffee to help absorption.", false, "Caffeine interferes with iron absorption just as milk does. Moving the same pairing to bedtime changes nothing."),
+    O("Stop the iron until the next visit and rely on red meat alone instead.", false, "Food sources support treatment but do not replace a prescribed supplement for a hemoglobin of 10.4. The pairing, not the tablet, is the problem.")
+  ],
+  fw: "Patient teaching — fix what the dose is taken with before questioning the dose itself",
+  tp: "Iron rules: between meals, with vitamin C to help it in; milk and caffeine keep it out. A flat hemoglobin on iron usually means the pairing is wrong." });
+
+BANK.push({ cat: "Fetal Development: Fertilization, Implantation & Germ Layers", type: "multi",
+  stem: "A nurse is reviewing germ-layer development with a client who is a nursing student. Which statements about the three germ layers are correct? Select all that apply.",
+  opts: [
+    O("Hair, nails, and the outer skin layer develop from the ectoderm.", true, "The ectoderm forms the outer skin layer, oil glands, hair follicles, nails, hair, external sense organs, and the mucous membrane of the mouth and anus."),
+    O("Blood, blood vessels, kidneys, and gonads develop from the mesoderm.", true, "The mesoderm forms true skin, skeleton, bone and cartilage, connective tissue, muscles, blood and blood vessels, kidneys, and gonads."),
+    O("The lining of the bladder and urethra develops from the endoderm.", true, "The endoderm lines the inside passages: the trachea, pharynx and bronchi, the digestive tract, and the bladder and urethra."),
+    O("The skeleton and cartilage develop from the outer ectoderm layer.", false, "Bone and cartilage are mesoderm structures. The ectoderm stays on the outside, forming skin coverings and sense organs."),
+    O("The mucous membrane of the mouth develops from the middle layer.", false, "The mucous membrane of the mouth and anus is an ectoderm derivative. The middle layer builds muscle, bone, and blood instead."),
+    O("The lining of the digestive tract develops from the ectoderm.", false, "Inner linings belong to the endoderm. The digestive tract lining is one of its named derivatives.")
+  ],
+  fw: "Select all that apply — judge each derivative against its own layer",
+  tp: "Germ-layer map: ectoderm is outside and senses, mesoderm is middle with muscle, bone, and blood, endoderm is inner linings. Every wrong option here moves a structure one layer over." });
+
+BANK.push({ cat: "Nutrition: Risk Factors & Dietary Complications", type: "single",
+  stem: "During a prenatal visit, a client at 18 weeks of gestation quietly tells the nurse she has been eating red clay every day for the past month. Her hemoglobin is 10.2 g/dL. Which action should the nurse take first?",
+  opts: [
+    O("Report the finding to the provider and assess her iron status and diet.", true, "Eating nonfood substances is pica. It displaces nutritional food, travels with anemia, and needs provider notification with assessment of iron levels and overall intake."),
+    O("Reassure her that cravings of any kind are normal during pregnancy.", false, "Ordinary food cravings are common, but daily clay eating is a disorder with nutritional consequences, not a craving to wave off."),
+    O("Tell her to switch to eating cornstarch, which is safer than the clay.", false, "Substituting one nonfood substance for another keeps the disorder going and still crowds real food out of the diet."),
+    O("Advise her to add a second prenatal vitamin to make up the difference.", false, "Extra vitamins do not correct the lost food intake or evaluate the anemia. The finding needs reporting and assessment first.")
+  ],
+  fw: "Assessment before implementation — a disorder finding is reported and worked up, not reassured away",
+  tp: "Pica: craving nonfood items such as dirt or red clay. It shrinks the nutritional food actually eaten and pairs with anemia — report it and check the iron picture." });
+
+BANK.push({ cat: "Fetal Development: Milestones & Viability", type: "dropdown",
+  stem: "A nurse is teaching a client at 6 weeks of gestation what is happening in the embryonic period right now.<br>The neural tube, which formed last week, closes during:<br>[[0]]<br><br>The developing baby stops being called an embryo and is called a fetus starting at:<br>[[1]]",
+  blanks: [
+    { o: [
+      O("week 4 of development", true, "The neural tube forms at week 3 and closes at week 4. Failure to close is how neural tube defects such as spina bifida occur."),
+      O("week 6 of development", false, "By week 6 the heart already has four chambers. The neural tube closed two weeks earlier, at week 4."),
+      O("week 8 of development", false, "Week 8 ends the embryonic stage with a distinct human appearance. The neural tube closure happened at week 4.")
+    ] },
+    { o: [
+      O("week 9 of development", true, "The embryonic stage runs from week 2 through week 8. From week 9 until birth, the developing baby is called a fetus."),
+      O("week 6 of development", false, "At week 6 the baby is still an embryo, with a four-chambered heart and forming auditory canal. The name changes at week 9."),
+      O("week 12 of development", false, "By week 12 the placenta and maternal-fetal circulation are established, but the term fetus has applied since week 9.")
+    ] }
+  ],
+  fw: "Assessment — anchor each milestone to its own week before choosing",
+  tp: "Embryonic clock: neural tube forms week 3, closes week 4, heart has four chambers week 6, embryonic stage ends week 8, fetus from week 9." });
+
+BANK.push({ cat: "Nutrition: Postpartum & Special Diets", type: "matrix",
+  scen: "<b>Exhibit — Client with phenylketonuria (PKU), 10 weeks of gestation</b><br>The client resumed a low-phenylalanine diet before conceiving. Her blood phenylalanine level is being monitored. She asks the nurse to review a day of planned meals and habits with her.",
+  stem: "For each planned item, choose whether it is indicated or contraindicated for this client's plan of care.",
+  cols: ["Indicated", "Contraindicated"],
+  rows: [
+    { t: "Continue the low-phenylalanine diet throughout the pregnancy", a: 0, r: "Indicated. The PKU diet is resumed at least 3 months before pregnancy and continued throughout it, because high phenylalanine levels endanger the fetus." },
+    { t: "Monitor her blood phenylalanine levels during the pregnancy", a: 0, r: "Indicated. Blood phenylalanine monitoring through pregnancy is how the team confirms the diet is keeping levels in the safe range." },
+    { t: "Drink a diet soda sweetened with aspartame each afternoon", a: 1, r: "Contraindicated. Aspartame contains phenylalanine and should be avoided by a pregnant client who has PKU." },
+    { t: "Add eggs, meat, and cheese daily to raise her protein intake", a: 1, r: "Contraindicated. Fish, poultry, meat, eggs, nuts, and dairy are high in phenylalanine and must be avoided on this diet despite their protein." },
+    { t: "Choose foods that are naturally low in phenylalanine", a: 0, r: "Indicated. The diet is built from foods low in phenylalanine; that selection rule is the core of her meal planning." }
+  ],
+  fw: "Matrix judgment — every row is tested against the phenylalanine rule",
+  tp: "PKU in pregnancy: diet resumed at least 3 months before conception and kept throughout, blood levels monitored, high-protein foods and aspartame avoided. The fetal stakes are intellectual disability and behavioral problems." });
+
+BANK.push({ cat: "Fetal Development: Fetal Circulation & Transition at Birth", type: "single",
+  stem: "A client asks why her unborn baby's liver does not have to process all the blood coming from the placenta the way an adult liver does. Which explanation should the nurse give about the ductus venosus?",
+  opts: [
+    O("It diverts some of the blood returning from the placenta away from the liver.", true, "The ductus venosus shunts part of the umbilical vein blood past the liver, straight toward the inferior vena cava and heart, since the fetal liver skips most waste processing."),
+    O("It carries blood from the right atrium across into the left atrium of the heart.", false, "Atrium-to-atrium flow is the foramen ovale. The ductus venosus works below the heart, at the liver."),
+    O("It links the pulmonary artery to the aorta so blood can skip the fetal lungs.", false, "That link is the ductus arteriosus. The ductus venosus connects the umbilical return to the vena cava instead."),
+    O("It stores oxygenated blood inside the liver until the baby is born and breathes.", false, "The ductus venosus is a bypass channel, not a storage space. Blood flows through it; it does not pool in the liver.")
+  ],
+  fw: "Assessment — each shunt is named for the organ it bypasses",
+  tp: "Ductus venosus bypasses the liver, carrying umbilical vein blood toward the IVC. It closes functionally when the cord is cut and permanently in about 1 week." });
+
+/* Part 2 — items 21-40 */
+
+BANK.push({ cat: "Nutrition: Weight Gain & Calories", type: "multi",
+  stem: "A nurse is planning the data collection for a client whose weight gain has been inadequate at her last two prenatal visits. Which data should the nurse gather to assess this client's nutritional status? Select all that apply.",
+  opts: [
+    O("A record of everything the client ate during a 24-hour period.", true, "A 24-hour food record gives objective data about actual intake, and its caloric value can be identified item by item."),
+    O("The client's weight at the first visit and at each follow-up visit.", true, "Serial weights are core objective data; the trend, not a single reading, shows whether gain is adequate."),
+    O("Laboratory findings, including hemoglobin and iron levels.", true, "Hgb and iron levels are part of the nutritional data set and reveal deficiencies the diet history may miss."),
+    O("A journal of the client's food habits, patterns, and cravings.", true, "Subjective data from the client's own journal of habits, eating patterns, and cravings completes the intake picture."),
+    O("The newborn's expected weight based on the client's shoe size.", false, "Shoe size has no place in nutritional assessment. Fundal growth and intake data, not body trivia, guide this workup."),
+    O("A record of the partner's daily meals for the same 24 hours.", false, "The partner's intake does not describe the client's nutrition status. Only the client's own record counts here.")
+  ],
+  fw: "Assessment — gather subjective and objective intake data before judging the plan",
+  tp: "Nutrition data set: food journal, questionnaires, health history, serial weights, Hgb and iron levels, and a 24-hour record with caloric values counted." });
+
+BANK.push({ cat: "Fetal Development: Fertilization, Implantation & Germ Layers", type: "matrix",
+  stem: "A nurse is reviewing the germ layers with a group of students after a delivery. For each body part, choose the germ layer it develops from.",
+  cols: ["Ectoderm", "Mesoderm", "Endoderm"],
+  rows: [
+    { t: "Hair follicles and nails", a: 0, r: "Ectoderm. Hair follicles, nails, hair, and the outer skin layer all come from the outer germ layer." },
+    { t: "Skeleton, bone, and cartilage", a: 1, r: "Mesoderm. The middle layer builds the skeleton, bone, cartilage, connective tissue, and muscles." },
+    { t: "Lining of the digestive tract", a: 2, r: "Endoderm. The inner layer lines the digestive tract, the respiratory passages, and the bladder and urethra." },
+    { t: "Kidneys and gonads", a: 1, r: "Mesoderm. Kidneys and gonads develop from the middle layer, along with blood and blood vessels." },
+    { t: "External sense organs", a: 0, r: "Ectoderm. The external sense organs form from the outer layer, with the skin coverings and mouth and anus membranes." }
+  ],
+  fw: "Matrix judgment — outside, middle, and lining structures sort by layer",
+  tp: "Layer check: ectoderm covers and senses, mesoderm builds the frame and the blood, endoderm lines the tubes. One row at a time, no layer does another layer's job." });
+
+BANK.push({ cat: "Nutrition: Key Nutrients — Folic Acid, Iron, Calcium", type: "matrix",
+  stem: "A nurse is teaching a client at 10 weeks of gestation to build meals around this chapter's key nutrients. For each food, choose the nutrient it is a listed source of in this chapter.",
+  cols: ["Folate", "Iron", "Calcium"],
+  rows: [
+    { t: "Seeds added to a salad", a: 0, r: "Folate. Seeds are a listed folate source, along with leafy vegetables, dried peas and beans, and orange juice." },
+    { t: "Poultry served at dinner", a: 1, r: "Iron. Poultry is a listed iron source, with beef liver, red meats, fish, dried peas and beans, and fortified cereals and breads." },
+    { t: "Nuts eaten as a snack", a: 2, r: "Calcium. Nuts are a listed calcium source, along with milk, fortified soy milk, fortified orange juice, legumes, and dark green leafy vegetables." },
+    { t: "Orange juice at breakfast", a: 0, r: "Folate. Orange juice appears on this chapter's folate source list; it is also the vitamin C partner that helps iron absorb." },
+    { t: "Red meat served twice a week", a: 1, r: "Iron. Red meats are a core iron source in this chapter, supporting the increase in maternal red blood cell mass." }
+  ],
+  fw: "Matrix judgment — sort each food by the chapter's own source lists",
+  tp: "Source lists: folate — leafy vegetables, dried peas and beans, seeds, orange juice. Iron — liver, red meats, fish, poultry, fortified grains. Calcium — milk, fortified drinks, nuts, legumes, leafy greens." });
+
+BANK.push({ cat: "Fetal Development: Placenta, Membranes & Cord", type: "multi",
+  stem: "A nurse is teaching a client at 14 weeks of gestation about the placenta that has formed. Which statements about the placenta are correct? Select all that apply.",
+  opts: [
+    O("It makes progesterone, which helps maintain the uterine lining.", true, "Progesterone from the placenta maintains the uterine lining and reduces uterine contractions, protecting the pregnancy."),
+    O("It makes hCG, the hormone that most pregnancy tests detect.", true, "hCG keeps the corpus luteum producing estrogen and progesterone early on, and it is the basis of most pregnancy tests."),
+    O("It makes hPL, which leaves more glucose available for fetal growth.", true, "hPL decreases the mother's insulin sensitivity and glucose use, so more glucose stays available to the fetus for growth."),
+    O("It works as a filter that blocks nicotine and viruses from the fetus.", false, "The placenta is not a barrier. Nicotine, many drugs, and viruses cross it and reach the fetus."),
+    O("It pumps the mother's blood directly into the baby's circulation.", false, "Maternal and fetal blood do not normally mix. Exchange of gases and nutrients happens across a thin membrane at the villi."),
+    O("It stops working once the fetal liver begins making red blood cells.", false, "The placenta keeps exchanging and producing hormones until it is delivered after the baby as the afterbirth.")
+  ],
+  fw: "Select all that apply — hormone jobs are real; barrier and mixing claims are not",
+  tp: "Placenta's four hormones: progesterone, estrogen, hCG, hPL. Its blood rule: the two bloods do not mix — everything trades across a membrane, and most substances cross." });
+
+BANK.push({ cat: "Nutrition: Risk Factors & Dietary Complications", type: "single",
+  stem: "A client at 9 weeks of gestation reports nausea every morning and occasional vomiting. Her weight is stable, urine is negative for ketones, and she asks what she can do at home. Which instruction should the nurse reinforce?",
+  opts: [
+    O("Eat small amounts every 2 to 3 hours and try ginger tea or ginger candies.", true, "Small frequent meals keep the stomach from becoming distended or empty, and ginger in ale, tea, or candies can ease nausea. This is the chapter's home plan for uncomplicated nausea."),
+    O("Eat three large meals a day and drink a full glass of fluid with each meal.", false, "Large meals distend the stomach and worsen nausea, and excessive fluid with meals adds to the problem rather than relieving it."),
+    O("Start an over-the-counter nausea medication tonight and see if it helps.", false, "The chapter is explicit: do not take a medication to control nausea without first checking with the provider."),
+    O("Avoid all food until the nausea passes, then eat one large evening meal.", false, "Long empty stretches make nausea worse, and a single large meal distends the stomach. Small and frequent is the pattern taught.")
+  ],
+  fw: "Patient teaching — match the home remedy to the mild, stable picture in the stem",
+  tp: "Nausea plan: small amounts every 2 to 3 hours, avoid alcohol, caffeine, and fried, fatty, spicy foods, try ginger or peppermint or raspberry tea, and no nausea medication without the provider's okay." });
+
+BANK.push({ cat: "Fetal Development: Fetal Circulation & Transition at Birth", type: "matrix",
+  stem: "A nurse is orienting a new nurse to newborn transition care. For each shunt, choose when its functional closure occurs after birth.",
+  cols: ["Within 2 hours", "Within 15 hours", "When the cord is cut"],
+  rows: [
+    { t: "Foramen ovale", a: 0, r: "Within 2 hours. Once the lungs inflate, right-heart pressure falls and the flap between the atria closes functionally within about 2 hours." },
+    { t: "Ductus arteriosus", a: 1, r: "Within 15 hours. Rising blood oxygen constricts this vessel, and its functional closure takes about 15 hours." },
+    { t: "Ductus venosus", a: 2, r: "When the cord is cut. Flow through this liver bypass stops the moment cord flow stops at clamping." }
+  ],
+  fw: "Matrix judgment — functional closure times belong to one shunt each",
+  tp: "Functional closures: foramen ovale 2 hours, ductus arteriosus 15 hours, ductus venosus at cord cutting. Functional means flow stops; the seal is not yet permanent." });
+
+BANK.push({ cat: "Nutrition: Weight Gain & Calories", type: "dropdown",
+  stem: "A nurse is reinforcing calorie teaching with a client whose pre-pregnancy intake was adequate and whose weight gain is on track.<br>The recommended calorie increase during the second trimester is:<br>[[0]]<br><br>The recommended calorie increase during the third trimester is:<br>[[1]]",
+  blanks: [
+    { o: [
+      O("an increase of 340 calories per day", true, "The second trimester adds 340 calories a day over the pre-pregnancy intake."),
+      O("an increase of 452 calories per day", false, "The 452-calorie increase belongs to the third trimester, not the second. Each trimester carries its own number."),
+      O("no increase in calories per day", false, "No increase describes the first trimester. By the second trimester, growth demands the added 340 calories.")
+    ] },
+    { o: [
+      O("an increase of 452 calories per day", true, "The third trimester adds 452 calories a day, the largest increase of the pregnancy."),
+      O("an increase of 340 calories per day", false, "The 340-calorie increase is the second-trimester figure. The third trimester steps up to 452."),
+      O("an increase of 250 calories per day", false, "No stage of pregnancy in this chapter uses a 250-calorie increase. The taught figures are 340 and 452.")
+    ] }
+  ],
+  fw: "Assessment — attach each calorie figure to its own trimester",
+  tp: "Calorie steps: second trimester +340 a day, third trimester +452 a day. The exam flips these two numbers more than any others in the chapter." });
+
+BANK.push({ cat: "Fetal Development: Fertilization, Implantation & Germ Layers", type: "dropdown",
+  stem: "A nurse is reviewing early development with a client who had a positive pregnancy test today.<br>The morula enters the uterus on about:<br>[[0]]<br><br>The yolk sac, which forms on day 9, makes red blood cells for about:<br>[[1]]",
+  blanks: [
+    { o: [
+      O("day 3 after fertilization", true, "The morula, the solid ball of cells, enters the uterus on day 3 and floats there another 2 to 4 days before implanting as a blastocyst."),
+      O("day 9 after fertilization", false, "Day 9 is when the yolk sac forms inside the blastocyst. The morula arrived in the uterus six days earlier."),
+      O("day 1 after fertilization", false, "On day 1 the zygote is just beginning cleavage in the tube. It reaches the uterus as a morula on day 3.")
+    ] },
+    { o: [
+      O("6 weeks, until the liver takes over", true, "The yolk sac starts red blood cell production and keeps the job for about the first 6 weeks, until the fetal liver takes over."),
+      O("9 days, until the cord is formed", false, "The yolk sac forms on day 9 but works far longer than 9 days. Its blood-making role lasts about 6 weeks."),
+      O("20 weeks, until the bone marrow starts", false, "Bone marrow takes over blood formation much later, around week 29 in the milestone table. The yolk sac hands off to the liver at about 6 weeks.")
+    ] }
+  ],
+  fw: "Assessment — early-development days and weeks each belong to one event",
+  tp: "Early clock: morula enters the uterus day 3, floats 2 to 4 days, yolk sac forms day 9 and makes red cells about 6 weeks until the liver takes over." });
+
+BANK.push({ cat: "Nutrition: Key Nutrients — Folic Acid, Iron, Calcium", type: "dropdown",
+  stem: "A client at 24 weeks of gestation is prescribed an iron supplement and asks how to take it so it works best.<br>Iron is best absorbed when it is taken:<br>[[0]]<br><br>The drink that helps iron absorption by providing vitamin C is:<br>[[1]]<br><br>Two things that interfere with iron absorption are:<br>[[2]]",
+  blanks: [
+    { o: [
+      O("between meals, on a relatively empty stomach", true, "Iron is best absorbed between meals. Food in the stomach, especially dairy, cuts into how much of the dose gets in."),
+      O("with a full meal that includes cheese and yogurt", false, "Dairy calcium interferes with iron absorption. Taking the dose with a dairy-heavy meal is the pattern that fails clients."),
+      O("at the same time as the prenatal calcium tablet", false, "Calcium competes with iron for absorption. The two supplements are separated, not stacked in the same swallow.")
+    ] },
+    { o: [
+      O("orange juice with the dose", true, "A source of vitamin C, such as orange juice, given with the iron improves how much of it is absorbed."),
+      O("a glass of milk with the dose", false, "Milk interferes with iron absorption. It is the most common wrong partner clients choose for this tablet."),
+      O("a cup of coffee with the dose", false, "Caffeine interferes with iron absorption, so coffee is kept away from the dose rather than paired with it.")
+    ] },
+    { o: [
+      O("milk and caffeine", true, "This chapter names milk and caffeine as the two interferers with iron supplement absorption."),
+      O("orange juice and water", false, "Orange juice helps absorption and water is neutral. Neither one interferes with the dose."),
+      O("fiber and protein foods", false, "Fiber and protein are not the named interferers here. The pair to teach is milk and caffeine.")
+    ] }
+  ],
+  fw: "Patient teaching — the absorption rule has a helper and two blockers",
+  tp: "Iron absorption triangle: between meals is best, vitamin C helps it in, milk and caffeine keep it out. All three parts get tested." });
+
+BANK.push({ cat: "Fetal Development: Milestones & Viability", type: "single",
+  stem: "A client at 6 weeks of gestation has an ultrasound and asks what has formed inside the embryo by now. Which finding should the nurse tell her is expected at week 6?",
+  opts: [
+    O("The heart has all four chambers, and the auditory canal is forming.", true, "By week 6 the heart has all four chambers, the auditory canal is present, the eye is obvious, and the nasal cavity and upper lip have formed."),
+    O("The eyes have opened, and vernix is covering the fetal skin.", false, "Eyes opening and vernix caseosa are week 25 findings. At week 6 the fetus is 11 to 13 mm long and far from that stage."),
+    O("The fetus is sucking and swallowing amniotic fluid on its own.", false, "Sucking and swallowing appear in the week 17 row of the milestone table. At week 6 the structures are just being built."),
+    O("Brown fat has formed, and the lungs have begun making surfactant.", false, "Brown fat and the start of surfactant production belong to week 25. Week 6 is an organ-building week, not a fat-storage one.")
+  ],
+  fw: "Assessment — place the finding on the milestone table before answering",
+  tp: "Week 6: four-chambered heart, auditory canal, obvious eye, nasal cavity and upper lip. Vernix, brown fat, and surfactant are week 25 — a full trimester later." });
+
+BANK.push({ cat: "Nutrition: Postpartum & Special Diets", type: "single",
+  stem: "A client with phenylketonuria (PKU) tells the nurse she hopes to become pregnant within the year and asks when she should restart her special diet. Which response should the nurse give?",
+  opts: [
+    O("Resume the PKU diet at least 3 months before pregnancy and continue it throughout.", true, "The diet must be resumed for at least 3 months prior to pregnancy and continued through it, because high phenylalanine levels can cause intellectual disability and behavioral problems in the fetus."),
+    O("Start the PKU diet as soon as a pregnancy test turns positive at home.", false, "Waiting for a positive test leaves the earliest weeks of development unprotected. The diet precedes conception by months, not days."),
+    O("Follow the PKU diet only during the last trimester, when the brain grows.", false, "Phenylalanine endangers development across the pregnancy, not just late in it. The diet runs before conception and throughout."),
+    O("No diet is needed if she takes a standard prenatal vitamin every day.", false, "Vitamins do not lower phenylalanine. Only restricting high-phenylalanine foods controls the level this fetus is exposed to.")
+  ],
+  fw: "Health promotion — the protective window opens before conception",
+  tp: "PKU clock: diet back on at least 3 months before pregnancy, kept throughout, blood phenylalanine monitored. High-protein foods and aspartame stay off the menu." });
+
+BANK.push({ cat: "Fetal Development: Fetal Circulation & Transition at Birth", type: "dropdown",
+  stem: "A nurse is preparing a teaching sheet on how the fetal shunts seal after birth.<br>The foramen ovale is permanently closed by:<br>[[0]]<br><br>The ductus arteriosus is permanently closed in about:<br>[[1]]<br><br>The ductus venosus is permanently closed in about:<br>[[2]]",
+  blanks: [
+    { o: [
+      O("3 months after birth", true, "The foramen ovale closes functionally within 2 hours, but its permanent closure takes until about 3 months, after which the spot is the fossa ovalis."),
+      O("3 weeks after birth", false, "Three weeks is the permanent closure time of the ductus arteriosus. The atrial opening takes longer, about 3 months."),
+      O("1 week after birth", false, "One week is the permanent closure time of the ductus venosus. The foramen ovale is the slowest of the three to seal.")
+    ] },
+    { o: [
+      O("3 weeks after birth", true, "The ductus arteriosus closes functionally within 15 hours as oxygen rises, and permanently in about 3 weeks, becoming the ligamentum arteriosum."),
+      O("3 months after birth", false, "Three months belongs to the foramen ovale. The arterial duct seals permanently much sooner, in about 3 weeks."),
+      O("2 hours after birth", false, "Two hours is only the functional closure of the foramen ovale. No shunt is permanently sealed that quickly.")
+    ] },
+    { o: [
+      O("1 week after birth", true, "The ductus venosus closes functionally when the cord is cut and permanently in about 1 week, becoming the ligamentum venosum."),
+      O("15 hours after birth", false, "Fifteen hours is the functional closure of the ductus arteriosus, not the permanent closure of the venous duct."),
+      O("3 months after birth", false, "The venous duct is the fastest to seal permanently, at about 1 week. Three months is the foramen ovale's timeline.")
+    ] }
+  ],
+  fw: "Assessment — permanent times are slower than functional times for every shunt",
+  tp: "Permanent closures: foramen ovale by 3 months, ductus arteriosus about 3 weeks, ductus venosus about 1 week. Functional stops flow; permanent seals it." });
+
+BANK.push({ cat: "Nutrition: Weight Gain & Calories", type: "single",
+  stem: "A client at 22 weeks of gestation has gained only 0.9 kg (2 lb) since conception. She reports eating one meal a day because of her work schedule. The fetus measures small on ultrasound. Which risk should the nurse explain is linked to inability to gain weight in pregnancy?",
+  opts: [
+    O("The newborn may be born with a low birth weight.", true, "Inability to gain weight in pregnancy is linked in this chapter to low birth weight of the newborn, and this fetus is already measuring small."),
+    O("The newborn may grow too large for a vaginal birth.", false, "Oversized growth is the risk on the excessive-gain side. This client sits on the opposite side of the gain chart."),
+    O("Labor is more likely to be complicated by the extra weight.", false, "Labor complications from weight belong to excessive gain. This client's problem is intake that cannot support fetal growth."),
+    O("The placenta will enlarge to make up for the missed meals.", false, "An enlarged placenta is linked to maternal diabetes in this chapter, not to skipped meals. A small placenta pairs with undernutrition instead.")
+  ],
+  fw: "Assessment — too little gain and too much gain carry opposite risks",
+  tp: "The other flip: inability to gain weight points to a low-birth-weight newborn. One meal a day at 22 weeks with a 2 lb total gain needs a diet workup and provider follow-up." });
+
+BANK.push({ cat: "Fetal Development: Fertilization, Implantation & Germ Layers", type: "single",
+  stem: "Both members of a couple are carriers of the same recessive disorder. Their first child has the disorder, and they ask whether the next baby is now less likely to have it since it already happened once. Which response should the nurse give?",
+  opts: [
+    O("Each pregnancy carries the same odds: 25% the child has it, 50% carrier, 25% neither.", true, "Carrier-by-carrier odds reset with every pregnancy. One affected child does not lower or raise the 25/50/25 split for the next baby."),
+    O("The next baby is safe, because the 25% chance was already used by the first child.", false, "Genetic odds are not spent by one pregnancy. Each conception is an independent event with the same probabilities."),
+    O("The next baby now has a 50% chance of having the disorder itself.", false, "Fifty percent is the carrier chance in this pairing, not the chance of having the disorder. The disorder chance stays at 25%."),
+    O("Only their sons can inherit it, so a daughter would remove the worry.", false, "This recessive pairing on an autosome gives the same odds to sons and daughters. Sex does not change the 25/50/25 split.")
+  ],
+  fw: "Patient teaching — independent events keep the same odds every time",
+  tp: "Carrier × carrier: 25% has it, 50% carrier, 25% no gene — with EACH pregnancy, no matter what happened before. A dominant trait from one parent displays in about 50%." });
+
+BANK.push({ cat: "Nutrition: Key Nutrients — Folic Acid, Iron, Calcium", type: "calc",
+  stem: "A 17-year-old client at 16 weeks of gestation needs 1,300 mg of calcium per day because she is under 19 years of age. Her 24-hour diet record shows she took in 750 mg of calcium from food. How many milligrams of calcium per day is she still short of her requirement? (Enter the number only.)",
+  ans: 550, unit: "mg/day",
+  fw: "Calculation — subtract actual intake from the age-based requirement",
+  tp: "Adolescent calcium rule: 1,300 mg a day under age 19, versus 1,000 mg for ages 19 to 50. Here, 1,300 minus 750 leaves a 550 mg daily gap to close with food or supplements." });
+
+BANK.push({ cat: "Fetal Development: Placenta, Membranes & Cord", type: "dropdown",
+  stem: "A nurse is labeling a diagram of the fetal membranes and fluids for a prenatal class.<br>The OUTER membrane, which develops from the trophoblast, is the:<br>[[0]]<br><br>The INNER membrane, which forms the boundary of the amniotic cavity, is the:<br>[[1]]<br><br>The expected amniotic fluid volume at 37 weeks is about:<br>[[2]]",
+  blanks: [
+    { o: [
+      O("chorion", true, "The chorion is the thick outer membrane. It develops from the trophoblast and its villi form the fetal portion of the placenta."),
+      O("amnion", false, "The amnion is the thin inner membrane. The outer position belongs to the chorion."),
+      O("decidua", false, "The decidua is the uterine lining after implantation, a maternal tissue. The outer fetal membrane is the chorion.")
+    ] },
+    { o: [
+      O("amnion", true, "The amnion is the inner membrane. It envelops and protects the embryo and forms the boundary of the amniotic cavity."),
+      O("chorion", false, "The chorion sits outside the amnion and envelops it. Inner and outer are the pair this chapter loves to swap."),
+      O("yolk sac", false, "The yolk sac is a separate early structure that makes red blood cells. It is not a membrane lining the cavity.")
+    ] }
+    ,
+    { o: [
+      O("1000 mL", true, "Amniotic fluid volume grows from 30 mL at 10 weeks to 350 mL at 20 weeks and about 1000 mL at 37 weeks."),
+      O("350 mL", false, "350 mL is the volume at 20 weeks. By 37 weeks the expected volume is about 1000 mL."),
+      O("400 mL", false, "400 mL is the amount the fetus swallows per day late in pregnancy, not the total volume in the sac.")
+    ] }
+  ],
+  fw: "Assessment — membrane position and fluid volume each have one right home",
+  tp: "Membranes: chorion outside from the trophoblast, amnion inside protecting the embryo; together they are the amniotic sac. Fluid curve: 30, 350, 1000 mL." });
+
+BANK.push({ cat: "Nutrition: Risk Factors & Dietary Complications", type: "single",
+  stem: "A client at 28 weeks of gestation who takes an iron supplement reports hard stools and straining for the past week. Which instruction set should the nurse reinforce for this client's constipation?",
+  opts: [
+    O("Increase fluids, add fiber from fruits, vegetables, and whole grains, and stay physically active.", true, "The chapter's constipation plan is fluid, fiber, and activity. Fruits, vegetables, and whole grains supply the fiber, and the iron supplement itself can add to the problem."),
+    O("Stop the iron supplement until the stools soften, then restart it at half the dose.", false, "Stopping a prescribed supplement on her own trades anemia for comfort. Constipation is managed alongside the iron, not by dropping it."),
+    O("Cut back on fluids so the stools become smaller and easier to pass.", false, "Less fluid makes stools harder, not easier. Constipation teaching pushes fluid intake up, never down."),
+    O("Take a stimulant laxative every night without telling the provider.", false, "Self-treating with nightly laxatives is not the chapter's plan. A stool softener may be added for iron-related constipation, through the provider.")
+  ],
+  fw: "Patient teaching — treat the side effect without abandoning the treatment",
+  tp: "Constipation in pregnancy: more fluid, physical activity, extra fiber. Iron makes it worse, and a stool softener may be added — the iron itself keeps going." });
+
+BANK.push({ cat: "Fetal Development: Fetal Circulation & Transition at Birth", type: "single",
+  stem: "A newborn delivered by a very rapid cesarean birth is 1 hour old with a respiratory rate of 68/min, nasal flaring, and an oxygen saturation of 88%. The nurse knows this delivery type leaves retained lung fluid. Which action should the nurse take first?",
+  opts: [
+    O("Support lung expansion, monitor oxygenation closely, and notify the provider of the findings.", true, "Retained lung fluid after a rapid or cesarean birth cuts oxygen intake, and low oxygen can keep the ductus arteriosus open or reopen a shunt. Supporting expansion and escalating the abnormal findings come first."),
+    O("Reassure the parents that fast breathing is expected and recheck in 4 hours.", false, "A rate of 68 with flaring and 88% saturation is respiratory distress, not a finding to watch for hours. Distress in the first hours can reopen a functionally closed shunt."),
+    O("Feed the newborn a full bottle to settle the breathing before assessing further.", false, "A distressed newborn is not fed first; feeding risks aspiration and delays the airway and oxygen work this baby needs."),
+    O("Place the newborn prone and unmonitored so the fluid can drain out by gravity.", false, "Position alone does not treat retained fluid, and an unmonitored distressed newborn is unsafe. Monitoring and provider notification are required.")
+  ],
+  fw: "ABCs — breathing and oxygen findings in the first hours outrank reassurance",
+  tp: "Rapid or cesarean birth means less lung squeeze, more retained fluid, less oxygen in. Low oxygen keeps the ductus arteriosus open — watch breathing and saturation closely in the first hours." });
+
+BANK.push({ cat: "Nutrition: Postpartum & Special Diets", type: "single",
+  stem: "A client with gestational diabetes asks the nurse how her eating plan changes now. Her glucose readings run above target after meals, and she eats dessert most nights. Which instruction set should the nurse reinforce?",
+  opts: [
+    O("Monitor carbohydrate intake, limit sweets and desserts, and meet with a registered dietitian.", true, "Both preexisting and gestational diabetes call for carbohydrate monitoring, keeping glucose in target range, limiting sweets and desserts, and dietitian involvement."),
+    O("Skip breakfast each day so the later meals have less effect on glucose.", false, "Skipping meals destabilizes glucose rather than controlling it. The plan manages carbohydrate amount and timing, not meal elimination."),
+    O("Replace meals with fruit juice whenever her glucose reads above target.", false, "Juice is a concentrated carbohydrate that raises glucose quickly. It is a treatment for low readings, not a meal plan for high ones."),
+    O("Eat unlimited protein and fat so carbohydrates never need counting.", false, "Carbohydrate monitoring stays central in diabetes nutrition. Unlimited anything is not the plan this chapter teaches.")
+  ],
+  fw: "Patient teaching — the diabetes plan controls carbohydrate, it does not delete meals",
+  tp: "Diabetes in pregnancy, preexisting or gestational: monitor carbohydrates, keep glucose in target range, limit sweets and desserts, and get the dietitian involved." });
+
+BANK.push({ cat: "Fetal Development: Fertilization, Implantation & Germ Layers", type: "single",
+  stem: "A client looking at an early ultrasound report reads that the embryo is at the morula stage and asks whether the baby has grown much since fertilization. Which explanation should the nurse give about cleavage?",
+  opts: [
+    O("During cleavage the cells divide and get smaller, so the total size does not increase.", true, "Cleavage is rapid mitotic division during the trip through the tube. The overall size stays the same while the cells themselves become smaller, forming the solid ball called the morula."),
+    O("Each division doubles the size, so the morula is many times larger than the zygote.", false, "Growth in size is not what cleavage does. The cell number climbs while the total size holds steady."),
+    O("The morula is the single first cell formed when the sperm meets the ovum.", false, "That single first cell is the zygote. The morula comes later, after several rounds of division."),
+    O("Cleavage begins only after the blastocyst has implanted in the uterine wall.", false, "Cleavage starts in the tube right after fertilization and produces the morula by the time it enters the uterus on day 3, before implantation.")
+  ],
+  fw: "Patient teaching — separate cell number from total size in early division",
+  tp: "Cleavage trap: more cells, same size, smaller cells. Order: zygote, cleavage, morula (solid ball, day 3 into the uterus), blastocyst, implantation." });
+
+/* Part 3 — items 41-54, then the NGN case (55-60, grp ngn1) */
+
+BANK.push({ cat: "Nutrition: Weight Gain & Calories", type: "calc",
+  stem: "A client in her third trimester ate about 2,000 calories per day before pregnancy, which met her needs. She asks what her daily calorie target should be now, in the third trimester. (Enter the number only.)",
+  ans: 2452, unit: "calories/day",
+  fw: "Calculation — add the trimester increase to the pre-pregnancy baseline",
+  tp: "Third-trimester math: baseline plus 452. Here, 2,000 plus 452 equals 2,452 calories a day. Using the second-trimester 340 here is the classic slip." });
+
+BANK.push({ cat: "Fetal Development: Placenta, Membranes & Cord", type: "single",
+  stem: "An ultrasound at 30 weeks of gestation shows amniotic fluid volume well below the expected curve for this age. The client asks what having too little fluid could mean for her baby. Which explanation should the nurse give?",
+  opts: [
+    O("The fluid cushions the fetus and cord and leaves room to move and grow, and too little shrinks that protection.", true, "Amniotic fluid keeps the temperature even, prevents adhesion, supports symmetrical growth, gives buoyancy and movement, and cushions the fetus and cord. Too little fluid puts the cushion and movement jobs at risk."),
+    O("The fluid is only there to be swallowed, so a low volume mainly affects fetal nutrition.", false, "Swallowing is one exchange, not the fluid's purpose. Its jobs are temperature, protection from adhesion, growth, movement, and cushioning."),
+    O("A low volume at 30 weeks is expected, since the fluid normally falls after 20 weeks.", false, "The volume curve rises: 350 mL at 20 weeks toward about 1000 mL at 37 weeks. A volume well below the curve is a deviation, not the pattern."),
+    O("Too little fluid protects the cord by keeping the fetus pressed still against the wall.", false, "Stillness is not protection. Without the fluid cushion, the fetus and cord are less protected, not more.")
+  ],
+  fw: "Patient teaching — connect the abnormal volume to the jobs the fluid performs",
+  tp: "Fluid jobs: even temperature, no adhesion to skin, symmetrical growth, buoyancy and movement, cushion for fetus and cord. Too little is oligohydramnios; too much is polyhydramnios." });
+
+BANK.push({ cat: "Nutrition: Key Nutrients — Folic Acid, Iron, Calcium", type: "single",
+  stem: "A client at 12 weeks of gestation tells the nurse she never took folic acid before pregnancy and stopped her vitamins at week 5 because of nausea. She is anxious after reading about spine defects. Which statement by the nurse is accurate about her situation?",
+  opts: [
+    O("Folic acid matters most before and in the earliest weeks, because the neural tube closes at week 4.", true, "Folate prevents neural tube defects, and the tube closes at week 4, often before a pregnancy is known. That timing is why preconception intake is stressed; the provider will plan appropriate follow-up screening for this client."),
+    O("Starting folic acid at week 12 gives the same protection as starting before conception.", false, "The structure folate protects closed eight weeks ago. Later intake still supports health, but it cannot reopen that window."),
+    O("Her risk comes from low calcium, since spine defects are a bone-formation problem.", false, "Calcium builds bones and teeth, but the defect tied to a vitamin deficiency in this chapter is the neural tube defect tied to folate."),
+    O("The nausea at week 5 means the folate she took had already done its full job.", false, "She stopped at week 5 and took none before conception, so the earliest closure window was largely uncovered. Reassuring her otherwise misstates the timing.")
+  ],
+  fw: "Health promotion — prevention windows close on the embryo's schedule, not the client's",
+  tp: "Folate and the neural tube: the tube closes at week 4. Folic acid is prevention that must start before conception — 400 mcg childbearing, 600 mcg pregnant — not a treatment started later." });
+
+BANK.push({ cat: "Fetal Development: Fetal Circulation & Transition at Birth", type: "order",
+  stem: "A nurse is teaching a prenatal class the path one drop of fetal blood takes from the placenta through the fetal heart. Place the steps in the order the blood travels.",
+  items: [
+    { t: "Blood enters the fetus through the umbilical vein", r: "The umbilical vein is the entry point, carrying oxygenated blood and nutrients from the placenta to the fetus." },
+    { t: "Part of the blood bypasses the liver through the ductus venosus", r: "About half the blood goes to the liver and the rest takes the ductus venosus shortcut toward the inferior vena cava." },
+    { t: "Blood reaches the right atrium of the fetal heart", r: "From the vena cava, the blood enters the right atrium, the receiving chamber on the right side." },
+    { t: "Most blood crosses the foramen ovale into the left atrium", r: "Most right-atrial blood crosses the foramen ovale into the left atrium instead of going down to the lungs." },
+    { t: "Blood is pumped from the left side out to the fetal body", r: "Left-sided blood is ejected into the aorta and distributed to the body, completing the bypass of the lungs." }
+  ],
+  fw: "Nursing process — follow the pathway in the direction the blood actually flows",
+  tp: "Pathway: umbilical vein, ductus venosus past the liver, vena cava, right atrium, foramen ovale, left atrium, out to the body. Learn it as one road." });
+
+BANK.push({ cat: "Nutrition: Risk Factors & Dietary Complications", type: "dropdown",
+  stem: "A nurse is reviewing a client's 24-hour record: three large coffees, one glass of water, and two sodas, totaling about 400 mg of caffeine for the day.<br>The daily caffeine intake this chapter recommends staying at or below is:<br>[[0]]<br><br>Excessive caffeine intake can contribute to:<br>[[1]]<br><br>The recommended fluid intake is:<br>[[2]]",
+  blanks: [
+    { o: [
+      O("300 mg of caffeine per day", true, "The recommended limit is no more than 300 mg of caffeine a day. This client, at about 400 mg, is over it."),
+      O("500 mg of caffeine per day", false, "No stage in this chapter allows 500 mg. The ceiling taught here is 300 mg a day."),
+      O("100 mg of caffeine per day", false, "The chapter does not set the ceiling that low. Its stated limit is 300 mg a day.")
+    ] },
+    { o: [
+      O("intrauterine growth restriction", true, "Excessive caffeine intake can contribute to infertility, spontaneous abortion, or intrauterine growth restriction."),
+      O("neural tube defects in the fetus", false, "Neural tube defects are the folate-deficiency outcome. Caffeine excess is tied to growth restriction and pregnancy loss instead."),
+      O("low calcium absorption in the mother", false, "Calcium problems in this chapter come from low intake, not caffeine. Caffeine's named harm here is to iron absorption and, in excess, to fetal growth.")
+    ] },
+    { o: [
+      O("8 to 10 glasses (2.3 L) of fluid a day", true, "The recommendation is 8 to 10 glasses, about 2.3 L, of fluid daily, with water and milk the preferred fluids."),
+      O("4 to 5 glasses (1 L) of fluid a day", false, "That is roughly half the recommended intake. Pregnancy fluid needs run 8 to 10 glasses a day."),
+      O("as much fluid as possible, with no upper guide", false, "The chapter gives a target range, 8 to 10 glasses. Unlimited intake is not the teaching.")
+    ] }
+  ],
+  fw: "Assessment — numbers in a diet record are judged against the chapter's limits",
+  tp: "Fluid and caffeine pair: 8 to 10 glasses (2.3 L) of fluid a day, caffeine at or under 300 mg a day. Excess caffeine risks infertility, spontaneous abortion, and IUGR. Alcohol: abstain completely." });
+
+BANK.push({ cat: "Fetal Development: Fertilization, Implantation & Germ Layers", type: "order",
+  stem: "A nurse is putting a teaching timeline in order for a client who just had a positive pregnancy test. Place the early development events in the order they occur.",
+  items: [
+    { t: "A sperm penetrates an ovum in the outer third of the fallopian tube", r: "Fertilization happens in the outer third of the tube, where the sperm penetrates and unites with the ovum." },
+    { t: "The zygote divides as it travels, with the cells getting smaller", r: "Cleavage follows fertilization: rapid division during the trip, with no increase in total size." },
+    { t: "A solid ball of cells called the morula enters the uterus", r: "The morula is the solid ball stage, and it enters the uterus on about day 3." },
+    { t: "A cavity forms and the stage becomes the blastocyst", r: "After floating in the uterus for 2 to 4 days, the ball hollows into the blastocyst with its inner cell mass." },
+    { t: "The blastocyst burrows into the upper posterior uterine wall", r: "Implantation is last in this sequence: the blastocyst embeds in the upper posterior wall, and the lining becomes the decidua." }
+  ],
+  fw: "Nursing process — sequence is the content being tested, event by event",
+  tp: "Early order: fertilization in the outer third of the tube, cleavage during travel, morula into the uterus, blastocyst, implantation in the upper posterior wall." });
+
+BANK.push({ cat: "Nutrition: Postpartum & Special Diets", type: "single",
+  stem: "A client at 30 weeks of gestation tells the nurse she lost her job, has a 4-year-old at home, and is running out of food money before the end of each month. Which referral should the nurse discuss with the charge nurse for this client?",
+  opts: [
+    O("Women, Infants, and Children (WIC), the federally funded nutrition program.", true, "WIC is the federally funded state program that provides nutrition support to pregnant clients and their children up to 5 years old, which covers both this client and her 4-year-old."),
+    O("A hospital meal-delivery service that serves only clients after discharge.", false, "Post-discharge meal services do not address a pregnant client's ongoing food access, and they exclude her young child entirely."),
+    O("The newborn nursery supply program that starts after the baby is born.", false, "Waiting until after birth leaves this pregnancy unsupported for its last 10 weeks. WIC starts during pregnancy."),
+    O("A school lunch program for the 4-year-old, with nothing for the client.", false, "Her child is below school age, and the client herself needs support now. WIC covers both of them in one referral.")
+  ],
+  fw: "Maslow — food access is a basic need that outranks later teaching",
+  tp: "WIC: federally funded, state-run, for pregnant clients and children up to 5 years old. Inability to purchase food is a named risk factor, and this is its named answer." });
+
+BANK.push({ cat: "Fetal Development: Placenta, Membranes & Cord", type: "single",
+  stem: "At a delivery, the nurse notes the placenta is much smaller than expected. The mother had poor weight gain and reported eating very little through the pregnancy. Which connection should the nurse recognize and report?",
+  opts: [
+    O("A small placenta is linked in this chapter to undernutrition and chronic low oxygen.", true, "A small placenta is linked to stress, undernutrition, steroid exposure, or chronic hypoxia. This mother's poor intake and gain fit the undernutrition link, so the finding is reported for follow-up."),
+    O("A small placenta is the expected finding when the mother gains little weight.", false, "Expected at term is a placenta weighing about a sixth of the infant's weight. Small is a deviation with named causes, not a normal variant."),
+    O("A small placenta points to maternal diabetes as the most likely explanation.", false, "Diabetes is linked to an enlarged placenta, the opposite finding. Size clues point in opposite directions for these two conditions."),
+    O("Placental size has no connection to the mother's nutrition during pregnancy.", false, "The chapter ties placental size to maternal conditions directly: small with undernutrition and stress, enlarged with diabetes.")
+  ],
+  fw: "Assessment — size findings are clues that point in a direction, not trivia",
+  tp: "Placenta size flips: enlarged may signal maternal diabetes; small links to stress, undernutrition, steroid exposure, or chronic hypoxia. Normal term placenta weighs about 1/6 of the infant." });
+
+BANK.push({ cat: "Nutrition: Risk Factors & Dietary Complications", type: "single",
+  stem: "A client who follows a strict vegetarian diet is at 14 weeks of gestation. Her diet record shows mostly grains and fruit, and she takes no supplements. Which set of nutrients should the nurse identify as at risk in this client's diet?",
+  opts: [
+    O("Protein, calcium, iron, zinc, and vitamin B12.", true, "A vegetarian diet in pregnancy can run low in exactly this set: protein, calcium, iron, zinc, and vitamin B12. Each one needs a food or supplement plan."),
+    O("Vitamin C, folate, fiber, and potassium only.", false, "Plant-heavy diets are usually rich in vitamin C, folate, and fiber. The gaps in a vegetarian diet are the animal-source nutrients in the correct option."),
+    O("Sodium, caffeine, and total calories above all.", false, "Sodium and caffeine are items to limit, not nutrients at risk of deficiency. Calories matter, but they are not the named set here."),
+    O("Vitamin D, vitamin A, and fluoride as the main gaps.", false, "Those are not the deficiencies this chapter attaches to a vegetarian diet. The taught set is protein, calcium, iron, zinc, and B12.")
+  ],
+  fw: "Assessment — name the gap set for the diet pattern in the stem",
+  tp: "Vegetarian gap set, word for word: protein, calcium, iron, zinc, and vitamin B12. Plant diets cover folate and fiber well — the risk sits with the animal-source nutrients." });
+
+BANK.push({ cat: "Fetal Development: Milestones & Viability", type: "matrix",
+  stem: "A nurse is checking a series of ultrasound reports against the fetal milestone table. For each finding, choose the week at which it is expected.",
+  cols: ["Week 17", "Week 25", "Week 29", "Week 36"],
+  rows: [
+    { t: "Genitalia seen on ultrasound, bones ossified, no subcutaneous fat", a: 0, r: "Week 17. Genitalia and leg movements show on ultrasound, bones are ossified, the fetus sucks and swallows, and there is still no subcutaneous fat under the thin skin." },
+    { t: "Eyes open, vernix and lanugo present, surfactant production begins", a: 1, r: "Week 25. Eyes open, vernix caseosa and lanugo appear, brown fat forms, and the lungs begin making surfactant." },
+    { t: "Bone marrow takes over blood formation, subcutaneous fat present", a: 2, r: "Week 29. The position is a stable cephalic one, the CNS is functioning, subcutaneous fat is present, and bone marrow takes over blood formation." },
+    { t: "Surfactant surges, grasp reflex present, skin pink and smooth", a: 3, r: "Week 36. Skin is pink and smooth, the grasp reflex is present, head and abdomen circumferences match, and surfactant surges." }
+  ],
+  fw: "Matrix judgment — each milestone cluster belongs to exactly one week",
+  tp: "Milestone anchors: 17 — genitalia, no fat. 25 — eyes open, vernix, surfactant begins. 29 — marrow takes over, fat present. 36 — surfactant surge, grasp reflex." });
+
+BANK.push({ cat: "Nutrition: Postpartum & Special Diets", type: "dropdown",
+  stem: "A nurse is reinforcing postpartum nutrition teaching with a client who plans to breastfeed her newborn.<br>While breastfeeding, she should increase her intake of:<br>[[0]]<br><br>While breastfeeding, she should avoid:<br>[[1]]<br><br>If she cannot consume enough dietary calcium, she should:<br>[[2]]",
+  blanks: [
+    { o: [
+      O("protein and calories, with more oral fluids", true, "A lactating client's plan increases protein and calorie intake on a well-balanced diet and increases oral fluids."),
+      O("caffeine and salty snacks, with fewer fluids", false, "Caffeine is limited, not increased, in the lactation plan, and fluids go up rather than down."),
+      O("iron tablets only, with no change in food intake", false, "Supplements alone do not run a lactation plan. Protein, calories, and fluids all increase in the diet itself.")
+    ] },
+    { o: [
+      O("alcohol and caffeine", true, "The postpartum teaching for a lactating client is to avoid alcohol and caffeine, and to avoid foods that do not agree with the newborn."),
+      O("fruits and whole grains", false, "Fruits and whole grains supply fiber and nutrients this client needs. They are encouraged foods, not avoided ones."),
+      O("foods high in calcium", false, "Calcium stays important after birth for this client. Avoiding it would work against the plan, not for it.")
+    ] },
+    { o: [
+      O("take calcium supplements", true, "If a lactating client cannot consume an adequate amount of dietary calcium, calcium supplements are the chapter's answer."),
+      O("stop breastfeeding until her diet improves", false, "Breastfeeding is not stopped for a calcium gap that supplements can close. The supplement is the fix, not weaning."),
+      O("double her fluid intake instead of supplementing", false, "Fluids support milk production but carry no calcium. A calcium gap is closed with calcium, from food or supplements.")
+    ] }
+  ],
+  fw: "Patient teaching — each blank is one line of the lactation plan",
+  tp: "Lactation plan: more protein, calories, and fluids; avoid alcohol and caffeine; skip foods that disagree with the newborn; calcium supplements when dietary calcium falls short. Not breastfeeding: resume the previous well-balanced diet." });
+
+BANK.push({ cat: "Fetal Development: Placenta, Membranes & Cord", type: "single",
+  stem: "During a cord examination at birth, a student asks why the cord vessels do not collapse or kink when the cord bends. Which explanation should the nurse give?",
+  opts: [
+    O("Wharton jelly covers and cushions the vessels and keeps them separated.", true, "Wharton jelly is the tissue that covers and cushions the cord vessels and keeps them separated, protecting flow through the roughly 55 cm cord."),
+    O("The amniotic fluid inside the cord holds the vessels open from within.", false, "Amniotic fluid surrounds the cord; it is not inside it. The cushion inside the cord is Wharton jelly."),
+    O("The two arteries twist around the vein tightly enough to hold it open.", false, "Twisting alone would threaten flow, not protect it. The jelly between the vessels is what cushions and separates them."),
+    O("A thin layer of chorion wraps each vessel and keeps them apart.", false, "The chorion is a fetal membrane around the sac, not a wrapping inside the cord. Vessel protection inside the cord is the jelly's job.")
+  ],
+  fw: "Assessment — name the structure by the job it performs",
+  tp: "Wharton jelly: covers, cushions, and separates the cord vessels. Cord facts that travel with it: about 55 cm long, AVA pattern, vein in and arteries out." });
+
+BANK.push({ cat: "Fetal Development: Fertilization, Implantation & Germ Layers", type: "single",
+  stem: "A client who is pregnant with her second child asks why this baby is a girl when her first was a boy, and whether her body decided the sex this time. Which explanation should the nurse give?",
+  opts: [
+    O("The ovum always contributes an X, and the sperm contributes either an X or a Y, which sets the sex.", true, "Sex is set at fertilization. The ovum always gives an X chromosome; the sperm gives an X for a girl or a Y for a boy, so the sperm determines the sex."),
+    O("The ovum contributes a Y when the mother is older, which produces a girl.", false, "The ovum never carries a Y. It always contributes an X, at any maternal age."),
+    O("The sex is decided at implantation by the wall of the uterus where it lands.", false, "Sex is fixed at fertilization, before the blastocyst ever reaches the uterus. Implantation site plays no role in it."),
+    O("Hormones in the first trimester switch the sex after the organs begin forming.", false, "Sex organs form later, around week 8, following the chromosome set fixed at fertilization. Hormones do not switch it.")
+  ],
+  fw: "Patient teaching — the deciding contribution comes from one named parent",
+  tp: "Sex determination: ovum always X, sperm X or Y — the father decides. Set at fertilization, not at implantation and not by hormones." });
+
+BANK.push({ cat: "Nutrition: Key Nutrients — Folic Acid, Iron, Calcium", type: "single",
+  stem: "A client at 20 weeks of gestation taking an iron supplement reports dark stools and mild constipation and says she plans to stop the tablet. Which response should the nurse give?",
+  opts: [
+    O("Dark stools are expected with iron; keep taking it, and a stool softener can be added for the constipation.", true, "Dark stools are an expected effect of iron, and constipation is common with it. A stool softener might be added to ease the constipation rather than stopping the supplement."),
+    O("Dark stools mean the iron is bleeding her stomach, so she should stop it today.", false, "Dark stool color is the iron itself showing in the stool, an expected effect. It is not, by itself, a bleeding alarm."),
+    O("She should take the iron only on days when her stools look normal colored.", false, "Skipping doses around an expected effect leaves the anemia untreated. The supplement is taken daily as prescribed."),
+    O("Switching to taking the iron with milk will fix both the color and the stools.", false, "Milk blocks iron absorption. It would trade a cosmetic concern for a treatment failure.")
+  ],
+  fw: "Patient teaching — expected effects are managed, not treated as emergencies",
+  tp: "Iron side-effect pair: dark stools expected, constipation managed with a stool softener if needed. Neither one is a reason to stop a prescribed supplement." });
+
+/* ===== NGN CASE STUDY (items 55-60, grp ngn1) — adolescent with pica, anemia, late folate ===== */
+var NGN_SCEN = "<b>NGN Case — Client: 17-year-old, G1P0, at 16 weeks of gestation</b><br>First prenatal visit was at 12 weeks. Data today: BP 110/68 mm Hg, HR 88/min, temp 36.9 C. Weight gain since conception: 1 lb. Hemoglobin 10.1 g/dL, iron level low. Diet record: chips, soda (about 350 mg caffeine/day), few vegetables, little meat. She eats red clay daily, takes her iron tablet with a glass of milk when she remembers it, and started folic acid only at week 12. Urinalysis: negative for glucose and protein. Ultrasound today: fetus measures appropriately for 16 weeks; spine visualized and appears closed.";
+
+BANK.push({ cat: "Nutrition: Risk Factors & Dietary Complications", type: "multi", grp: "ngn1",
+  scen: NGN_SCEN,
+  stem: "Case 1 of 6 — Recognize cues: Which of the following findings in this client's data should the nurse identify as concerning and requiring follow-up? Select all that apply.",
+  opts: [
+    O("Hemoglobin of 10.1 g/dL with a low iron level.", true, "A hemoglobin of 10.1 with low iron in pregnancy is anemia, a concerning cue that fits her diet and her clay eating."),
+    O("Eating red clay every day.", true, "Daily clay eating is pica. It displaces nutritional food and travels with iron deficiency, so it is a cue to act on."),
+    O("Total weight gain of 1 lb by 16 weeks.", true, "By 16 weeks she should be past the 2 to 4 lb first-trimester gain and adding about 1 lb a week. One pound total is inadequate."),
+    O("Caffeine intake of about 350 mg per day.", true, "Her intake passes the recommended ceiling of 300 mg a day, and excess caffeine can contribute to growth restriction."),
+    O("Blood pressure of 110/68 mm Hg.", false, "This is a normal blood pressure. It carries no concern in this data set and needs no follow-up as a problem."),
+    O("Urinalysis negative for glucose and protein.", false, "Negative glucose and protein are reassuring results. They are the expected findings, not cues of a problem.")
+  ],
+  fw: "Clinical judgment — recognizing cues: separate the abnormal findings from the normal ones",
+  tp: "Case cue set: anemia, pica, 1 lb total gain, caffeine over the limit, iron taken with milk, folate started late. The normal BP and negative urine are planted reassurance." });
+
+BANK.push({ cat: "Nutrition: Key Nutrients — Folic Acid, Iron, Calcium", type: "dropdown", grp: "ngn1",
+  scen: NGN_SCEN,
+  stem: "Case 2 of 6 — Analyze cues: Complete the nurse's analysis of this client's data.<br>The pattern of anemia, clay eating, and poor intake most likely indicates:<br>[[0]]<br><br>The fetal structure whose closing window passed before her folic acid began is:<br>[[1]]",
+  blanks: [
+    { o: [
+      O("iron deficiency tied to pica and a diet low in iron-rich foods", true, "Low hemoglobin and low iron, daily clay eating that displaces food, little meat in the diet, and iron taken with milk all point one way: iron deficiency fed by pica and poor intake."),
+      O("calcium deficiency from her low intake of dairy foods", false, "Her dairy intake is low, but calcium deficiency does not explain a low hemoglobin and low iron level. The labs name the missing nutrient."),
+      O("protein deficiency shown by her negative urine protein", false, "Negative urine protein is a normal finding, not a deficiency marker. It does not explain the anemia pattern in these labs.")
+    ] },
+    { o: [
+      O("the neural tube, which closes at week 4", true, "The neural tube closes at week 4. Her folic acid began at week 12, eight weeks after that window closed, which is the timing concern in this case even though today's spine imaging looks reassuring."),
+      O("the heart chambers, which finish forming at week 6", false, "The four-chambered heart forms at week 6, but folic acid protects the neural tube, not the heart chambers."),
+      O("the germ layers, which appear after implantation", false, "The germ layers form right after implantation, but they are not the folate-sensitive structure. Folate's structure is the neural tube.")
+    ] }
+  ],
+  fw: "Clinical judgment — analyzing cues: let the labs name the deficiency and the calendar name the risk",
+  tp: "Analysis: the anemia is iron deficiency driven by pica, poor intake, and milk blocking her iron dose. The folate issue is a closed window — neural tube, week 4 — which is why starting at week 12 cannot undo it." });
+
+BANK.push({ cat: "Nutrition: Risk Factors & Dietary Complications", type: "single", grp: "ngn1",
+  scen: NGN_SCEN,
+  stem: "Case 3 of 6 — Prioritize: The nurse reviews the data before the provider sees the client. Which action should the nurse take first?",
+  opts: [
+    O("Report the hemoglobin, iron level, and daily clay eating to the provider.", true, "Anemia with daily pica is the finding set that needs provider direction first: it drives the iron plan, further workup, and the referrals this client needs today."),
+    O("Teach her to take the iron tablet with milk so she remembers it daily.", false, "Milk blocks iron absorption. Building her routine around milk would deepen the deficiency this visit is meant to correct."),
+    O("Reassure her that the ultrasound looks fine and no changes are needed.", false, "A reassuring ultrasound does not treat anemia, pica, poor gain, or excess caffeine. Reassurance here would end the visit with every problem untouched."),
+    O("Schedule her next routine visit in 4 weeks and hand her a diet pamphlet.", false, "A pamphlet and a month of waiting are not a response to a hemoglobin of 10.1 with daily clay eating. The provider needs this data today.")
+  ],
+  fw: "Prioritization — report the abnormal pattern before routine teaching or scheduling",
+  tp: "Priority in this case is escalation of the pattern, not a handout: anemia plus pica plus poor gain goes to the provider first, and the teaching plan follows from it." });
+
+BANK.push({ cat: "Fetal Development: Milestones & Viability", type: "matrix", grp: "ngn1",
+  scen: NGN_SCEN + "<br><br><b>Update:</b> The provider prescribes an iron supplement schedule, dietitian referral, and a follow-up growth ultrasound. The nurse builds the teaching and monitoring plan with the client.",
+  stem: "Case 4 of 6 — Generate solutions: For each planned action, choose whether it is indicated or contraindicated for this client.",
+  cols: ["Indicated", "Contraindicated"],
+  rows: [
+    { t: "Have her keep a 24-hour record of everything she eats and drinks", a: 0, r: "Indicated. A 24-hour record gives objective intake data and lets the nurse, dietitian, or client count the caloric value of each item." },
+    { t: "Teach her to take iron between meals with orange juice", a: 0, r: "Indicated. Iron absorbs best between meals with a vitamin C source. This replaces her milk pairing, which blocks absorption." },
+    { t: "Discuss a WIC referral to help with food access", a: 0, r: "Indicated. She is a pregnant adolescent with poor intake; WIC provides nutrition support to pregnant clients and children up to age 5." },
+    { t: "Schedule follow-up ultrasounds to track fetal growth", a: 0, r: "Indicated. Poor maternal gain and anemia put fetal growth at risk for low birth weight, so growth is tracked against the milestones for her weeks." },
+    { t: "Tell her to double her folic acid dose to make up for starting late", a: 1, r: "Contraindicated. Doubling a dose is not prescribed teaching, and extra folate now cannot reopen the week-4 neural tube window. Doses change only by provider order." },
+    { t: "Advise her to keep eating clay but add a second iron tablet", a: 1, r: "Contraindicated. Clay eating displaces food and is part of the problem. The plan addresses the pica itself rather than medicating around it." }
+  ],
+  fw: "Matrix judgment — solutions must fix the cause, not decorate it",
+  tp: "Working plan: diet record, dietitian, iron with juice between meals, WIC, growth ultrasounds. Not in the plan: doubling folate on her own or accepting the clay and adding tablets." });
+
+BANK.push({ cat: "Fetal Development: Milestones & Viability", type: "single", grp: "ngn1",
+  scen: NGN_SCEN + "<br><br><b>Update — 24 weeks of gestation:</b> She stopped eating clay for 2 weeks but started again last week. Hemoglobin is now 9.2 g/dL. She reports dizziness when she stands. Today's ultrasound shows the fetus measuring about 2 weeks behind dates, with growth slowing since the 16-week scan.",
+  stem: "Case 5 of 6 — Take action: Which action should the nurse take now?",
+  opts: [
+    O("Notify the provider promptly of the falling hemoglobin and slowing fetal growth.", true, "A hemoglobin dropping to 9.2 with dizziness, resumed pica, and a fetus now measuring 2 weeks behind is a worsening pattern in both mother and fetus. It goes to the provider promptly, not at the next routine visit."),
+    O("Reassure her that dizziness is common and recheck everything in 4 weeks.", false, "Dizziness beside a falling hemoglobin is a symptom of worsening anemia, and the growth slowdown adds a fetal concern. Waiting a month abandons both trends."),
+    O("Tell her the growth lag is expected because she is a small teenager herself.", false, "Her age explains her risk, not the finding. A fetus falling 2 weeks behind with slowing growth is a deviation to escalate, whatever the mother's size."),
+    O("Advise her to rest at home and double her iron tablets until the dizziness stops.", false, "Doubling a prescribed dose on her own is unsafe teaching, and rest does not evaluate why the hemoglobin and the growth are both falling.")
+  ],
+  fw: "ABCs and escalation — two worsening trends together outrank any single reassurance",
+  tp: "Escalation rule in this case: mother worse (hemoglobin 9.2, dizzy, pica back) plus fetus worse (2 weeks behind, slowing) equals provider notification now." });
+
+BANK.push({ cat: "Fetal Development: Milestones & Viability", type: "single", grp: "ngn1",
+  scen: NGN_SCEN + "<br><br><b>Update — 32 weeks of gestation:</b> With dietitian support and WIC foods at home, she has not eaten clay for 6 weeks and takes iron with orange juice. Hemoglobin is 11.4 g/dL. She has gained about 1 lb per week since week 24. Ultrasound shows fetal growth back on the expected curve, with subcutaneous fat present and the fetus in a stable cephalic position.",
+  stem: "Case 6 of 6 — Evaluate: Which conclusion should the nurse draw from these data?",
+  opts: [
+    O("The plan is working, so continue the iron routine, diet support, and growth monitoring.", true, "Every trend reversed together: hemoglobin up to 11.4, pica stopped for 6 weeks, gain at the expected weekly rate, and fetal growth back on curve with week-appropriate findings. Working means continue, not stop."),
+    O("The anemia has resolved, so the iron and diet support can both be stopped today.", false, "A hemoglobin of 11.4 shows response, not a finished course. Stopping the routine that produced the improvement invites the pattern back."),
+    O("The fetus catching up means the earlier growth lag was never a real concern.", false, "The lag was real and was the reason for escalation. Improvement after intervention confirms the concern was acted on correctly."),
+    O("Her weight gain rate this month means she is now gaining excessively.", false, "About 1 lb per week in the second and third trimesters is the expected rate. This is the target pattern, not excess.")
+  ],
+  fw: "Clinical judgment — evaluating outcomes: judge the whole trend, then keep what worked",
+  tp: "Evaluation: hemoglobin, behavior, gain rate, and fetal growth all improved together, and the fetus shows the fat and position expected near this age. Continue the plan and the monitoring." });
+
+
+/* ============ ENGINE (ES5) ============ */
+var Q = [];
+var S = { screen: "start", mode: "practice", shuf: true, cur: 0, resp: [], touched: [], checked: [], flag: [], review: false, onlyMissed: false };
+
+function $(id) { return document.getElementById(id); }
+function shuffle(a) { var i, j, t; for (i = a.length - 1; i > 0; i--) { j = Math.floor(Math.random() * (i + 1)); t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function copy(o) { return JSON.parse(JSON.stringify(o)); }
+function letter(i) { return String.fromCharCode(65 + i); }
+
+function build() {
+  var units = [], gmap = {}, i, k, q, flat = [];
+  for (i = 0; i < BANK.length; i++) {
+    q = copy(BANK[i]);
+    if (q.grp) {
+      if (!gmap[q.grp]) { gmap[q.grp] = []; units.push(gmap[q.grp]); }
+      gmap[q.grp].push(q);
+    } else { units.push([q]); }
+  }
+  if (S.shuf) { shuffle(units); }
+  for (i = 0; i < units.length; i++) { for (k = 0; k < units[i].length; k++) { flat.push(units[i][k]); } }
+  Q = flat;
+  S.resp = []; S.touched = []; S.checked = []; S.flag = [];
+  for (i = 0; i < Q.length; i++) {
+    q = Q[i];
+    S.touched.push(false); S.checked.push(false); S.flag.push(false);
+    if (q.type === "single") { shuffle(q.opts); S.resp.push(-1); }
+    else if (q.type === "multi") { shuffle(q.opts); S.resp.push(falseArr(q.opts.length)); }
+    else if (q.type === "order") {
+      var n = q.items.length, p = [], t, tries = 0, same;
+      for (k = 0; k < n; k++) { p.push(k); }
+      if (S.shuf) {
+        do { shuffle(p); same = true; for (k = 0; k < n; k++) { if (p[k] !== k) { same = false; } } tries++; } while (same && tries < 20);
+      } else { p.reverse(); }
+      S.resp.push(p);
+    }
+    else if (q.type === "calc") { S.resp.push(""); }
+    else if (q.type === "dropdown") {
+      var d = [];
+      for (k = 0; k < q.blanks.length; k++) { shuffle(q.blanks[k].o); d.push(-1); }
+      S.resp.push(d);
+    }
+    else { var m = []; for (k = 0; k < q.rows.length; k++) { m.push(-1); } S.resp.push(m); }
+  }
+}
+function falseArr(n) { var a = [], i; for (i = 0; i < n; i++) { a.push(false); } return a; }
+
+function isAnswered(i) {
+  var q = Q[i], r = S.resp[i], k;
+  if (q.type === "single") { return r >= 0; }
+  if (q.type === "calc") { return r !== "" && r !== null && r !== undefined; }
+  if (q.type === "multi") { for (k = 0; k < r.length; k++) { if (r[k]) { return true; } } return false; }
+  if (q.type === "order") { return S.touched[i]; }
+  for (k = 0; k < r.length; k++) { if (r[k] < 0) { return false; } }
+  return true;
+}
+function score(i) {
+  var q = Q[i], r = S.resp[i], k, s = 0, tot = 0, hit = 0, wr = 0;
+  if (q.type === "single") { return (r >= 0 && q.opts[r].c) ? 1 : 0; }
+  if (q.type === "calc") { var v = parseFloat(r); return (!isNaN(v) && Math.abs(v - q.ans) < 0.051) ? 1 : 0; }
+  if (q.type === "multi") {
+    for (k = 0; k < q.opts.length; k++) { if (q.opts[k].c) { tot++; } if (r[k]) { if (q.opts[k].c) { hit++; } else { wr++; } } }
+    return Math.max(0, (hit - wr) / tot);
+  }
+  if (q.type === "order") { for (k = 0; k < r.length; k++) { if (r[k] === k) { s++; } } return s / r.length; }
+  if (q.type === "dropdown") { for (k = 0; k < q.blanks.length; k++) { if (r[k] >= 0 && q.blanks[k].o[r[k]].c) { s++; } } return s / q.blanks.length; }
+  for (k = 0; k < q.rows.length; k++) { if (r[k] === q.rows[k].a) { s++; } }
+  return s / q.rows.length;
+}
+function isLocked() { return S.review || (S.mode === "practice" && S.checked[S.cur]); }
+function showFb() { return S.review || (S.mode === "practice" && S.checked[S.cur]); }
+
+/* ---------- screens ---------- */
+function renderStart() {
+  var counts = {}, i, k, h = "", kt = {};
+  for (i = 0; i < CATS.length; i++) { counts[CATS[i]] = 0; }
+  for (i = 0; i < BANK.length; i++) {
+    counts[BANK[i].cat]++;
+    if (BANK[i].kt) { for (k = 0; k < BANK[i].kt.length; k++) { kt[BANK[i].kt[k]] = (kt[BANK[i].kt[k]] || 0) + 1; } }
+  }
+  h += '<div class="wrap"><div class="card">';
+  h += '<h1>OB Chapter 4 — CMS Predicted</h1>';
+  h += '<div class="sub">Brutal mode | CMS-predicted style, Chapter 4 only: built from Leifer Chapter 4 (Fetal Development) + ATI Maternal Newborn Chapter 4 (Nutrition During Pregnancy), ATI 2023 (12.0) + 2026 (13.0) sets | ' + BANK.length + ' questions</div>';
+  h += '<h2>Question blueprint</h2><table class="bp"><tr><th>Content area</th><th>Questions</th></tr>';
+  for (i = 0; i < CATS.length; i++) { h += '<tr><td>' + CATS[i] + '</td><td>' + counts[CATS[i]] + '</td></tr>'; }
+  h += '<tr><td><b>Total</b></td><td><b>' + BANK.length + '</b></td></tr></table>';
+  h += '<div class="small" style="margin-top:6px"><b>Item formats:</b> single best answer, select all that apply, ordering, dropdown sentences, and matching tables. Select-all, ordering, dropdown, and matching items earn partial credit.</div>';
+  h += '<h2>Mode</h2>';
+  h += '<label class="modebox"><input type="radio" name="mode" value="practice" checked> <b>Practice mode</b><br><span class="small">Check each answer and see rationales right away.</span></label>';
+  h += '<label class="modebox"><input type="radio" name="mode" value="exam"> <b>Exam mode</b><br><span class="small">No feedback until you finish. Full review afterward.</span></label>';
+  h += '<label class="modebox"><input type="checkbox" id="shf" checked> <b>Shuffle</b> question order and answer choices<br><span class="small">Case-study questions stay together. Answer choices always shuffle, even when question shuffle is off.</span></label>';
+  h += '<button class="btn" onclick="startTest()">Start test</button>';
+  h += '</div></div>';
+  $("app").innerHTML = h;
+  window.scrollTo(0, 0);
+}
+
+function startTest() {
+  var ms = document.getElementsByName("mode"), i;
+  for (i = 0; i < ms.length; i++) { if (ms[i].checked) { S.mode = ms[i].value; } }
+  S.shuf = $("shf").checked;
+  build();
+  S.cur = 0; S.review = false; S.onlyMissed = false; S.screen = "quiz";
+  renderShell();
+  renderQ();
+}
+
+function renderShell() {
+  var h = '<div class="top"><div class="pb"><div class="pf" id="pf"></div></div><div id="pt"></div></div>';
+  h += '<div class="wrap"><div id="qarea"></div><div class="card"><div class="small" style="margin-bottom:6px">Question navigator</div><div class="nav" id="nav"></div></div></div>';
+  h += '<div class="bot" id="bot"></div>';
+  $("app").innerHTML = h;
+}
+
+function answeredCount() { var c = 0, i; for (i = 0; i < Q.length; i++) { if (isAnswered(i)) { c++; } } return c; }
+function flagCount() { var c = 0, i; for (i = 0; i < Q.length; i++) { if (S.flag[i]) { c++; } } return c; }
+
+function updateBars() {
+  var a = answeredCount(), n = Q.length, i, h = "", cls, pts = 0, cnt = 0, tot = 0;
+  $("pf").style.width = Math.round(a / n * 100) + "%";
+  $("pt").innerHTML = (S.review ? "Review mode" : (S.mode === "practice" ? "Practice mode" : "Exam mode")) + " | Question " + (S.cur + 1) + " of " + n + " | Answered " + a + " of " + n;
+  for (i = 0; i < n; i++) {
+    cls = "";
+    if (S.review) { var sc = score(i); cls = sc === 1 ? "ok" : (sc > 0 ? "part" : "bad"); }
+    else if (isAnswered(i)) { cls = "ans"; }
+    if (S.flag[i]) { cls += " fl"; }
+    if (i === S.cur) { cls += " cur"; }
+    h += '<button class="' + cls + '" onclick="goTo(' + i + ')">' + (i + 1) + '</button>';
+  }
+  $("nav").innerHTML = h;
+  var b = "";
+  if (S.review) {
+    for (i = 0; i < n; i++) { tot += score(i); }
+    b = 'Final score: ' + tot.toFixed(1) + ' / ' + n + ' (' + Math.round(tot / n * 100) + '%) &nbsp; <button class="btn ghost" style="padding:6px 12px;font-size:13px;margin:0" onclick="renderResult()">Results</button>';
+  } else if (S.mode === "practice") {
+    for (i = 0; i < n; i++) { if (S.checked[i]) { pts += score(i); cnt++; } }
+    b = cnt ? ('Running score: ' + pts.toFixed(1) + ' / ' + cnt + ' (' + Math.round(pts / cnt * 100) + '%) | Flagged ' + flagCount()) : ('Checked 0 | Flagged ' + flagCount());
+  } else {
+    b = 'Answered ' + a + ' of ' + n + ' | Flagged ' + flagCount();
+  }
+  $("bot").innerHTML = b;
+}
+
+function typeText(t) {
+  if (t === "single") { return "Select the best answer."; }
+  if (t === "multi") { return "Select all that apply."; }
+  if (t === "order") { return "Arrange the items in the correct order using the arrows."; }
+  if (t === "dropdown") { return "Choose the best option for each blank."; }
+  if (t === "calc") { return "Calculate and enter the number."; }
+  return "Choose the best match for each item.";
+}
+
+function renderQ() {
+  var i = S.cur, q = Q[i], r = S.resp[i], fb = showFb(), lock = isLocked(), h = "", k, o, cls;
+  h += '<div class="card"><div class="qh"><span class="qn">Question ' + (i + 1) + ' of ' + Q.length + '</span><span class="chip">' + q.cat + '</span>';
+  h += '<button class="flag' + (S.flag[i] ? ' on' : '') + '" onclick="toggleFlag()">' + (S.flag[i] ? 'Flagged' : 'Flag') + '</button></div>';
+  if (q.scen) { h += '<div class="scen">' + q.scen + '</div>'; }
+  h += '<div class="qt">' + typeText(q.type) + '</div>';
+
+  if (q.type === "single") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < q.opts.length; k++) {
+      o = q.opts[k]; cls = "opt" + (r === k ? " sel" : "");
+      if (fb) { if (o.c) { cls += " good"; } else if (r === k) { cls += " bad"; } }
+      h += '<div class="' + cls + '" onclick="pickS(' + k + ')"><span class="lt">' + letter(k) + '</span><span class="ot">' + o.t;
+      if (fb) { h += '<span class="rat">' + (o.c ? 'Correct. ' : (r === k ? 'Your answer. ' : '')) + o.r + '</span>'; }
+      h += '</span></div>';
+    }
+  } else if (q.type === "multi") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < q.opts.length; k++) {
+      o = q.opts[k]; cls = "opt" + (r[k] ? " sel" : "");
+      if (fb) { if (o.c && r[k]) { cls += " good"; } else if (o.c && !r[k]) { cls += " miss"; } else if (!o.c && r[k]) { cls += " bad"; } }
+      h += '<div class="' + cls + '" onclick="pickM(' + k + ')"><span class="lt">' + (r[k] ? '&#10003;' : letter(k)) + '</span><span class="ot">' + o.t;
+      if (fb) { h += '<span class="rat">' + (o.c ? (r[k] ? 'Correct. ' : 'Missed - this is correct. ') : (r[k] ? 'Incorrect choice. ' : 'Not correct. ')) + o.r + '</span>'; }
+      h += '</span></div>';
+    }
+  } else if (q.type === "order") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < r.length; k++) {
+      cls = "oi"; if (fb) { cls += (r[k] === k ? " good" : " bad"); }
+      h += '<div class="' + cls + '"><span class="num">' + (k + 1) + '</span><span class="ot">' + q.items[r[k]].t + '</span>';
+      if (!lock) { h += '<button onclick="mv(' + k + ',-1)">&#9650;</button><button onclick="mv(' + k + ',1)">&#9660;</button>'; }
+      h += '</div>';
+    }
+    if (fb) {
+      h += '<div class="small" style="margin:8px 0 4px"><b>Correct order:</b></div>';
+      for (k = 0; k < q.items.length; k++) { h += '<div class="fbx">' + (k + 1) + '. ' + q.items[k].t + ' - ' + q.items[k].r + '</div>'; }
+    }
+  } else if (q.type === "dropdown") {
+    var st = q.stem, b, sel, j, bo;
+    for (b = 0; b < q.blanks.length; b++) {
+      cls = ""; if (fb) { cls = (r[b] >= 0 && q.blanks[b].o[r[b]].c) ? "good" : "bad"; }
+      sel = '<select class="' + cls + '"' + (lock ? ' disabled' : '') + ' onchange="pickD(' + b + ',this.value)"><option value="-1">Select...</option>';
+      for (j = 0; j < q.blanks[b].o.length; j++) { sel += '<option value="' + j + '"' + (r[b] === j ? ' selected' : '') + '>' + q.blanks[b].o[j].t + '</option>'; }
+      sel += '</select>';
+      st = st.replace('[[' + b + ']]', sel);
+    }
+    h += '<div class="ddstem">' + st + '</div>';
+    if (fb) {
+      for (b = 0; b < q.blanks.length; b++) {
+        h += '<div class="small" style="margin-top:6px"><b>Blank ' + (b + 1) + '</b></div>';
+        for (j = 0; j < q.blanks[b].o.length; j++) {
+          bo = q.blanks[b].o[j];
+          h += '<div class="fbx">' + (bo.c ? 'Correct: ' : (r[b] === j ? 'Your choice: ' : '')) + bo.t + ' - ' + bo.r + '</div>';
+        }
+      }
+    }
+  } else if (q.type === "calc") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    h += '<div><input class="calcinput" type="number" step="any" inputmode="decimal" value="' + (r === "" || r === null ? "" : r) + '"' + (lock ? ' disabled' : '') + ' oninput="pickC(this.value)"> <span style="font-size:16px">' + q.unit + '</span></div>';
+    if (fb) { h += '<div class="fbx" style="margin-top:8px">Correct answer: ' + q.ans + ' ' + q.unit + '</div>'; }
+  } else {
+    h += '<div class="stem">' + q.stem + '</div><div class="leg">';
+    for (k = 0; k < q.cols.length; k++) { h += '<div><b>' + letter(k) + '.</b> ' + q.cols[k] + '</div>'; }
+    h += '</div>';
+    for (k = 0; k < q.rows.length; k++) {
+      cls = "mrow"; if (fb) { cls += (r[k] === q.rows[k].a ? " good" : " bad"); }
+      h += '<div class="' + cls + '"><span class="mt">' + q.rows[k].t + '</span><select' + (lock ? ' disabled' : '') + ' onchange="pickX(' + k + ',this.value)"><option value="-1">Select</option>';
+      for (j = 0; j < q.cols.length; j++) { h += '<option value="' + j + '"' + (r[k] === j ? ' selected' : '') + '>' + letter(j) + '</option>'; }
+      h += '</select></div>';
+      if (fb) { h += '<div class="fbx">Answer: ' + letter(q.rows[k].a) + ' - ' + q.rows[k].r + '</div>'; }
+    }
+  }
+
+  if (fb) {
+    var sc = score(i);
+    h += '<div class="res ' + (sc === 1 ? 'ok' : (sc > 0 ? 'part' : 'no')) + '">' + (sc === 1 ? 'Correct' : (sc > 0 ? 'Partial credit' : 'Incorrect')) + ' - ' + sc.toFixed(2) + ' / 1</div>';
+    h += '<div class="tp"><b>Teaching point:</b> ' + q.tp + '</div>';
+    h += '<div class="fw"><b>Priority framework:</b> ' + q.fw + '</div>';
+  }
+
+  h += '<div>';
+  h += '<button class="btn ghost" onclick="step(-1)">Back</button>';
+  if (!S.review && S.mode === "practice" && !S.checked[i]) { h += '<button class="btn alt" onclick="checkAns()">Check answer</button>'; }
+  if (!S.review && i === Q.length - 1) { h += '<button class="btn" onclick="finish()">Finish and score</button>'; }
+  else { h += '<button class="btn" onclick="step(1)">Next</button>'; }
+  h += '</div></div>';
+  $("qarea").innerHTML = h;
+  updateBars();
+}
+
+/* ---------- interactions ---------- */
+function pickC(v) { if (isLocked()) { return; } S.resp[S.cur] = v; updateBars(); }
+function pickS(k) { if (isLocked()) { return; } S.resp[S.cur] = k; renderQ(); }
+function pickM(k) { if (isLocked()) { return; } S.resp[S.cur][k] = !S.resp[S.cur][k]; renderQ(); }
+function pickD(b, v) { if (isLocked()) { return; } S.resp[S.cur][b] = parseInt(v, 10); renderQ(); }
+function pickX(rw, v) { if (isLocked()) { return; } S.resp[S.cur][rw] = parseInt(v, 10); renderQ(); }
+function mv(pos, d) {
+  var r = S.resp[S.cur], t, np = pos + d;
+  if (isLocked() || np < 0 || np >= r.length) { return; }
+  t = r[pos]; r[pos] = r[np]; r[np] = t; S.touched[S.cur] = true; renderQ();
+}
+function toggleFlag() { S.flag[S.cur] = !S.flag[S.cur]; renderQ(); }
+function checkAns() {
+  var i = S.cur;
+  if (Q[i].type === "order") { S.touched[i] = true; }
+  if (!isAnswered(i)) { alert("Select or complete your answer first."); return; }
+  S.checked[i] = true; renderQ();
+}
+function goTo(i) { S.cur = i; renderQ(); window.scrollTo(0, 0); }
+function step(d) {
+  var n = S.cur + d;
+  while (n >= 0 && n < Q.length && S.review && S.onlyMissed && score(n) === 1) { n += d; }
+  if (n < 0 || n >= Q.length) { return; }
+  S.cur = n; renderQ(); window.scrollTo(0, 0);
+}
+function finish() {
+  var un = Q.length - answeredCount();
+  if (un > 0 && !confirm(un + " question(s) are unanswered. Finish anyway?")) { return; }
+  renderResult();
+}
+
+function renderResult() {
+  var i, tot = 0, n = Q.length, cat = {}, h = "", c, fullyCorrect = 0;
+  S.screen = "result"; S.review = false;
+  for (i = 0; i < CATS.length; i++) { cat[CATS[i]] = { p: 0, n: 0 }; }
+  for (i = 0; i < n; i++) { var sc = score(i); tot += sc; cat[Q[i].cat].p += sc; cat[Q[i].cat].n++; if (sc === 1) { fullyCorrect++; } }
+  h += '<div class="wrap"><div class="card"><h1>Results</h1>';
+  h += '<div class="big">' + Math.round(tot / n * 100) + '%</div>';
+  h += '<div class="sub">' + tot.toFixed(1) + ' of ' + n + ' points (partial credit included) | ' + fullyCorrect + ' fully correct</div>';
+  h += '<h2>By content area</h2>';
+  for (i = 0; i < CATS.length; i++) {
+    c = cat[CATS[i]];
+    h += '<div class="small">' + CATS[i] + ': ' + c.p.toFixed(1) + ' / ' + c.n + ' (' + Math.round(c.p / c.n * 100) + '%)</div><div class="cb"><div style="width:' + Math.round(c.p / c.n * 100) + '%"></div></div>';
+  }
+  h += '<button class="btn" onclick="startReview(false)">Review all</button>';
+  h += '<button class="btn alt" onclick="startReview(true)">Review missed only</button>';
+  h += '<button class="btn ghost" onclick="renderStart()">Home</button>';
+  h += '</div></div>';
+  $("app").innerHTML = h;
+  window.scrollTo(0, 0);
+}
+function startReview(missed) {
+  var i, first = 0;
+  S.review = true; S.onlyMissed = missed; S.screen = "quiz";
+  if (missed) { for (i = 0; i < Q.length; i++) { if (score(i) < 1) { first = i; break; } } }
+  S.cur = first;
+  renderShell(); renderQ();
+}
+
+renderStart();
+</script>
+</body>
+</html>

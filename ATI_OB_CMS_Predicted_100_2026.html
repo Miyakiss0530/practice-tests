@@ -1,0 +1,1572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATI OB - CMS Predicted 100 - 2026 Edition (Brutal Mode)</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:#1f1b3a;background:#4c1d95;background:-webkit-linear-gradient(135deg,#4c1d95,#6d28d9 55%,#4338ca);background:linear-gradient(135deg,#4c1d95,#6d28d9 55%,#4338ca);background-attachment:fixed;min-height:100vh;padding-bottom:84px;line-height:1.45}
+.wrap{max-width:820px;margin:0 auto;padding:12px}
+.card{background:#fff;border-radius:16px;padding:18px;margin-bottom:14px;box-shadow:0 6px 24px rgba(30,10,80,.28)}
+h1{font-size:24px;margin:0 0 6px;color:#3b1a8a}
+h2{font-size:18px;margin:16px 0 8px;color:#3b1a8a}
+.sub{color:#5b5486;font-size:14px;margin-bottom:10px}
+table.bp{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 10px}
+table.bp td,table.bp th{border-bottom:1px solid #e6e1f7;padding:7px 6px;text-align:left}
+table.bp th{background:#efeafd;color:#3b1a8a}
+.btn{display:inline-block;border:0;border-radius:12px;padding:12px 18px;font-size:16px;font-weight:600;cursor:pointer;color:#fff;background:#6d28d9;margin:4px 6px 4px 0}
+.btn.alt{background:#4338ca}
+.btn.ghost{background:#ece7fb;color:#3b1a8a}
+.btn:disabled{opacity:.4}
+.modebox{border:2px solid #ddd5f7;border-radius:12px;padding:10px 12px;margin:8px 0;display:block;cursor:pointer;font-size:15px}
+.modebox b{color:#3b1a8a}
+.top{position:-webkit-sticky;position:sticky;top:0;z-index:20;background:#3b1a8a;padding:8px 12px;color:#fff;font-size:13px}
+.pb{height:8px;background:#7c5bd6;border-radius:6px;overflow:hidden;margin-bottom:5px}
+.pf{height:8px;background:#fbbf24;width:0%}
+.bot{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#2e1065;color:#fff;padding:10px 14px;font-size:14px;text-align:center;box-shadow:0 -4px 14px rgba(0,0,0,.3)}
+.qh{display:flex;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.qn{font-weight:700;color:#3b1a8a;margin-right:10px}
+.chip{background:#ece7fb;color:#4c1d95;border-radius:20px;padding:3px 10px;font-size:12px;margin-right:auto}
+.flag{border:1px solid #c9bdf0;background:#fff;border-radius:10px;padding:6px 10px;font-size:13px;color:#4c1d95;cursor:pointer}
+.flag.on{background:#fde68a;border-color:#f59e0b;color:#7c4a03}
+.scen{background:#f5f2ff;border-left:4px solid #6d28d9;padding:10px 12px;border-radius:8px;margin-bottom:10px;font-size:15px}
+.qt{font-size:12px;color:#6b64a0;margin-bottom:4px}
+.stem{font-size:17px;font-weight:600;margin-bottom:12px}
+.opt{display:flex;border:2px solid #ddd5f7;border-radius:12px;padding:10px;margin-bottom:8px;cursor:pointer;background:#fff}
+.opt .lt{min-width:28px;height:28px;border-radius:50%;background:#ece7fb;color:#4c1d95;font-weight:700;text-align:center;line-height:28px;margin-right:10px;font-size:14px;flex-shrink:0}
+.opt .ot{font-size:15px;flex:1}
+.opt.sel{border-color:#6d28d9;background:#f3eefe}
+.opt.sel .lt{background:#6d28d9;color:#fff}
+.opt.good{border-color:#16a34a;background:#ecfdf3}
+.opt.good .lt{background:#16a34a;color:#fff}
+.opt.bad{border-color:#dc2626;background:#fef2f2}
+.opt.bad .lt{background:#dc2626;color:#fff}
+.opt.miss{border-color:#16a34a;border-style:dashed}
+.rat{display:block;font-size:13px;color:#3d3a55;margin-top:5px}
+.oi{display:flex;align-items:center;border:2px solid #ddd5f7;border-radius:12px;padding:8px;margin-bottom:8px}
+.oi .num{min-width:28px;height:28px;border-radius:50%;background:#6d28d9;color:#fff;text-align:center;line-height:28px;font-weight:700;margin-right:10px;font-size:14px}
+.oi .ot{flex:1;font-size:15px}
+.oi button{border:1px solid #c9bdf0;background:#f5f2ff;border-radius:8px;font-size:16px;width:40px;height:40px;margin-left:6px;color:#4c1d95}
+.oi.good{border-color:#16a34a;background:#ecfdf3}
+.oi.bad{border-color:#dc2626;background:#fef2f2}
+select{font-size:15px;padding:6px 8px;border-radius:8px;border:2px solid #b9a8ee;background:#fff;color:#1f1b3a;max-width:100%}
+select.good{border-color:#16a34a;background:#ecfdf3}
+select.bad{border-color:#dc2626;background:#fef2f2}
+.ddstem{font-size:17px;line-height:2.1;margin-bottom:10px}
+.leg{background:#f5f2ff;border-radius:10px;padding:8px 12px;font-size:14px;margin-bottom:10px}
+.leg div{margin:3px 0}
+.mrow{display:flex;align-items:center;justify-content:space-between;border:2px solid #ddd5f7;border-radius:12px;padding:8px 10px;margin-bottom:8px;font-size:15px}
+.mrow.good{border-color:#16a34a;background:#ecfdf3}
+.mrow.bad{border-color:#dc2626;background:#fef2f2}
+.mrow span.mt{flex:1;margin-right:10px}
+.fbx{font-size:13px;color:#3d3a55;margin:-2px 0 8px 4px}
+.res{border-radius:10px;padding:8px 12px;font-weight:700;margin:10px 0 8px}
+.res.ok{background:#dcfce7;color:#14532d}
+.res.part{background:#fef3c7;color:#78350f}
+.res.no{background:#fee2e2;color:#7f1d1d}
+.tp{background:#eef2ff;border-left:4px solid #4338ca;border-radius:8px;padding:10px 12px;font-size:14px;margin-bottom:10px}
+.nav{display:flex;flex-wrap:wrap}
+.nav button{width:38px;height:38px;margin:3px;border-radius:9px;border:2px solid #ddd5f7;background:#fff;color:#3b1a8a;font-weight:700;font-size:13px}
+.nav button.ans{background:#ddd5f7}
+.nav button.fl{border-color:#f59e0b;box-shadow:inset 0 -4px 0 #f59e0b}
+.nav button.cur{background:#6d28d9;color:#fff;border-color:#6d28d9}
+.nav button.ok{background:#bbf7d0;border-color:#16a34a}
+.nav button.part{background:#fde68a;border-color:#f59e0b}
+.nav button.bad{background:#fecaca;border-color:#dc2626}
+.big{font-size:42px;font-weight:800;color:#4c1d95}
+.cb{height:12px;background:#e6e1f7;border-radius:6px;overflow:hidden;margin:3px 0 10px}
+.cb div{height:12px;background:#6d28d9}
+.small{font-size:13px;color:#5b5486}
+.calcinput{font-size:17px;padding:8px 10px;border-radius:8px;border:2px solid #b9a8ee;width:140px}
+.fw{background:#fdf2f8;border-left:4px solid #db2777;border-radius:8px;padding:10px 12px;font-size:14px;margin-bottom:10px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* ============ QUESTION BANK ============ */
+/* PN Maternal Newborn CMS Predicted 100 - 2026 Edition (Version 2): 100 NEW original questions built from ATI Maternal Newborn 13.0 (2026 set) in ATI style. Not ATI questions, not verbatim. */
+var BANK = [];
+function O(t, c, r) { return { t: t, c: c, r: r }; }
+var CATS = ["Antepartum", "Intrapartum", "Postpartum", "Newborn Normal", "Newborn Care, Safety & Feeding", "High-Risk Newborn"];
+var KEYTERMS = [];
+
+/* Part 1 — Antepartum items 1-20 (OB CMS Predicted 100, 2026 Edition): contraception, signs and physiological changes, prenatal care, nutrition. ATI Maternal Newborn 13.0 (2026) facts only. */
+
+BANK.push({ cat: "Antepartum", type: "single",
+  stem: "A nurse is caring for a 29-year-old client who calls the clinic reporting a temperature of 102.1°F (38.9°C), muscle aches, a widespread rash, and feeling faint. The client states she removed her diaphragm this morning after it had been in place for about 30 hours following intercourse. Which action should the nurse take?",
+  opts: [
+    O("Tell her to rest at home and recheck her temperature tonight.", false, "Fever, rash, muscle aches, and faintness after prolonged diaphragm use fit a serious bacterial complication pattern. Waiting at home delays treatment of a condition that can drop blood pressure quickly."),
+    O("Advise her to take an antipyretic and call back in 2 days.", false, "Lowering the fever treats one number while the underlying problem progresses. The length of time the device stayed in plus these findings needs same-day evaluation, not a 2-day wait."),
+    O("Direct her to seek medical care right away and report the findings.", true, "A diaphragm left in place beyond 24 hours raises the risk of toxic shock syndrome, and this client has its classic findings of high fever, rash, muscle aches, and faintness. She needs prompt evaluation and the nurse should report the findings to the provider."),
+    O("Suggest she reinsert the diaphragm only after washing it well.", false, "Reinsertion is not the issue right now and could worsen an active problem. The priority is evaluating the findings she already has, not correcting future use of the device.")
+  ],
+  fw: "Safety — device time limit plus systemic findings outranks home remedies",
+  tp: "Diaphragm rules: in up to 6 hours before, out 6 hours after, never past 24 hours total. Fever, rash, muscle aches, and faintness after extended wear mean toxic shock syndrome until proven otherwise." });
+
+BANK.push({ cat: "Antepartum", type: "single",
+  stem: "A nurse is collecting data from a 38-year-old client who requests a refill of her combined oral contraceptive. The client reports she smokes about one pack of cigarettes daily. Her blood pressure today is 128/82 mm Hg and she has no other health problems. Which action should the nurse take?",
+  opts: [
+    O("Reinforce taking the pill at the same time each day.", false, "Same-time dosing is correct teaching for this medication in general, but it ignores the combination in this stem that changes whether the medication should be used at all."),
+    O("Report the client's age and smoking history to the provider.", true, "Clients who smoke and are over 35 years of age are advised not to take combined oral contraceptives because of cardiovascular and clot risk. The provider needs this history before any refill so another method can be considered."),
+    O("Tell her the refill is fine because her blood pressure is normal.", false, "A normal blood pressure reading does not cancel the age-plus-smoking risk. That combination alone is a reason this medication is not advised for her."),
+    O("Suggest she cut down to half a pack daily and keep the pills.", false, "Reducing the amount smoked does not remove the risk while she continues smoking at age 38. The contraceptive choice itself is what the provider must revisit.")
+  ],
+  fw: "Medication safety — screen the contraindication before reinforcing the routine",
+  tp: "Combined oral contraceptive hard stop to catch: smoking plus age over 35. A normal blood pressure in the same visit does not rescue the refill." });
+
+BANK.push({ cat: "Antepartum", type: "single",
+  stem: "A nurse is reinforcing teaching with a 24-year-old client who had unprotected intercourse 4 days ago and does not wish to become pregnant. The client says she believes it is too late for anything to help. Which information should the nurse reinforce with the client?",
+  opts: [
+    O("Oral emergency contraception can still be taken at this time.", true, "Oral emergency contraception can be taken within 5 days after unprotected intercourse, and this client is on day 4, so she is still inside the window for the provider to consider it."),
+    O("Nothing can be done once 72 hours have passed since intercourse.", false, "The window printed for oral emergency contraception is 5 days, not 3. Telling her nothing can be done on day 4 would close off an option she still has."),
+    O("A copper intrauterine device is her only remaining option now.", false, "A copper device placed within 5 days is one form of emergency contraception, but it is not the only one. Oral options remain available at day 4 as well."),
+    O("She should wait for her next period before seeking any care.", false, "Waiting wastes the remaining window. If menstruation does not begin within 21 days after emergency contraception, she should be evaluated for pregnancy, which is a later step, not the first one.")
+  ],
+  fw: "Health promotion — match the intervention to the time window it actually has",
+  tp: "Emergency contraception window is 5 days for both oral options and copper IUD placement. The 72-hour figure is the almost-right number planted to close the window early." });
+
+BANK.push({ cat: "Antepartum", type: "single",
+  stem: "A nurse is reinforcing teaching with a 31-year-old client who uses the calendar rhythm method to avoid pregnancy. The client has recorded her cycles for 8 months; her shortest cycle was 27 days and her longest cycle was 31 days. On which days should the nurse tell the client to abstain from intercourse to avoid conception?",
+  opts: [
+    O("Days 9 through 20 of each cycle.", true, "The fertile period starts by subtracting 18 days from the shortest cycle (27 minus 18 equals day 9) and ends by subtracting 11 days from the longest cycle (31 minus 11 equals day 20), so abstinence covers days 9 through 20."),
+    O("Days 14 through 18 of each cycle.", false, "This range only brackets the usual ovulation day. The calendar method widens the window using the client's own shortest and longest cycles, which pushes the start earlier and the end later than this."),
+    O("Days 8 through 19 of each cycle.", false, "Days 8 through 19 come from a shortest cycle of 26 days and a longest of 30 days. This client's recorded cycles are 27 and 31 days, which shift both ends of her window by a day."),
+    O("Days 11 through 24 of each cycle.", false, "This range starts too late and ends too late. It misses the early fertile days created by subtracting 18 from her shortest cycle, which is where this method's pregnancies usually happen.")
+  ],
+  fw: "Calculation — run both subtractions on the client's own recorded cycles",
+  tp: "Calendar rhythm: shortest cycle minus 18 gives the first fertile day, longest cycle minus 11 gives the last. For 27 and 31, that is days 9 through 20." });
+
+BANK.push({ cat: "Antepartum", type: "multi",
+  stem: "A nurse is reinforcing teaching with a 35-year-old client whose partner had a vasectomy 1 week ago. Which points should the nurse include in the teaching? Select all that apply.",
+  opts: [
+    O("Use another form of contraception until sterility is confirmed.", true, "Sperm remain in the vas deferens after the procedure, so an alternate form of contraception must be used until follow-up testing confirms the sperm are cleared."),
+    O("Expect follow-up sperm counts to confirm the procedure worked.", true, "Sterility is confirmed by sperm count testing, and the count must be zero on two consecutive tests before the couple relies on the procedure alone."),
+    O("Use scrotal support and moderate activity for a few days.", true, "Scrotal support and moderate activity for a couple of days after the procedure are recommended to reduce discomfort during healing."),
+    O("Consider sterility effective from the day of the procedure.", false, "Sterility is delayed until the remaining sperm clear, which takes approximately 20 ejaculations or 2 to 4 months. Treating day one as sterile is how pregnancies happen after this procedure."),
+    O("Rely on this method to also protect against infections.", false, "A vasectomy prevents sperm from traveling; it offers no protection against sexually transmitted infections, so barrier protection is still needed for that risk."),
+    O("Plan on reversal restoring fertility in nearly every case.", false, "Reversal is a complicated and expensive procedure and is not always successful. This method should be chosen as permanent, not as a pause button.")
+  ],
+  fw: "Select all that apply — permanent method, delayed effect, testing confirms it",
+  tp: "Vasectomy teaching trio: backup contraception until cleared, sperm counts of zero twice to confirm, scrotal support while healing. Not sterile on day one, no infection protection, reversal not guaranteed." });
+
+BANK.push({ cat: "Antepartum", type: "single",
+  stem: "A nurse is caring for a client who is at 34 weeks of gestation and reports shortness of breath when climbing stairs and when lying flat at night. Her lungs are clear, her oxygen saturation is 98% on room air, and she has no chest pain. Which instruction should the nurse reinforce with the client?",
+  opts: [
+    O("Sleep propped up with extra pillows behind her back.", true, "By this stage the enlarging uterus pushes upward and elevates the diaphragm, which limits inspiration. Sleeping with extra pillows and keeping good posture are the taught measures for this expected shortness of breath, while worsening symptoms should be reported."),
+    O("Lie flat on her back so the uterus shifts off her chest.", false, "Lying flat makes this worse, not better; the uterus presses up against the diaphragm in that position and also compresses the vena cava. Elevation is the direction that helps."),
+    O("Restrict fluids in the evening to keep her lungs clearer.", false, "Her lungs are clear and her saturation is normal, so fluid is not the problem. The cause is mechanical pressure from the uterus, and fluid restriction is not part of the teaching for it."),
+    O("Avoid all walking until the shortness of breath resolves.", false, "Moderate activity is encouraged in an uncomplicated pregnancy. Positioning measures address this discomfort; stopping all activity is neither needed nor taught for it.")
+  ],
+  fw: "Patient teaching — match the mechanical cause to the positioning remedy",
+  tp: "Late-pregnancy breathlessness with clear lungs and normal saturation is the uterus elevating the diaphragm by as much as 4 cm. Extra pillows and good posture; worsening symptoms get reported." });
+
+BANK.push({ cat: "Antepartum", type: "single",
+  stem: "A nurse is collecting data from a client who is at 26 weeks of gestation during a routine prenatal visit. The nurse measures the fundal height at 19 cm from the symphysis pubis to the top of the fundus. The client's weight gain and blood pressure are within expected ranges. Which action should the nurse take?",
+  opts: [
+    O("Document the measurement as expected for this gestation.", false, "From 20 to 36 weeks the fundal height in centimeters should approximate the weeks of gestation within about 2 cm. A measurement of 19 cm at 26 weeks falls well outside that range, so documenting it as expected would bury the finding."),
+    O("Report the measurement to the provider for follow-up.", true, "A fundal height of 19 cm at 26 weeks is about 7 cm less than expected, which can reflect a problem with fetal growth or fluid volume. The nurse should report it to the provider so further evaluation, such as ultrasound, can be arranged."),
+    O("Recheck the measurement at the next visit in 4 weeks.", false, "Waiting a full visit cycle assumes the gap will close on its own. A discrepancy this large is reported now, while there is still time to evaluate growth during this trimester."),
+    O("Ask the client to return tomorrow for a repeat measure.", false, "A one-day recheck does not change what the measurement already shows and delays the provider's evaluation by a day for no benefit. The finding itself is what needs to move up the chain now.")
+  ],
+  fw: "Assessment — compare the number to the range the week predicts, then escalate",
+  tp: "Fundal height from 20 to 36 weeks: centimeters should match weeks, plus or minus 2. Nineteen at 26 weeks is a report, not a reassurance." });
+
+BANK.push({ cat: "Antepartum", type: "matrix",
+  stem: "A nurse is reviewing findings collected during the first prenatal visit of a 26-year-old client who is at 16 weeks of gestation. For each finding, choose the category of pregnancy sign it represents.",
+  cols: ["Presumptive", "Probable", "Positive"],
+  rows: [
+    { t: "Missed menstrual period reported by the client", a: 0, r: "Presumptive. Amenorrhea is a change the client experiences and reports, and it can have causes other than pregnancy, so it sits in the presumptive group." },
+    { t: "Violet-blue color of the cervix seen on examination", a: 1, r: "Probable. This is Chadwick's sign, an examiner finding from increased vascularity. An examiner detects it, but pelvic congestion from another cause could produce it, so it is probable rather than positive." },
+    { t: "Fetal heart sounds heard with a Doppler device", a: 2, r: "Positive. Fetal heart sounds can be explained only by a living fetus, which is the definition of the positive group." },
+    { t: "Rebound of the fetus felt by the examiner on palpation", a: 1, r: "Probable. Ballottement is detected by the examiner displacing the fetus and feeling it return, but it remains an indirect uterine finding, so it is classed as probable." },
+    { t: "Fluttering movement in the abdomen felt by the client", a: 0, r: "Presumptive. Quickening, felt by the client usually between 16 and 20 weeks, rests on the client's own sensation and can be mimicked by peristalsis, so it is presumptive even though the fetus causes it." }
+  ],
+  fw: "Matrix judgment — sort by who detects it and whether anything else could explain it",
+  tp: "Sign sorting rule: client-felt equals presumptive, examiner-found with other possible causes equals probable, only-pregnancy-explains-it equals positive. Quickening is the trap; it is the client's sensation, so it stays presumptive." });
+
+BANK.push({ cat: "Antepartum", type: "multi",
+  stem: "A nurse is preparing to collect laboratory tests from a 24-year-old client who is at 8 weeks of gestation and is attending her initial prenatal visit. The client has no history of diabetes and no current infections. Which of the following tests should the nurse anticipate obtaining? Select all that apply.",
+  opts: [
+    O("Complete blood count with hemoglobin and hematocrit.", true, "A CBC with hemoglobin and hematocrit is part of the initial prenatal laboratory work because it detects infection and anemia at the start of care."),
+    O("Blood type, Rh factor, and irregular antibody screen.", true, "Blood type, Rh factor, and antibody screening are drawn at the initial visit to identify the risk of maternal-fetal blood incompatibility before it becomes a problem."),
+    O("Rubella titer to check the client's immunity status.", true, "A rubella titer is an initial-visit test because it determines whether the client is immune to rubella before exposure can threaten the pregnancy."),
+    O("HIV antibody and hepatitis B surface antigen testing.", true, "HIV and hepatitis B screening are part of the initial prenatal panel so that treatment and newborn precautions can be planned early when either is found."),
+    O("Maternal serum alpha-fetoprotein screening level.", false, "This screening is performed between 15 and 22 weeks of gestation. At 8 weeks it is too early to draw, so it is not part of today's initial panel."),
+    O("Vaginal and rectal group B streptococcus cultures.", false, "Group B streptococcus cultures are collected at 36 0/7 to 37 6/7 weeks of gestation, near the end of pregnancy. They are not drawn at an 8-week initial visit.")
+  ],
+  fw: "Select all that apply — every test has its own week; match the test to today",
+  tp: "Initial visit panel: CBC, blood type and Rh with antibody screen, rubella titer, HIV, hepatitis B, syphilis testing, urinalysis. MSAFP waits until 15 to 22 weeks and GBS until 36 to 37 weeks." });
+
+BANK.push({ cat: "Antepartum", type: "single",
+  stem: "A nurse is reinforcing teaching with a client who is at 29 weeks of gestation and has had an uncomplicated pregnancy so far. The client asks how often her prenatal visits will be scheduled from now until she delivers. Which response should the nurse give?",
+  opts: [
+    O("Every 2 to 4 weeks until 36 weeks, then weekly visits.", true, "In the third trimester, visits for an uncomplicated pregnancy are scheduled approximately every 2 to 4 weeks up to 36 weeks of gestation, and from 36 weeks the appointments occur weekly until birth."),
+    O("Every 4 to 6 weeks for the rest of the pregnancy.", false, "Every 4 to 6 weeks is the spacing used during the second trimester. Keeping that spacing through the third trimester would leave long gaps exactly when visit frequency is supposed to increase."),
+    O("Weekly visits starting now until the baby is born.", false, "Weekly visits begin at 36 weeks, not at 29. Starting them now overstates the schedule for an uncomplicated pregnancy in the early third trimester."),
+    O("Monthly visits, since her pregnancy has had no problems.", false, "An uncomplicated course does not extend the interval late in pregnancy. Visit frequency increases in the third trimester even when everything has gone well.")
+  ],
+  fw: "Patient teaching — the visit interval tightens as gestation advances",
+  tp: "Visit rhythm: every 4 to 6 weeks in the second trimester, every 2 to 4 weeks in the third until 36 weeks, then weekly. Each option moves one of those blocks to the wrong trimester." });
+
+BANK.push({ cat: "Antepartum", type: "single",
+  stem: "A nurse is caring for a client who is at 27 weeks of gestation. The client completed a 1-hour glucose tolerance test this morning without fasting, and the laboratory reports a result of 156 mg/dL. Which action should the nurse take?",
+  opts: [
+    O("Reinforce that no further glucose testing is needed.", false, "A 1-hour result greater than 140 mg/dL requires follow-up. Sending this client on with no further testing would miss the screening step the result was designed to trigger."),
+    O("Schedule the client for a 3-hour glucose tolerance test.", true, "The 1-hour test is a screen, and a value above 140 mg/dL is followed by the 3-hour glucose tolerance test, done after an overnight fast, which is the test used to diagnose gestational diabetes."),
+    O("Reinforce a diagnosis of gestational diabetes today.", false, "One elevated screening value does not make the diagnosis. Gestational diabetes requires the follow-up 3-hour test, with two elevated readings on that test, before the diagnosis is made."),
+    O("Repeat the 1-hour test at the next visit in 2 weeks.", false, "Repeating the same screening test only reproduces a screen. The result she already has is the trigger to move forward to the diagnostic 3-hour test, not to screen again.")
+  ],
+  fw: "Nursing process — a screen above its cutoff moves to the diagnostic test",
+  tp: "Glucose screening at 24 to 28 weeks: 1-hour result over 140 mg/dL means schedule the fasting 3-hour test. The screen flags; it never diagnoses by itself." });
+
+BANK.push({ cat: "Antepartum", type: "single",
+  stem: "A nurse is reinforcing teaching with a client who is at 34 weeks of gestation about the laboratory testing planned for the remainder of her pregnancy. The client asks when the culture for group B streptococcus will be collected. Which response should the nurse give?",
+  opts: [
+    O("Between 36 0/7 and 37 6/7 weeks, using vaginal and rectal swabs.", true, "Group B streptococcus screening uses vaginal and rectal cultures collected at 36 0/7 through 37 6/7 weeks of gestation, late enough that the result reflects colonization status near delivery."),
+    O("Between 24 and 28 weeks, at the same visit as glucose screening.", false, "The 24 to 28 week window belongs to glucose screening and the repeat Rh antibody testing. Collecting this culture that early would not predict colonization at delivery weeks later."),
+    O("Between 15 and 22 weeks, at the same visit as serum screening.", false, "That window belongs to maternal serum alpha-fetoprotein screening. A streptococcus culture collected in the second trimester would be stale long before labor begins."),
+    O("At the start of labor, using a urine specimen sent from triage.", false, "The culture is a prenatal vaginal and rectal swab done weeks before labor, not a urine test done in triage. Waiting for labor would leave no result to guide antibiotic decisions during birth.")
+  ],
+  fw: "Patient teaching — each screening owns a window; do not borrow another test's",
+  tp: "GBS timing: vaginal and rectal cultures at 36 0/7 to 37 6/7 weeks. The distractors are the real windows of other tests, which is exactly how this item tries to move it." });
+
+BANK.push({ cat: "Antepartum", type: "single",
+  stem: "A nurse is caring for a client who is at 27 weeks of gestation. Her blood type is O negative, and her indirect Coombs test result is negative, showing she is not sensitized. Which action should the nurse anticipate at this visit?",
+  opts: [
+    O("Administration of Rho(D) immune globulin intramuscularly.", true, "Clients who are Rh-negative and not sensitized receive Rho(D) immune globulin around 26 to 28 weeks of gestation to prevent sensitization, and this client at 27 weeks with a negative indirect Coombs test fits that plan."),
+    O("No intervention, because her antibody screen is negative.", false, "The negative screen is the reason the medication is given now, not a reason to skip it. Prevention works only while she is not yet sensitized."),
+    O("Administration only if the newborn tests Rh-positive.", false, "Postpartum administration is part of care for Rh-negative clients, but it does not replace the dose given around 26 to 28 weeks during the pregnancy itself."),
+    O("A repeat indirect Coombs test before any medication is set.", false, "The indirect Coombs test is repeated between 24 and 28 weeks for Rh-negative clients, and hers is already resulted and negative at this visit. Repeating it only delays the dose she is due for now.")
+  ],
+  fw: "Medication safety — prevention is given while the screen is still negative",
+  tp: "Rh-negative and not sensitized: Rho(D) immune globulin around 26 to 28 weeks. The negative Coombs is the green light, not a stop sign." });
+
+BANK.push({ cat: "Antepartum", type: "single",
+  stem: "A nurse is reinforcing teaching with a client who is at 31 weeks of gestation about counting fetal movements. The client reports she sat down at her usual counting time today and felt 6 movements over a full 2 hours, fewer than her baby usually makes. Which action should the nurse take?",
+  opts: [
+    O("Tell her to recount tomorrow at the same time as usual.", false, "A count below the threshold today is the finding that needs action today. Waiting for tomorrow's count assumes the pattern will correct itself and loses a day of evaluation."),
+    O("Instruct her to notify the provider about the count today.", true, "Clients are taught to count movements at the same time each day over about 2 to 3 hours and to notify the provider if fewer than 10 movements are felt in that time. Six movements in 2 hours falls below that threshold and should be reported."),
+    O("Reassure her that any movement at all means the baby is fine.", false, "The teaching uses a number, not a presence-or-absence check. Six movements in 2 hours is below the count she was told to report, even though the baby did move."),
+    O("Advise her to drink a large glass of water and lie flat.", false, "Lying flat in the third trimester can compress the vena cava and reduce blood flow, and hydration tricks do not replace reporting a count that is already below the taught threshold.")
+  ],
+  fw: "Safety — compare the count to the number the client was taught to report",
+  tp: "Kick counts: same time daily, about 2 to 3 hours, fewer than 10 movements means notify the provider. Six is a report, not a recount tomorrow." });
+
+BANK.push({ cat: "Antepartum", type: "dropdown",
+  stem: "A nurse is reinforcing teaching with a 17-year-old client who is at 7 weeks of gestation about the supplements in her prenatal plan.<br>The nurse should reinforce that the client take folic acid in the amount of:<br>[[0]]<br><br>Because the client is under 19 years of age, the nurse should reinforce a daily calcium intake of:<br>[[1]]",
+  blanks: [
+    { o: [
+      O("400 to 800 mcg each day", true, "Folic acid is taken at 400 to 800 mcg/day, ideally starting about 3 months before conception and continuing throughout pregnancy, because it supports neurologic development and prevents neural tube defects."),
+      O("100 to 200 mcg each day", false, "This is below the recommended range. Doses under 400 mcg/day do not meet the amount set for clients of childbearing age and those who are pregnant."),
+      O("900 to 1,200 mcg each day", false, "This overshoots the recommended range. The printed dose is 400 to 800 mcg/day; more is not the target the teaching aims for.")
+    ] },
+    { o: [
+      O("1,300 mg of calcium daily", true, "Clients under 19 years of age need 1,300 mg of calcium per day, which is higher than the adult amount, because their own bones are still developing alongside the fetus's."),
+      O("1,000 mg of calcium daily", false, "One thousand mg/day is the amount for clients 19 to 50 years of age. This client is 17, so the adult figure understates what she needs."),
+      O("800 mg of calcium daily", false, "This amount is below both printed targets. It fits neither the adult requirement of 1,000 mg/day nor the under-19 requirement of 1,300 mg/day.")
+    ] }
+  ],
+  fw: "Patient teaching — the adolescent amounts are the higher ones, not the lower",
+  tp: "Two numbers that travel together: folic acid 400 to 800 mcg/day for every pregnancy, and calcium 1,300 mg/day when the client is under 19, versus 1,000 mg/day for adults." });
+
+BANK.push({ cat: "Antepartum", type: "single",
+  stem: "At a prenatal visit, a nurse reviews the chart of a client who is at 12 weeks of gestation and whose prepregnancy body mass index was in the normal range. The record shows a weight gain of 10 lb (4.5 kg) since her first prenatal visit at 6 weeks of gestation. Which of the following actions should the nurse take?",
+  opts: [
+    O("Reassure her that the gain fits the total goal for pregnancy.", false, "The total goal of 25 to 35 lb applies to the whole pregnancy, not the first trimester. Judging a first-trimester gain against the full-pregnancy total hides how far ahead of the pattern she already is."),
+    O("Report the weight gain to the provider for evaluation.", true, "The expected total gain for the entire first trimester is only 1.1 to 4.4 lb. A gain of 10 lb by 12 weeks is well above that pattern and should be reported so the provider can evaluate nutrition and fetal growth."),
+    O("Reinforce adding 200 to 500 extra calories each day now.", false, "The calorie increase of about 200 to 500 per day begins in the second and third trimesters, and this client's gain is already excessive. Adding calories now pushes the pattern further in the wrong direction."),
+    O("Advise her to skip meals twice a week until the gain slows.", false, "Skipping meals is not a taught response to weight gain in pregnancy and risks undernutrition for the fetus. The correct move is reporting the pattern, not restricting intake on her own.")
+  ],
+  fw: "Assessment — judge the gain against the trimester's own allowance",
+  tp: "Weight gain pattern for a normal prepregnancy BMI: only 1.1 to 4.4 lb in the whole first trimester, then about 0.8 to 1 lb per week, for a 25 to 35 lb total. Ten pounds by 12 weeks is a report." });
+
+BANK.push({ cat: "Antepartum", type: "single",
+  stem: "A nurse is reinforcing teaching with a 19-year-old client who is at 13 weeks of gestation and follows a vegetarian diet. Her hemoglobin is 11.2 g/dL and she asks which nutrients she should plan her meals around. Which response should the nurse give?",
+  opts: [
+    O("Build meals around protein, iron, and vitamin B12 sources.", true, "A vegetarian diet in pregnancy can run low in protein, calcium, iron, zinc, and vitamin B12, so meal planning should deliberately include sources of these nutrients, with protein, iron, and vitamin B12 among the ones most often missed."),
+    O("Focus on folate alone, since leafy greens cover the rest.", false, "Leafy greens do supply folate well, which is why folate is not the weak point of this diet. The nutrients at risk are the ones plant-based eating supplies less reliably, and folate alone does not cover them."),
+    O("Add fish twice a week so the protein takes care of itself.", false, "Recommending fish ignores the diet the client has told the nurse she follows. The teaching works within a vegetarian pattern and finds the at-risk nutrients from sources she will actually eat."),
+    O("Double her calcium intake and stop the other supplements.", false, "Calcium is only one of the nutrients this diet can shortchange. Doubling one while dropping the rest leaves iron and vitamin B12, the pair tied to her blood counts, unaddressed.")
+  ],
+  fw: "Health promotion — find the nutrients this eating pattern actually shortchanges",
+  tp: "Vegetarian pregnancy watch list: protein, calcium, iron, zinc, and vitamin B12. Folate is the plant-based strength, not the gap." });
+
+BANK.push({ cat: "Antepartum", type: "multi",
+  stem: "A nurse is reinforcing teaching with a client who is at 15 weeks of gestation about food safety for the remainder of her pregnancy. Which of the following instructions should the nurse include? Select all that apply.",
+  opts: [
+    O("Avoid eating swordfish and shark during pregnancy.", true, "Swordfish and shark are high-mercury fish and should be avoided during pregnancy because of the mercury exposure to the developing fetal nervous system."),
+    O("Limit canned white tuna to no more than 6 oz per week.", true, "Canned white tuna is limited to no more than 6 oz per week to keep mercury intake down; it is a limit, not a ban, which is where this instruction is usually flipped."),
+    O("Avoid sushi and other raw or undercooked foods.", true, "Raw or undercooked foods, including sushi and unpasteurized dairy products, carry a risk of food-borne illness in pregnancy and should be avoided."),
+    O("Choose soft cheeses made with unpasteurized milk freely.", false, "Soft cheese made from unpasteurized milk is one of the foods to avoid, not a free choice, because unpasteurized dairy can carry food-borne illness."),
+    O("Drink unpasteurized milk if it comes from a local farm.", false, "The source of the milk does not change the rule. Unpasteurized dairy is avoided during pregnancy regardless of where it was produced."),
+    O("Eat as much canned white tuna as desired each week.", false, "White tuna has a printed weekly cap of 6 oz. Removing the cap entirely is the flipped version of the actual instruction.")
+  ],
+  fw: "Select all that apply — separate the banned foods from the merely limited one",
+  tp: "Food safety split: avoid outright (swordfish, shark, raw or undercooked foods, unpasteurized dairy) versus limit (canned white tuna, 6 oz per week). Caffeine also caps at 200 mg/day." });
+
+BANK.push({ cat: "Antepartum", type: "single",
+  stem: "A nurse is collecting data from a client who is at 23 weeks of gestation. The client reports that for the past 2 weeks she has craved eating red clay daily and has been eating smaller amounts of regular food. Her hemoglobin has fallen from 11.8 g/dL to 10.6 g/dL since her last visit. Which action should the nurse take?",
+  opts: [
+    O("Reassure her that food cravings are expected in pregnancy.", false, "Craving a nonfood substance is not the same as a food craving. This pattern has a name, it displaces nutritional food, and her hemoglobin is falling alongside it, so reassurance would miss both signals."),
+    O("Report the craving and the hemoglobin change to the provider.", true, "Craving and eating nonfood substances such as red clay is pica, which diminishes the amount of nutritional food ingested and is linked with anemia. The craving together with a falling hemoglobin should be reported to the provider for evaluation."),
+    O("Suggest the clay is a useful extra source of dietary iron.", false, "Clay is not a food source of iron and eating it reduces the room for foods that actually supply iron and other nutrients. Endorsing it would deepen the problem her labs are already showing."),
+    O("Advise her to eat the clay only after finishing her meals.", false, "Timing the clay after meals does not make a nonfood substance safe or nutritious, and it leaves the falling hemoglobin unevaluated. The pattern itself is the reportable finding.")
+  ],
+  fw: "Assessment — a nonfood craving plus a falling lab value is a pattern, not a quirk",
+  tp: "Pica means craving nonfood substances such as dirt or red clay. It cuts into nutritional intake and travels with anemia, so the craving and the hemoglobin trend get reported together." });
+
+BANK.push({ cat: "Antepartum", type: "calc",
+  stem: "A nurse is reinforcing teaching with a client at her first prenatal visit. The first day of the client's last menstrual period was October 18, 2026. Using Nägele's rule, calculate the client's estimated date of birth and enter it as a number in YYYYMMDD format (for example, a date of January 5, 2028 would be entered as 20280105).",
+  ans: 20270725, unit: "YYYYMMDD",
+  fw: "Calculation — apply the rule in its own order, step by step",
+  tp: "Nägele's rule: first day of the last period, minus 3 months, plus 7 days, plus 1 year. October 18, 2026 minus 3 months is July 18, plus 7 days is July 25, in the following year: 20270725." });
+
+/* Part 2 — Antepartum items 1-12 (NGN preeclampsia/magnesium case first), Intrapartum items 13-20 — 2026 Edition */
+
+BANK.push({ cat: "Antepartum", type: "multi", grp: "ngn1",
+  scen: "<b>Exhibit — Client at 34 weeks of gestation, admitted 2 hr ago</b><br>A 29-year-old client, G2 P1, is admitted with a headache and swelling. BP 168/112 mm Hg, repeated 166/110 mm Hg. Pulse 88/min, respirations 18/min, temperature 37 C (98.6 F). Urine protein 3+. Platelets 88,000/mm3. Liver enzymes elevated. Deep tendon reflexes 3+ with clonus. The client reports a severe headache, spots before her eyes, and pain under her right ribs. Fetal heart rate 142/min. A magnesium sulfate infusion is started.",
+  stem: "Case 1 of 6 — Recognize cues: The nurse reviews the exhibit for this client. Which of the following findings are cues the nurse should identify as concerning? Select all that apply.",
+  opts: [
+    O("Blood pressure readings of 168/112 and 166/110 mm Hg.", true, "Both readings are in the severe range of 160/110 mm Hg or greater, which is a concerning cue in this client."),
+    O("A severe headache that has not eased.", true, "A severe, persistent headache signals cerebral involvement and is a concerning cue in this client."),
+    O("Pain under the right ribs.", true, "Right upper quadrant pain points to liver involvement and is a concerning cue in this client."),
+    O("Platelets of 88,000/mm3.", true, "A platelet count below 100,000/mm3 shows the blood is affected and is a concerning cue in this client."),
+    O("Fetal heart rate of 142/min on the monitor tracing.", false, "A fetal heart rate of 142/min sits inside the expected range of 110 to 160/min, so this finding is reassuring, not concerning."),
+    O("Temperature of 37 C (98.6 F) at this morning's visit.", false, "This temperature is within the expected range and does not add a concerning cue to this client's picture.")
+  ],
+  fw: "Clinical judgment — recognize cues: sort severe-range findings from expected ones",
+  tp: "Severe-range cues cluster: BP at or above 160/110, severe headache, visual spots, right upper quadrant pain, platelets under 100,000, and brisk reflexes with clonus. A normal FHR and a normal temperature do not soften that picture." });
+
+BANK.push({ cat: "Antepartum", type: "dropdown", grp: "ngn1",
+  scen: "<b>Exhibit — Client at 34 weeks of gestation, admitted 2 hr ago</b><br>A 29-year-old client, G2 P1, is admitted with a headache and swelling. BP 168/112 mm Hg, repeated 166/110 mm Hg. Urine protein 3+. Platelets 88,000/mm3. Liver enzymes elevated. Deep tendon reflexes 3+ with clonus. The client reports a severe headache, spots before her eyes, and pain under her right ribs. A magnesium sulfate infusion is running.",
+  stem: "Case 2 of 6 — Analyze cues: Using the exhibit, complete the nurse's analysis below.<br>The cluster of findings most likely indicates:<br>[[0]]<br><br>The complication the nurse's care should aim to prevent is:<br>[[1]]",
+  blanks: [
+    { o: [
+      O("preeclampsia with severe features", true, "Hypertension in the severe range with proteinuria, low platelets, elevated liver enzymes, headache, visual changes, and right upper quadrant pain is preeclampsia with severe features."),
+      O("gestational hypertension without other findings", false, "Gestational hypertension has no proteinuria and no end-organ findings. This client has protein in the urine plus blood, liver, and cerebral findings."),
+      O("chronic hypertension from before the pregnancy", false, "Chronic hypertension predates the pregnancy or appears before 20 weeks. This client's findings are new, with end-organ involvement, at 34 weeks.")
+    ] },
+    { o: [
+      O("seizure activity progressing to eclampsia", true, "Severe preeclampsia progresses to eclampsia when seizure activity begins, which is why the magnesium sulfate infusion is running and prevention is the goal."),
+      O("excessive fetal growth from high blood sugar", false, "Nothing in this exhibit involves glucose or fetal growth. The danger here runs through the blood pressure and the brain."),
+      O("an allergic reaction to the IV infusion fluid", false, "No allergy findings are present. The complication this pattern builds toward is a seizure, not a reaction to fluids.")
+    ] }
+  ],
+  fw: "Clinical judgment — analyze cues: name the condition, then the complication it builds toward",
+  tp: "Severe features plus end-organ findings equal preeclampsia with severe features, and its feared next step is a seizure — eclampsia. That is the whole reason magnesium sulfate is infusing." });
+
+BANK.push({ cat: "Antepartum", type: "single", grp: "ngn1",
+  scen: "<b>Exhibit — Client at 34 weeks of gestation, admitted 2 hr ago</b><br>A 29-year-old client, G2 P1, has preeclampsia with severe features. BP 166/110 mm Hg, urine protein 3+, platelets 88,000/mm3, deep tendon reflexes 3+ with clonus, severe headache, and visual spots. A magnesium sulfate infusion is running.",
+  stem: "Case 3 of 6 — Prioritize hypotheses: The nurse is prioritizing this client's risks. Which of the following is the priority concern for this client?",
+  opts: [
+    O("Seizure activity from worsening cerebral involvement.", true, "Brisk reflexes with clonus, a severe headache, and visual changes are warning signs of probable convulsions, so preventing a seizure is the priority concern."),
+    O("A urinary tract infection from the catheter.", false, "Infection is a general risk of catheter care, but nothing in this exhibit points to it, and it does not outrank an approaching seizure."),
+    O("Constipation from lying in bed on bed rest.", false, "Reduced activity can slow the bowel, but that comfort issue sits far below this client's cerebral warning signs."),
+    O("Dehydration from a poor appetite today.", false, "This client's problem is fluid shifting and vessel spasm, not fluid lack, and intake does not outrank seizure prevention here.")
+  ],
+  fw: "Clinical judgment — prioritize hypotheses: cerebral warning signs set the priority",
+  tp: "Hyperreflexia with clonus plus severe headache and visual changes is the pre-seizure cluster. When those cues are present, seizure prevention outranks every routine concern." });
+
+BANK.push({ cat: "Antepartum", type: "matrix", grp: "ngn1",
+  scen: "<b>Exhibit — Client at 34 weeks of gestation, admitted 2 hr ago</b><br>A 29-year-old client, G2 P1, has preeclampsia with severe features. BP 166/110 mm Hg, platelets 88,000/mm3, deep tendon reflexes 3+ with clonus. A magnesium sulfate infusion is running and the nurse is reviewing the plan of care.",
+  stem: "Case 4 of 6 — Generate solutions: For each action listed in the plan of care, select indicated or contraindicated for this client.",
+  cols: ["Indicated", "Contraindicated"],
+  rows: [
+    { t: "Monitor respirations, deep tendon reflexes, and urine output closely", a: 0, r: "Indicated. These three checks are the bedside watch for magnesium sulfate toxicity while the infusion runs." },
+    { t: "Keep calcium gluconate available at the bedside", a: 0, r: "Indicated. Calcium gluconate is the antidote for magnesium sulfate toxicity and should be within reach during the infusion." },
+    { t: "Maintain seizure precautions in a quiet, low-stimulation room", a: 0, r: "Indicated. This client has cerebral warning signs, so seizure precautions and reduced stimulation belong in the plan." },
+    { t: "Increase the magnesium rate because the BP is still high", a: 1, r: "Contraindicated. Magnesium sulfate is given to prevent seizures, not to lower blood pressure, and raising the rate raises the risk of toxicity." },
+    { t: "Encourage the client to walk the hallway to bring the BP down", a: 1, r: "Contraindicated. This client needs lateral rest and close monitoring. Ambulation works against both and adds a fall risk." }
+  ],
+  fw: "Clinical judgment — generate solutions: build the plan around seizure prevention and toxicity watching",
+  tp: "On magnesium: watch respirations, reflexes, and urine output; keep calcium gluconate close; keep the room quiet. Magnesium prevents seizures — it is not the blood pressure drug, and its rate is never raised to chase a BP number." });
+
+BANK.push({ cat: "Antepartum", type: "single", grp: "ngn1",
+  scen: "<b>Exhibit — Client at 34 weeks of gestation — Update, 1 hr later</b><br>The magnesium sulfate infusion has been running for 3 hr. The nurse now collects these data: respirations 8/min, deep tendon reflexes absent, urine output 15 mL over the past hour, and the client is drowsy and difficult to arouse. BP 152/98 mm Hg. Fetal heart rate 138/min.",
+  stem: "Case 5 of 6 — Take action: Which of the following actions should the nurse take at this time?",
+  opts: [
+    O("Stop the infusion and assist with giving calcium gluconate as prescribed.", true, "Respirations under 12/min, absent reflexes, urine output under 25 to 30 mL/hr, and a falling level of consciousness are magnesium toxicity. The infusion stops at once and the antidote, calcium gluconate, is given."),
+    O("Slow the infusion to half the rate and recheck in 1 hr.", false, "Toxicity is already present in the breathing, reflexes, urine, and alertness. Halving the rate keeps the drug coming in; it must be stopped."),
+    O("Give a fluid bolus to push the urine output back up.", false, "Fluid does not reverse magnesium toxicity, and extra fluid is risky in severe preeclampsia. The drug stops and the antidote is given first."),
+    O("Raise the head of the bed and apply oxygen only.", false, "Position and oxygen support breathing but leave the cause running. The infusion causing the toxicity has to stop and the antidote has to be given.")
+  ],
+  fw: "Clinical judgment — take action: toxicity signs mean stop the drug and give the antidote",
+  tp: "Magnesium toxicity reads: respirations below 12, reflexes gone, urine under 25 to 30 mL/hr, client hard to arouse. Response is always the pair — stop the infusion, calcium gluconate in." });
+
+BANK.push({ cat: "Antepartum", type: "single", grp: "ngn1",
+  scen: "<b>Exhibit — Client at 34 weeks of gestation — Update, 1 hr after the antidote</b><br>The magnesium sulfate infusion was stopped and calcium gluconate was administered. The nurse now collects these data: respirations 14/min, deep tendon reflexes 1+ and present, urine output 35 mL over the past hour, and the client is awake and answers questions appropriately. BP 158/104 mm Hg. Fetal heart rate 140/min.",
+  stem: "Case 6 of 6 — Evaluate outcomes: Based on the updated data, which of the following conclusions should the nurse reach?",
+  opts: [
+    O("The toxicity is resolving and the response was effective.", true, "Breathing back above 12/min, reflexes present again, urine output recovered, and the client alert all show the toxicity reversing after the infusion stopped and the antidote was given."),
+    O("The preeclampsia is cured and monitoring can stop.", false, "The blood pressure is still in the severe range at 158/104 mm Hg. The drug problem improved; the disease has not, and monitoring continues."),
+    O("The infusion should restart at a higher rate now.", false, "Reflexes at 1+ so soon after toxicity are a reason for caution, not escalation. Restarting higher would rebuild the toxicity just treated."),
+    O("A seizure is now expected within the hour.", false, "The trend is toward recovery, not deterioration. Nothing in these data predicts a seizure, though seizure precautions stay in place.")
+  ],
+  fw: "Clinical judgment — evaluate outcomes: judge the trend of the toxicity signs, not one number",
+  tp: "Evaluate toxicity by its own signs: respirations, reflexes, urine output, and alertness all moving back is a resolving picture. A still-high BP means the preeclampsia watch continues even after the drug problem clears." });
+
+BANK.push({ cat: "Antepartum", type: "single",
+  stem: "A nurse is reviewing the chart of a client at 38 weeks of gestation who is scheduled for a contraction stress test this morning. The chart notes placenta previa confirmed on ultrasound last week. Which action should the nurse take?",
+  opts: [
+    O("Report that this test should not be done for this client.", true, "Placenta previa is a contraindication to a contraction stress test, because the contractions the test provokes can disturb the placenta and start bleeding."),
+    O("Begin nipple stimulation to start the test contractions.", false, "Starting contractions is exactly the danger here. A placenta covering the cervix makes provoked contractions unsafe for this client."),
+    O("Start the oxytocin infusion at the lowest test dose.", false, "Oxytocin-induced contractions carry the same risk as nipple-stimulated ones in a client who has placenta previa. The test itself is the problem."),
+    O("Proceed, since the client reports no bleeding today.", false, "A quiet day does not remove the contraindication. Previa can bleed heavily once contractions begin, with no warning from how the morning felt.")
+  ],
+  fw: "Safety — screen for contraindications before a provocative test begins",
+  tp: "CST contraindications to memorize as a set: placenta previa, vasa previa, preterm labor, multiple gestation, previous classic cesarean incision, and reduced cervical competence. Previa on the chart stops the test." });
+
+BANK.push({ cat: "Antepartum", type: "single",
+  stem: "A nurse is caring for a client at 31 weeks of gestation who reports sudden sharp abdominal pain that started 1 hr ago. Her uterus feels rigid and tender, she has a small amount of dark red vaginal bleeding, and the fetal heart rate is 104/min. Which condition should the nurse suspect?",
+  opts: [
+    O("Abruptio placentae.", true, "A painful, rigid, tender uterus with dark red bleeding and a falling fetal heart rate fits premature separation of the placenta from the uterine wall."),
+    O("Placenta previa.", false, "Previa classically bleeds bright red without pain, with a soft, relaxed uterus. This client's pain and rigid uterus point the other way."),
+    O("Preterm labor.", false, "Preterm labor brings regular contractions with cervical change. A board-like, tender uterus with dark bleeding and fetal distress is a separation picture instead."),
+    O("A urinary tract infection.", false, "A bladder infection causes burning and frequency, not a rigid tender uterus, dark bleeding, and a fetal heart rate of 104/min.")
+  ],
+  fw: "Assessment — match the pain, tone, and bleeding pattern to the cause",
+  tp: "The classic flip: previa is painless with a soft uterus and bright red blood; abruption is painful with a rigid uterus and dark blood. Pain plus rigidity plus a dropping FHR is abruption until proven otherwise." });
+
+BANK.push({ cat: "Antepartum", type: "multi",
+  stem: "A nurse is collecting data from a client at 30 weeks of gestation who reports contractions every 6 minutes for the past 2 hr. Examination shows the cervix is dilated 2 cm, changed from closed at her last visit. Which of the following findings should the nurse identify as supporting preterm labor? Select all that apply.",
+  opts: [
+    O("Regular uterine contractions every 6 minutes.", true, "A regular contraction pattern is one of the expected findings of preterm labor at this gestation."),
+    O("A change in cervical dilation since the last visit.", true, "Preterm labor is contractions plus cervical change between 20 weeks and 36 weeks 6 days, so this new dilation supports the picture."),
+    O("Persistent low dull backache.", true, "A persistent low backache is a recognized finding of preterm labor and supports the picture this client presents."),
+    O("A feeling of pressure in the pelvis.", true, "Pelvic pressure and heaviness are expected findings of preterm labor and support the picture."),
+    O("A fetal heart rate of 148/min heard with the Doppler device.", false, "A fetal heart rate of 148/min is within the expected range. It neither supports nor argues against preterm labor."),
+    O("Fundal height measuring 30 cm at today's prenatal visit.", false, "A fundal height matching the weeks of gestation is expected. It is not a finding of preterm labor.")
+  ],
+  fw: "Assessment — preterm labor is contractions plus cervical change before 37 weeks",
+  tp: "Preterm labor findings that count: regular contractions, cervical change, low backache, and pelvic pressure. Normal fetal heart rate and a fundal height that matches the dates are background noise." });
+
+BANK.push({ cat: "Antepartum", type: "single",
+  stem: "A nurse is caring for a client at 16 weeks of gestation whose screening test is positive for syphilis. The client reports an allergy to penicillin. Which plan should the nurse expect for this client?",
+  opts: [
+    O("Desensitization, then treatment with penicillin G.", true, "Penicillin G is the treatment used in pregnancy for syphilis, and a client who is allergic is desensitized so penicillin can still be given."),
+    O("A course of doxycycline instead of penicillin.", false, "Doxycycline is used for penicillin allergy outside pregnancy, but it is not recommended during pregnancy, so it is not the substitute here."),
+    O("No treatment until after the birth takes place.", false, "Untreated syphilis can be transmitted to the fetus during pregnancy, causing disability or death. Waiting until after birth leaves that risk running."),
+    O("A single dose of azithromycin by mouth.", false, "Azithromycin is not the planned treatment for syphilis in pregnancy. The plan stays with penicillin, reached through desensitization.")
+  ],
+  fw: "Medication safety — the pregnancy-safe drug wins even when an allergy stands in the way",
+  tp: "Syphilis in pregnancy has one answer: penicillin G. Allergy does not swap the drug — it adds desensitization first. Doxycycline stays out of pregnancy." });
+
+BANK.push({ cat: "Antepartum", type: "calc",
+  stem: "A nurse is reinforcing teaching with a client who had a normal prepregnancy BMI. She gained 3 lb during her first trimester. Her provider's plan uses a gain of 1 lb per week after the first trimester. What is her expected total weight gain, in pounds, by 30 weeks of gestation? (Record your answer as a whole number.)",
+  ans: 20, unit: "lb",
+  fw: "Calculation — first-trimester total plus the weekly rate for the weeks since",
+  tp: "Weeks 14 through 30 are 17 weeks. At 1 lb per week that is 17 lb, plus the 3 lb first-trimester gain, for an expected total of 20 lb by 30 weeks. Remember the pattern: only 1.1 to 4.4 lb in the whole first trimester, then about 0.8 to 1 lb per week." });
+
+BANK.push({ cat: "Antepartum", type: "order",
+  stem: "A nurse is assisting with the care of a client at 33 weeks of gestation who reports a gush of fluid from the vagina 30 minutes ago and is not having contractions. Place the nurse's actions in the order they should be performed.",
+  items: [
+    { t: "Collect maternal vital signs and monitor the fetal heart rate", r: "Data come first: temperature watches for infection and the fetal heart rate shows how the fetus is tolerating the rupture." },
+    { t: "Test the vaginal fluid with nitrazine paper", r: "Fluid that turns nitrazine paper blue, at pH 6.5 to 7.5, confirms the fluid is amniotic and the membranes have ruptured." },
+    { t: "Report the findings to the provider", r: "With rupture confirmed before term, the findings go to the provider, who directs the plan for this client." },
+    { t: "Administer the prescribed antibiotic", r: "Antibiotics are anticipated after preterm rupture to lower the risk of infection for the client and fetus." },
+    { t: "Reinforce bed rest with bathroom privileges", r: "Teaching closes the sequence: bed rest with bathroom privileges, daily kick counts, and nothing inserted into the vagina." }
+  ],
+  fw: "Nursing process — confirm the rupture, then report, treat, and teach",
+  tp: "Preterm rupture sequence: vitals and fetal heart rate, nitrazine to confirm, report, antibiotics as prescribed, then bed rest teaching. Temperature above 38 C (100.4 F) after rupture gets reported right away." });
+
+BANK.push({ cat: "Intrapartum", type: "single",
+  stem: "A nurse is assisting with Leopold maneuvers on a client at 39 weeks of gestation. Palpation finds a soft, irregular part in the fundus and the fetal back on the client's left side. Where should the nurse expect to auscultate the fetal heart tones?",
+  opts: [
+    O("Above the umbilicus in an upper quadrant of the abdomen.", true, "A soft, irregular part in the fundus means the head is down at the pelvis and the buttocks are up — a breech presentation, with heart tones heard above the umbilicus."),
+    O("Below the umbilicus in a lower quadrant of the abdomen.", false, "Heart tones below the umbilicus belong to a cephalic presentation, where the head is in the fundus. Here the fundus holds the soft breech instead."),
+    O("Directly over the umbilicus at the midline.", false, "The midline over the umbilicus is not the landmark for either presentation. The level follows where the fetal back and chest sit."),
+    O("Over the client's flank on the side opposite the back.", false, "Heart tones are heard best over the fetal back, on the same side as the back — the left side in this client, not the opposite flank.")
+  ],
+  fw: "Assessment — let the presenting part set where the heart tones will be found",
+  tp: "Leopold landmark flip: cephalic presentation, tones below the umbilicus; breech presentation, tones above it. A soft irregular fundus means the breech is up top." });
+
+BANK.push({ cat: "Intrapartum", type: "single",
+  stem: "A nurse is caring for a client in labor whose cervix is dilated 7 cm and 90% effaced. Contractions come every 3 minutes, last 60 seconds, and feel strong to palpation. The client is restless and asks for pain medication. Which phase of labor should the nurse document?",
+  opts: [
+    O("Active phase of the first stage.", true, "Dilation of 7 cm with regular, strong contractions every 3 minutes fits the active phase, which runs from about 4 to 6 cm through complete dilation."),
+    O("Latent phase of the first stage.", false, "The latent phase runs to about 4 to 6 cm with milder, less frequent contractions. This client is past that dilation with strong contractions."),
+    O("Second stage of labor.", false, "The second stage begins at complete dilation, 10 cm, and ends with the birth. This client is dilated 7 cm, so she is still in the first stage."),
+    O("Fourth stage of labor.", false, "The fourth stage follows the birth of the placenta. This client has not yet given birth, so she cannot be in the fourth stage.")
+  ],
+  fw: "Assessment — place the client by dilation plus contraction pattern together",
+  tp: "Stage math: first stage ends at 10 cm. Inside it, latent runs to about 4 to 6 cm with mild contractions; active runs from there to complete with stronger, closer contractions. Seven centimeters and strong is active." });
+
+BANK.push({ cat: "Intrapartum", type: "single",
+  stem: "A nurse is assisting with monitoring a client in active labor. The fetal heart rate baseline is 136/min. With each contraction, the rate slows gradually as the contraction begins and returns to baseline as the contraction ends, mirroring the contraction pattern. Which action should the nurse take?",
+  opts: [
+    O("Continue monitoring and document the pattern.", true, "A gradual slowing that mirrors the contraction is an early deceleration from fetal head compression. It is an expected pattern and requires no intervention."),
+    O("Turn the client onto her side and give oxygen.", false, "Side-lying and oxygen answer late decelerations from poor placental flow. This pattern mirrors the contraction and comes from head compression instead."),
+    O("Stop the oxytocin infusion running for augmentation.", false, "Stopping oxytocin answers patterns showing fetal intolerance, such as late or variable decelerations. Early decelerations are not a sign of intolerance."),
+    O("Assist with a vaginal examination for cord prolapse.", false, "Cord prolapse shows itself in abrupt, variable drops in the rate, not a gradual dip that mirrors each contraction in this regular way.")
+  ],
+  fw: "Fetal monitoring — a deceleration that mirrors the contraction is head compression",
+  tp: "Early decelerations mirror the contraction — down as it starts, back as it ends — and mean head compression. Watch and document; save position changes, oxygen, and stopping oxytocin for the late and variable patterns." });
+
+BANK.push({ cat: "Intrapartum", type: "single",
+  stem: "A nurse is caring for a client in active labor. The monitor shows the fetal heart rate dropping abruptly to 92/min at varying times, sometimes with a contraction and sometimes between contractions, then returning quickly to the baseline of 144/min. Which action should the nurse take first?",
+  opts: [
+    O("Reposition the client from side to side.", true, "Abrupt drops that vary in timing are variable decelerations from umbilical cord compression. Changing the client's position is the first move to shift pressure off the cord."),
+    O("Increase the oxytocin infusion to strengthen contractions.", false, "Stronger contractions squeeze the cord harder and deepen the drops. Oxytocin is never increased into a variable deceleration pattern."),
+    O("Encourage the client to push with each contraction.", false, "This client is in active labor, not yet completely dilated, and pushing does nothing to relieve pressure on a compressed cord."),
+    O("Document the pattern and recheck in 30 minutes.", false, "Drops to 92/min call for action now. Waiting half an hour leaves a compressed cord unaddressed while the pattern repeats.")
+  ],
+  fw: "Fetal monitoring — abrupt, irregular drops mean cord compression; move the client first",
+  tp: "Variable decelerations are abrupt and land anywhere around a contraction — that scattered timing is the fingerprint of cord compression. Reposition side to side or knee-chest first; amnioinfusion may follow if prescribed." });
+
+BANK.push({ cat: "Intrapartum", type: "single",
+  stem: "A nurse is assisting with an oxytocin infusion for a client whose labor is being augmented. The monitor shows six contractions in 10 minutes, each lasting about 100 seconds, with little relaxation between them. The fetal heart rate baseline is 150/min. Which action should the nurse take?",
+  opts: [
+    O("Discontinue the oxytocin infusion and report the pattern.", true, "More than five contractions in 10 minutes, lasting longer than 90 seconds with poor relaxation, is uterine tachysystole. The oxytocin driving it is stopped and the pattern reported."),
+    O("Decrease the oxytocin rate by half and keep monitoring.", false, "Halving the rate still feeds the pattern that is cutting placental blood flow. Tachysystole on oxytocin means the infusion comes off, not down."),
+    O("Turn the client supine to improve the monitor tracing.", false, "Lying flat compresses the vena cava and can drop blood pressure and placental flow further. Position is not the fix for too many contractions."),
+    O("Encourage oral fluids to relax the uterus.", false, "Oral fluids do not switch off an oxytocin-driven contraction pattern, and laboring clients on infusions are not managed with drinks for this problem.")
+  ],
+  fw: "Medication safety — too many, too long contractions on oxytocin mean the infusion stops",
+  tp: "Tachysystole numbers: more than 5 contractions in 10 minutes, or a contraction past 90 seconds, or under 30 seconds of relaxation between them. On oxytocin, the answer is stop the infusion and report." });
+
+BANK.push({ cat: "Intrapartum", type: "multi",
+  stem: "A nurse is reviewing a fetal monitor tracing for a client in active labor. The tracing shows a baseline of 138/min, moderate variability, accelerations with fetal movement, and an occasional early deceleration. No late or variable decelerations are present. Which of the following findings should the nurse identify as reassuring? Select all that apply.",
+  opts: [
+    O("Baseline fetal heart rate of 138/min.", true, "A baseline of 138/min sits inside the expected range of 110 to 160/min and is reassuring."),
+    O("Moderate variability of the baseline.", true, "Moderate variability, 6 to 25/min, is the expected variability and a reassuring sign of fetal well-being."),
+    O("Accelerations with fetal movement.", true, "Accelerations show a responsive, well-oxygenated fetus and are reassuring when present on a tracing."),
+    O("Occasional early decelerations.", true, "Early decelerations from head compression can be present on a reassuring tracing and do not remove it from the normal category."),
+    O("Absent baseline variability.", false, "Absent variability is not on this tracing, and it is a nonreassuring finding, especially alongside decelerations."),
+    O("Recurrent late decelerations.", false, "Late decelerations are not on this tracing. When recurrent, they signal poor placental flow and are never counted as reassuring.")
+  ],
+  fw: "Fetal monitoring — a reassuring tracing is a set of findings, not a single number",
+  tp: "Category I in one breath: baseline 110 to 160, moderate variability, accelerations present or absent, early decelerations allowed, and no late or variable decelerations. Absent variability and recurrent lates break the category." });
+
+BANK.push({ cat: "Intrapartum", type: "single",
+  stem: "A nurse is caring for a client in active labor whose temperature is 38.9 C (102 F). The fetal heart rate baseline has been 174/min for the past 15 minutes, up from 142/min earlier in labor. Which action should the nurse take?",
+  opts: [
+    O("Report the fever and the fetal heart rate change to the provider.", true, "A fetal heart rate above 160/min for 10 minutes or more is fetal tachycardia, and maternal fever and infection are among its causes. This pair of findings goes to the provider."),
+    O("Reassure the client that a faster rate is expected in labor.", false, "A baseline of 174/min held for 15 minutes is outside the expected 110 to 160/min range. Paired with a maternal fever, it is a finding to report, not normalize."),
+    O("Apply a cool cloth and recheck the rate in 1 hr.", false, "Comfort measures do not evaluate why the fetus is tachycardic. An hour of waiting delays the provider's assessment of a possible infection."),
+    O("Encourage the client to push to finish labor sooner.", false, "Pushing belongs to the second stage at complete dilation, and it does not treat the fever or the fetal response to it.")
+  ],
+  fw: "Fetal monitoring — a sustained rate above range plus a maternal fever is a reportable pair",
+  tp: "Fetal tachycardia is a baseline over 160/min for at least 10 minutes. Maternal fever and infection sit at the top of its cause list, so fever plus a fetal rate in the 170s gets reported together." });
+
+BANK.push({ cat: "Intrapartum", type: "single",
+  stem: "A nurse is reviewing fetal monitor tracings on the labor unit. Which tracing should the nurse report to the provider first?",
+  opts: [
+    O("Baseline 148/min, absent variability, with recurrent late decelerations.", true, "Absent variability combined with recurrent late decelerations is a Category III tracing, the pattern tied to fetal hypoxia and acidemia, and it is reported first."),
+    O("Baseline 140/min, moderate variability, with accelerations present.", false, "This describes a reassuring Category I tracing: normal baseline, expected variability, and accelerations. It needs routine monitoring, not an urgent report."),
+    O("Baseline 132/min, moderate variability, with occasional early decelerations.", false, "Early decelerations with moderate variability and a normal baseline form a reassuring pattern from head compression."),
+    O("Baseline 155/min, marked variability, with no decelerations.", false, "Marked variability alone, with a normal baseline and no decelerations, does not outrank a tracing that pairs absent variability with recurrent late decelerations.")
+  ],
+  fw: "Prioritization — absent variability plus recurrent late decelerations outranks every other tracing",
+  tp: "Category III has two doors in: a sinusoidal pattern, or absent variability with recurrent variable or late decelerations or bradycardia. Spot that combination and it jumps the line." });
+
+/* Part 3 — Intrapartum items 1-7, Postpartum items 8-20 (OB CMS Predicted 100 — 2026 Edition) */
+
+BANK.push({ cat: "Intrapartum", type: "single",
+  stem: "A nurse is assisting with Leopold maneuvers on a client at 38 weeks of gestation. Palpation shows a soft, irregular part in the fundus and a firm, round part low in the pelvis on the opposite side, consistent with a breech presentation. Where should the nurse expect to auscultate the fetal heart tones?",
+  opts: [
+    O("Above the umbilicus in an upper quadrant of the abdomen.", true, "With a breech presentation, fetal heart tones are monitored above the client's umbilicus in either the right- or left-upper quadrant of the abdomen."),
+    O("Below the umbilicus in a lower quadrant of the abdomen.", false, "Tones below the umbilicus in a lower quadrant are expected with a cephalic presentation, not with the breech presentation found here."),
+    O("Directly over the umbilicus at the midline of the abdomen.", false, "Heart tones are heard best over the fetal back, which sits in a quadrant of the abdomen rather than at the midline over the umbilicus."),
+    O("Over the fundus at the very top of the uterus.", false, "The fundus holds the soft breech in this client. Tones are not auscultated there; they are heard above the umbilicus over the fetal back.")
+  ],
+  fw: "Assessment — place the listening device where the presentation puts the fetal back",
+  tp: "Leopold listening rule: cephalic tones sit below the umbilicus, breech tones sit above it. The palpation finding decides the spot." });
+
+BANK.push({ cat: "Intrapartum", type: "single",
+  stem: "A nurse is caring for a client in labor who received an epidural block 2 hr ago. The client says she cannot feel any need to void, and palpation shows a distended bladder. Her contractions have become less frequent. Which action should the nurse take?",
+  opts: [
+    O("Palpate the bladder often and catheterize the client if necessary.", true, "An epidural block can remove the urge to void and cause urinary retention. The nurse should palpate the bladder at frequent intervals and catheterize if necessary, because a full bladder can interfere with uterine contractions."),
+    O("Restrict the client's IV fluids until she is able to void.", false, "Cutting fluids does not empty a distended bladder and works against the IV fluid support used to offset epidural-related hypotension."),
+    O("Encourage the client to wait until the block wears off.", false, "Waiting leaves the bladder distended for hours, which causes discomfort and can interfere with the contractions this client needs."),
+    O("Report the finding as an allergic reaction to the block.", false, "Loss of the urge to void is a listed effect of an epidural block, not a sign of allergy. The bladder itself is what needs attention.")
+  ],
+  fw: "Safety — treat the listed block effect that is now affecting labor progress",
+  tp: "Epidural plus no urge to void equals retention until proven otherwise: palpate the bladder often, catheterize if needed, and remember a full bladder can stall contractions." });
+
+BANK.push({ cat: "Intrapartum", type: "multi",
+  stem: "A nurse is assisting with the care of a client in labor who is receiving an oxytocin infusion. The monitor shows late decelerations with the last three contractions. Which actions should the nurse take? Select all that apply.",
+  opts: [
+    O("Discontinue the oxytocin infusion.", true, "Oxytocin should be discontinued when late decelerations appear, because the contractions it drives are reducing placental perfusion."),
+    O("Assist the client into a side-lying position.", true, "Side-lying positioning is a listed intervention for late decelerations and improves blood flow to the placenta."),
+    O("Increase the rate of the IV fluid administration.", true, "Increasing IV fluids is part of the response to late decelerations, along with inserting a catheter first if none is in place."),
+    O("Notify the provider about the tracing.", true, "Late decelerations are a nonreassuring pattern, and notifying the provider is one of the listed nursing interventions."),
+    O("Raise the oxytocin rate to shorten the labor.", false, "More oxytocin means stronger, closer contractions and even less placental perfusion. The infusion is stopped, not increased."),
+    O("Coach the client to push with each contraction.", false, "Pushing is a second-stage activity and does nothing to correct the placental perfusion problem behind this pattern.")
+  ],
+  fw: "ABCs — restore placental perfusion before anything else",
+  tp: "Late decelerations mean uteroplacental insufficiency: stop the oxytocin, side-lying position, IV fluids up, provider notified, oxygen if the client is hypoxic." });
+
+BANK.push({ cat: "Intrapartum", type: "single",
+  stem: "A nurse is caring for a client in active labor. The monitor shows abrupt drops in the fetal heart rate of 20/min or more below baseline, lasting about 30 seconds, occurring at different points in relation to contractions. Which action should the nurse take first?",
+  opts: [
+    O("Reposition the client from side to side or into a knee-chest position.", true, "Abrupt drops that vary in timing are variable decelerations from umbilical cord compression, and repositioning the client from side to side or into knee-chest is the listed first response."),
+    O("Take no action, because this pattern needs no intervention.", false, "That description fits early decelerations from head compression. Abrupt, variably timed drops point to the cord and do need action."),
+    O("Prepare the client for an immediate cesarean birth.", false, "Repositioning and the other listed measures come first. Surgery is prepared for only if the pattern cannot be corrected."),
+    O("Increase the oxytocin infusion to strengthen contractions.", false, "Stronger contractions compress the cord further. If oxytocin is infusing during this pattern, it is discontinued, not increased.")
+  ],
+  fw: "ABCs — relieve the compression causing the pattern",
+  tp: "Variable decelerations are abrupt, at least 15/min below baseline for at least 15 seconds, and vary with contractions: the cord is compressed, so move the client — side to side or knee-chest." });
+
+BANK.push({ cat: "Intrapartum", type: "dropdown",
+  stem: "A nurse is collecting data from a client in labor. Her cervix is 3 cm dilated, and her contractions occur every 12 min, last 40 seconds, and feel mild to moderate. The provider is also discussing placement of a scalp electrode for internal monitoring.<br>This client is in which phase of labor?<br>[[0]]<br><br>Internal monitoring with a scalp electrode requires which of the following?<br>[[1]]",
+  blanks: [
+    { o: [
+      O("the latent phase of the first stage", true, "Dilation of 3 cm with irregular, mild to moderate contractions every 5 to 30 min lasting 30 to 45 seconds fits the latent phase, which runs from 0 to 4 or 6 cm."),
+      O("the active phase of the first stage", false, "Active phase contractions are more regular and moderate to strong, every 2 to 5 min and lasting 45 to 90 seconds, with dilation from 4 or 6 cm to 10 cm."),
+      O("the second stage of labor", false, "The second stage begins at complete dilation and ends with the birth of the newborn. This client is dilated only 3 cm.")
+    ] },
+    { o: [
+      O("ruptured membranes and a cervix dilated at least 2 to 3 cm", true, "Internal monitoring requires that the membranes have ruptured, the cervix be adequately dilated to a minimum of 2 to 3 cm, and the presenting part have descended."),
+      O("intact membranes and a cervix dilated at least 1 cm", false, "The electrode is placed inside the uterus on the presenting part, so intact membranes block its placement entirely."),
+      O("a fully dilated cervix and a completed second stage", false, "Full dilation is not the requirement. Placement is possible once dilation reaches 2 to 3 cm with ruptured membranes.")
+    ] }
+  ],
+  fw: "Assessment — match the contraction pattern to the phase, and the device to its placement rules",
+  tp: "Latent phase: 0 to 4 or 6 cm, contractions every 5 to 30 min for 30 to 45 seconds. Internal monitoring needs ruptured membranes, 2 to 3 cm of dilation, and a descended presenting part." });
+
+BANK.push({ cat: "Intrapartum", type: "order",
+  stem: "A nurse is caring for a client at 39 weeks of gestation whose membranes rupture spontaneously with a large gush of fluid while she is walking to the bathroom. Place the nurse's actions in the order they should be performed.",
+  items: [
+    { t: "Check the fetal heart rate for abrupt changes", r: "Immediately following rupture of the membranes, the nurse checks the fetal heart rate for abrupt decelerations or other nonreassuring patterns to rule out umbilical cord prolapse." },
+    { t: "Note the time the membranes ruptured", r: "The time of rupture is recorded because labor usually occurs within 24 hr of rupture, and rupture beyond 24 hr before birth can lead to infection." },
+    { t: "Observe the fluid for color, odor, and consistency", r: "Amniotic fluid should be watery and clear with a slightly yellow tinge and no foul odor, so its characteristics are observed and documented." },
+    { t: "Obtain the client's temperature", r: "After rupture, the maternal temperature is obtained according to agency policy, typically at least every 2 hr, to watch for infection." },
+    { t: "Provide perineal cleansing and a clean pad", r: "Comfort measures such as perineal cleansing and frequently changing pads come after the fetal status, timing, fluid, and temperature checks." }
+  ],
+  fw: "Nursing process — fetal status first after the membranes open",
+  tp: "Ruptured membranes sequence: heart rate first to rule out cord prolapse, then time, fluid, temperature, and comfort care last." });
+
+BANK.push({ cat: "Intrapartum", type: "single",
+  stem: "A nurse is assisting with the care of a client in active labor. The fetal heart rate slows at the start of each contraction and returns to baseline by the end of the contraction, mirroring the contraction pattern. Which action should the nurse take?",
+  opts: [
+    O("Continue monitoring, because no intervention is required.", true, "A slowing that begins with the contraction and recovers by its end is an early deceleration from compression of the fetal head, and no intervention is required for this pattern."),
+    O("Discontinue any oxytocin infusion right away.", false, "Stopping oxytocin is part of the response to late and variable decelerations. This mirrored pattern is from head compression and needs no such step."),
+    O("Assist the client into a knee-chest position.", false, "Knee-chest positioning is used for variable decelerations from cord compression, not for a pattern that mirrors the contraction."),
+    O("Notify the provider that the fetus is hypoxic.", false, "Nonreassuring patterns linked to hypoxia include late and variable decelerations and loss of variability. This pattern is a normal response to head compression.")
+  ],
+  fw: "Assessment — read the timing of the drop against the contraction",
+  tp: "Early decelerations mirror the contraction — down as it starts, back by its end — and mean head compression. VEAL CHOP: Early = Head. No intervention needed." });
+
+BANK.push({ cat: "Postpartum", type: "single",
+  stem: "A nurse is collecting data from a client 3 hr after a vaginal birth. The fundus is boggy, sits 2 cm above the umbilicus, and is displaced to the right of the midline. The client last voided before the birth. Which action should the nurse take first?",
+  opts: [
+    O("Assist the client to empty her bladder.", true, "A fundus displaced laterally from the midline is caused by a full bladder. Emptying the bladder lets the uterus return to the midline and regain its tone."),
+    O("Massage the fundus in a circular motion.", false, "Massage is the response to a boggy fundus sitting in the midline. This fundus is pushed to the right, which points to the bladder as the cause to fix first."),
+    O("Administer methylergonovine as prescribed.", false, "A uterotonic does not correct a bladder that is physically displacing the uterus. The bladder is emptied before medication is considered."),
+    O("Report the finding and request a blood transfusion.", false, "Nothing in this data shows blood loss needing transfusion. The displaced, boggy fundus has a simpler cause that the nurse addresses first.")
+  ],
+  fw: "Assessment — position of the fundus names its cause",
+  tp: "Deviated uterus means full bladder first: a fundus pushed off the midline is emptied, not massaged. Boggy and midline is the massage case — do not swap them." });
+
+BANK.push({ cat: "Postpartum", type: "single",
+  stem: "A nurse is preparing to administer methylergonovine to a client 1 hr after a vaginal birth who has a boggy fundus. The client's blood pressure is 168/104 mm Hg. Which action should the nurse take?",
+  opts: [
+    O("Withhold the medication and report the blood pressure.", true, "Methylergonovine must not be administered to clients who have hypertension, and it can itself cause hypertension. A reading of 168/104 mm Hg is a reason to hold it and report."),
+    O("Administer the medication and recheck the pressure in 1 hr.", false, "Giving a drug that raises blood pressure to a client already at 168/104 mm Hg can push the pressure higher. The dose is held, not given."),
+    O("Administer half the dose to reduce the bleeding risk.", false, "Halving the dose does not remove the hypertension problem. The medication is contraindicated for this client at any dose."),
+    O("Give oxytocin instead without notifying anyone.", false, "Oxytocin is a different uterotonic with its own adverse effect of hypotension, and swapping prescribed medications is not done without the provider.")
+  ],
+  fw: "Medication safety — check the vital sign the drug is known to move",
+  tp: "Methylergonovine pair to memorize: it controls hemorrhage, and it is never given with hypertension or cardiovascular disease. Oxytocin's watch-out runs the other way — hypotension." });
+
+BANK.push({ cat: "Postpartum", type: "multi",
+  stem: "A nurse is reinforcing discharge teaching with a client who received immunizations during the postpartum period. Which statements should the nurse include in the teaching? Select all that apply.",
+  opts: [
+    O("Avoid pregnancy for 28 days after the rubella immunization.", true, "A client given rubella or MMR vaccine postpartum should not get pregnant for 28 days following the immunization, to protect a subsequent fetus."),
+    O("Avoid pregnancy for 1 month after the varicella immunization.", true, "A client with no varicella immunity is vaccinated before discharge and should not get pregnant for 1 month following the immunization."),
+    O("Expect a second varicella dose at 4 to 8 weeks.", true, "The varicella schedule in the postpartum period includes a second dose of vaccine given at 4 to 8 weeks after the first."),
+    O("Breastfeeding must stop after the Tdap immunization.", false, "Breastfeeding is not contraindicated with the tetanus-diphtheria-acellular pertussis vaccine, so nursing continues."),
+    O("Pregnancy is safe 3 days after the rubella immunization.", false, "Three days is far short of the 28 days the client must wait after rubella immunization before becoming pregnant.")
+  ],
+  fw: "Patient teaching — each vaccine carries its own waiting period",
+  tp: "Postpartum vaccine waits: rubella/MMR means 28 days before pregnancy, varicella means 1 month plus a second dose at 4 to 8 weeks, and Tdap does not stop breastfeeding." });
+
+BANK.push({ cat: "Postpartum", type: "single",
+  stem: "A nurse is reviewing the chart of a client 30 hr after giving birth to an Rh-positive newborn. The client is Rh-negative, and her indirect Coombs test is positive, showing she has been sensitized. Which conclusion should the nurse draw about Rho(D) immune globulin for this client?",
+  opts: [
+    O("It is not indicated, because sensitization has already occurred.", true, "Rho(D) immune globulin works by suppressing antibody formation, so the nurse checks that the client has not been sensitized before it is given. A positive Coombs test means antibodies already exist."),
+    O("It should be given now, well within the time limit.", false, "The 72 hr window matters only for a client who has not been sensitized. This client's positive test removes the indication regardless of timing."),
+    O("It should be given at double the usual dose.", false, "No dose of this medication reverses sensitization that has already happened. Doubling it does not change that."),
+    O("It should be given to the newborn instead.", false, "Rho(D) immune globulin is administered intramuscularly to the Rh-negative mother, not to the newborn.")
+  ],
+  fw: "Medication safety — the screening result decides whether the drug has a job to do",
+  tp: "Rho(D) rules: Rh-negative mother, Rh-positive newborn, IM within 72 hr of birth — and only if she is not already sensitized. A positive indirect Coombs closes the door." });
+
+BANK.push({ cat: "Postpartum", type: "matrix",
+  stem: "A nurse is reviewing findings collected from several clients on a postpartum unit. For each finding below, select expected postpartum finding or report to the provider.",
+  cols: ["Expected finding", "Report to the provider"],
+  rows: [
+    { t: "Temperature of 38 C (100.4 F) at 14 hr after birth in a client who had a long labor", a: 0, r: "Expected. Elevation of temperature to 38 C (100.4 F) from dehydration after labor can occur during the first 24 hr and should return to normal after that." },
+    { t: "Fundus 2 cm below the umbilicus at 48 hr after birth", a: 0, r: "Expected. The fundus sits at the umbilicus 1 hr after birth and descends approximately 1 cm every 24 hr, placing it about 2 cm below at 48 hr." },
+    { t: "Pinkish brown discharge on day 6 after birth", a: 0, r: "Expected. Lochia serosa is pinkish brown with a serosanguineous consistency and lasts from approximately day 4 to day 10 after birth." },
+    { t: "Temperature of 38.9 C (102 F) on day 3 after birth", a: 1, r: "Report. Elevation after 24 hr, or that persists after 2 days, could indicate infection and must be reported." },
+    { t: "Dark red discharge still present on day 5 after birth", a: 1, r: "Report. Lochia rubra lasts 1 to 3 days. Persistent heavy lochia rubra beyond day 3 can indicate retained placental fragments." }
+  ],
+  fw: "Matrix judgment — judge each finding against its own postpartum clock",
+  tp: "Postpartum clocks: fever is forgiven only in the first 24 hr, the fundus falls about 1 cm a day, and lochia runs rubra (days 1-3), serosa (days 4-10), then alba — never backwards." });
+
+BANK.push({ cat: "Postpartum", type: "single",
+  stem: "A nurse is reinforcing discharge teaching with a client who gave birth 8 days ago. Which statement by the client indicates an understanding of the teaching about her vaginal discharge?",
+  opts: [
+    O("My discharge should be pinkish brown at this point.", true, "On day 8 the discharge should be lochia serosa, which is pinkish brown in color and lasts from approximately day 4 to day 10 after birth."),
+    O("My discharge should still be dark red at this point.", false, "Dark red lochia rubra lasts only 1 to 3 days after birth. Dark red discharge on day 8 is a finding to report, not an expectation."),
+    O("My discharge should be yellowish white by now.", false, "Yellowish white lochia alba begins around day 10 and lasts up to 6 weeks. Day 8 is too early for that stage."),
+    O("My discharge should have stopped completely by now.", false, "Discharge continues for weeks after birth, moving through its stages up to about 6 weeks postpartum. Day 8 is well inside that course.")
+  ],
+  fw: "Patient teaching — place the day of discharge on the lochia timeline",
+  tp: "Lochia order that cannot run backwards: rubra dark red days 1-3, serosa pinkish brown days 4-10, alba yellowish white from day 10 to 6 weeks." });
+
+BANK.push({ cat: "Postpartum", type: "single",
+  stem: "A nurse is caring for a client who has given birth to four children and is now breastfeeding her newborn 6 hr after a vaginal birth. The client reports cramping pain in her lower abdomen each time the newborn nurses. Which explanation should the nurse give?",
+  opts: [
+    O("Nursing releases a hormone that contracts the uterus.", true, "Breastfeeding stimulates the release of endogenous oxytocin, which stimulates uterine contractions. This cramping, called afterpains, is a normal occurrence and is beneficial to uterine tone."),
+    O("The cramping means the uterus is failing to contract at all.", false, "The cramping is itself a sign of contraction, driven by oxytocin released during nursing. A uterus failing to contract feels boggy, not crampy."),
+    O("The cramping means she should stop breastfeeding her newborn.", false, "Breastfeeding is encouraged early and often, partly because this oxytocin release helps prevent uterine hemorrhage. Nursing continues."),
+    O("The cramping means a placental fragment was retained inside.", false, "Retained fragments show up as persistent heavy rubra, subinvolution, or hemorrhage. Timed cramping with each feeding follows the oxytocin pattern instead.")
+  ],
+  fw: "Patient teaching — connect the symptom to the hormone the activity releases",
+  tp: "Afterpains during breastfeeding are oxytocin at work: nursing releases it, the uterus contracts, and that cramping protects against hemorrhage rather than signaling a problem." });
+
+BANK.push({ cat: "Postpartum", type: "multi",
+  stem: "A nurse is collecting data from a client 2 hr after a vaginal birth. Which findings should the nurse identify as indicating postpartum hemorrhage? Select all that apply.",
+  opts: [
+    O("A perineal pad saturated within 15 min.", true, "Saturation of one pad in 15 min or less is excessive blood loss and an indication of postpartum hemorrhage that is reported immediately."),
+    O("Numerous large clots in the lochia.", true, "Numerous large clots with excessive blood loss are listed among the manifestations of abnormal lochia indicating hemorrhage."),
+    O("A steady trickle of bright red blood from the vagina.", true, "A steady trickle of bright red blood is a listed finding; from the vagina it can also point to perineal trauma as the source."),
+    O("Rising pulse with falling blood pressure.", true, "Tachycardia and hypotension are the physical findings of hemorrhage and an early indicator of hypovolemia caused by it."),
+    O("A firm fundus at the level of the umbilicus.", false, "A firm fundus at the umbilicus 1 hr after birth is the expected finding. Hemorrhage from atony comes with a boggy, poorly contracted uterus.")
+  ],
+  fw: "ABCs — read the pad, the clots, and the vital signs together",
+  tp: "Hemorrhage numbers: one pad in 15 min or less, large clots, a steady bright red trickle, and pulse up with pressure down. A firm fundus is the reassuring opposite." });
+
+BANK.push({ cat: "Postpartum", type: "order",
+  stem: "A nurse is caring for a client 1 hr after a vaginal birth whose fundus is boggy with heavy lochia and a perineal pad saturated in 10 min. Place the nurse's actions in the order they should be performed.",
+  items: [
+    { t: "Firmly massage the uterine fundus", r: "Firm fundal massage is the opening nursing action for a boggy uterus, performed to increase muscle contraction and slow the bleeding." },
+    { t: "Ensure the urinary bladder is empty", r: "A full bladder displaces the uterus and worsens loss of tone, so bladder emptying follows massage in the care of uterine atony." },
+    { t: "Maintain IV fluids to replace the volume lost", r: "IV isotonic fluids such as lactated Ringer's or 0.9% sodium chloride are maintained or initiated to replace fluid volume lost to the hemorrhage." },
+    { t: "Provide oxygen by nonrebreather face mask", r: "Oxygen is provided at 10 L/min per nonrebreather face mask, with oxygen saturation monitored, once fluid replacement is underway." },
+    { t: "Elevate the client's legs", r: "Elevating the legs increases circulation to the essential organs and completes the listed nursing care for postpartum hemorrhage." }
+  ],
+  fw: "ABCs — contract the uterus, then support the circulation it protects",
+  tp: "Hemorrhage response in order: massage the fundus firmly, empty the bladder, replace volume with IV fluids, oxygen at 10 L/min by nonrebreather, then legs up." });
+
+BANK.push({ cat: "Postpartum", type: "single",
+  stem: "A nurse is reviewing laboratory results for a client receiving a continuous IV heparin infusion for a deep-vein thrombosis diagnosed on day 3 after a cesarean birth. The aPTT result is 2 times the control value, and the client shows no signs of bleeding. Which conclusion should the nurse draw?",
+  opts: [
+    O("The result is at the desired level for this therapy.", true, "During heparin therapy the aPTT is monitored with a desired level of 1.5 to 2.5 times the control, without signs of hemorrhage. A value of 2 times the control with no bleeding fits that target."),
+    O("The result is too low and the infusion should be stopped.", false, "A value of 2 times the control sits inside the desired range, so stopping the infusion is not called for by this result."),
+    O("The result is dangerously high and the antidote is needed now.", false, "Protamine sulfate is kept available as the heparin antidote, but a value inside the desired range with no bleeding is not a reason to use it."),
+    O("The wrong test was drawn for this medication.", false, "The aPTT is the test monitored for heparin. PT and INR are the tests followed for warfarin instead.")
+  ],
+  fw: "Medication safety — judge the lab against the range printed for that drug",
+  tp: "Heparin is followed with aPTT at 1.5 to 2.5 times the control, antidote protamine sulfate. Warfarin is the PT/INR drug, antidote phytonadione — do not swap the pairs." });
+
+BANK.push({ cat: "Postpartum", type: "single",
+  stem: "A nurse is caring for a client on day 5 after a cesarean birth who suddenly reports sharp chest pain that worsens when she breathes in, along with shortness of breath. Her respiratory rate is 28/min and her pulse is 118/min. Which action should the nurse take first?",
+  opts: [
+    O("Place her in a semi-Fowler's position and administer oxygen by mask.", true, "Pleuritic chest pain, dyspnea, tachypnea, and tachycardia after birth point to a pulmonary embolus, an emergent situation. The listed care is a semi-Fowler's position with the head of the bed elevated and oxygen by mask."),
+    O("Massage her calves to check them for tenderness.", false, "Massaging a leg is prohibited in this setting because it can dislodge a thrombus and send it into circulation as an embolus."),
+    O("Encourage her to walk the hallway to open her lungs.", false, "Ambulation is prevention for a client without symptoms. A client with sudden chest pain and dyspnea is positioned and given oxygen, not walked."),
+    O("Reassure her that breathlessness is expected after surgery.", false, "Sudden pleuritic pain with dyspnea and fast pulse and respirations is not an expected recovery finding. It is treated as an emergency.")
+  ],
+  fw: "ABCs — breathing emergency outranks routine recovery care",
+  tp: "Pulmonary embolus picture: pleuritic chest pain, dyspnea, tachypnea, tachycardia, sometimes coughing blood. Semi-Fowler's, oxygen by mask, emergency response." });
+
+BANK.push({ cat: "Postpartum", type: "single",
+  stem: "A nurse is collecting data from a client on day 3 after a vaginal birth that followed 26 hr of ruptured membranes. Her temperature is 39 C (102.2 F), her uterus is tender, and her lochia is profuse with a foul odor. Which conclusion should the nurse draw?",
+  opts: [
+    O("The findings indicate an infection of the uterine lining.", true, "Uterine tenderness, profuse and malodorous or purulent lochia, and fever are the physical findings of endometritis, an infection of the endometrium that can occur within 48 hr or up to 6 weeks postpartum."),
+    O("The findings are expected effects of a long labor.", false, "A temperature elevation is only excused during the first 24 hr after birth. Fever on day 3 with a tender uterus and foul lochia is infection until proven otherwise."),
+    O("The findings indicate a breast infection is developing.", false, "A breast infection shows as a painful, tender, inflamed area on one breast. This client's findings center on the uterus and her lochia."),
+    O("The findings mean her uterus is shrinking normally.", false, "Normal involution brings a firm, nontender fundus descending about 1 cm a day. Tenderness with foul, profuse lochia points the other way.")
+  ],
+  fw: "Assessment — fever plus a tender uterus plus foul lochia names one site",
+  tp: "Endometritis triad: fever, uterine tenderness, and profuse foul or purulent lochia. Risk climbs with prolonged ruptured membranes, long labor, and cesarean birth." });
+
+BANK.push({ cat: "Postpartum", type: "single",
+  stem: "A nurse is reinforcing teaching with a client on day 12 after birth who is breastfeeding and has a painful, tender, hard area on her left breast, a temperature of 38.6 C (101.5 F), and flu-like body aches. Which statement by the client indicates an understanding of the teaching?",
+  opts: [
+    O("I will keep breastfeeding often, especially on the left side.", true, "Teaching for mastitis is to continue breastfeeding frequently, especially on the affected side, and to empty the breasts with each feeding to prevent milk stasis."),
+    O("I will stop nursing on the left side until it heals.", false, "Stopping empties nothing and lets milk stasis worsen, giving bacteria a medium to grow. The affected side is nursed or pumped more, not rested."),
+    O("I will stop the antibiotic once the pain eases.", false, "The client is taught to complete the entire course of antibiotics as prescribed, even when the breast starts to feel better."),
+    O("I will cut back on fluids until the fever passes.", false, "The teaching is the opposite: rest, analgesics, and a fluid intake of at least 3,000 mL per day while the infection is treated.")
+  ],
+  fw: "Patient teaching — the infected breast is emptied, not rested",
+  tp: "Mastitis: one breast, painful hard inflamed area, fever, flu-like aches. Keep nursing the affected side, empty the breast, finish the antibiotics, and drink at least 3,000 mL a day." });
+
+/* Part 4 — Postpartum (items 1-3), Newborn Normal (items 4-13), Newborn Care, Safety & Feeding (items 14-20) */
+
+BANK.push({ cat: "Postpartum", type: "single",
+  stem: "A nurse is collecting data from a client who is 4 days postpartum following a vaginal birth with a labor that lasted 26 hours and membranes ruptured 20 hours before birth. Data: temperature 38.7 C (101.7 F), pulse 112/min, pelvic pain, a tender uterus, and profuse lochia that has a foul odor. Which conclusion should the nurse draw from these data?",
+  opts: [
+    O("The findings point to an infection of the uterine lining.", true, "Fever above 38 C (100.4 F) with pelvic pain, uterine tenderness, and profuse malodorous lochia after a long labor and prolonged rupture of membranes is the printed picture of endometritis, an infection of the endometrium."),
+    O("The findings are expected during the first week after birth.", false, "A temperature of 38.7 C (101.7 F) in the postpartum period indicates infection and requires investigation. Expected recovery does not include a tender uterus with foul-smelling lochia."),
+    O("The findings point to a collection of blood in the perineum.", false, "A hematoma presents with persistent perineal or rectal pain and a bulging bluish mass. This client's pain is pelvic, the uterus itself is tender, and the lochia is foul-smelling."),
+    O("The findings are explained by milk coming in on day 4.", false, "Breast changes as milk comes in do not cause uterine tenderness, pelvic pain, tachycardia, or malodorous lochia. This cluster belongs to a uterine infection.")
+  ],
+  fw: "Assessment — fever plus a tender uterus plus foul lochia names the site of infection",
+  tp: "Endometritis cluster: temperature 38 C (100.4 F) or higher, pelvic pain, uterine tenderness, and profuse lochia that is malodorous or purulent. Long labor and prolonged rupture of membranes raise the risk." });
+
+BANK.push({ cat: "Postpartum", type: "multi",
+  stem: "A nurse is reinforcing teaching with a client who is breastfeeding and has mastitis in the left breast. Which instructions should the nurse include in the teaching? Select all that apply.",
+  opts: [
+    O("Continue breastfeeding frequently, especially on the affected side.", true, "Continuing to breastfeed frequently, especially on the affected side, keeps milk moving and is part of the printed teaching for mastitis."),
+    O("Completely empty the breasts with each feeding.", true, "Emptying the breasts at each feeding prevents milk stasis, which provides a medium for bacterial growth."),
+    O("Wash hands thoroughly before each breastfeeding session.", true, "Thorough handwashing before breastfeeding is part of the breast hygiene taught to prevent and manage mastitis."),
+    O("Drink at least 3,000 mL of fluid each day.", true, "Rest, analgesics, and a fluid intake of at least 3,000 mL per day are part of the printed management of mastitis."),
+    O("Stop nursing on the affected side until the redness is gone.", false, "Stopping on the affected side promotes milk stasis and can let the infection progress to an abscess. Frequent emptying of that side is the teaching."),
+    O("Stop the antibiotic once the fever is gone for a day.", false, "The client is taught to complete the entire course of antibiotics as prescribed, even after the fever resolves.")
+  ],
+  fw: "Patient teaching — keep the milk moving and finish the treatment course",
+  tp: "Mastitis teaching: keep breastfeeding, empty the affected breast, wash hands first, drink at least 3,000 mL/day, wear a supportive bra, and finish every antibiotic dose. Stopping feeds on that side is the trap." });
+
+BANK.push({ cat: "Postpartum", type: "single",
+  stem: "A nurse is collecting data from a client who gave birth vaginally 6 hours ago after a vacuum-assisted birth of a 4,100 g newborn. The fundus is firm and at the umbilicus and lochia is moderate. The client reports persistent perineal and rectal pain that pain medication has not relieved, and she has been unable to void. On inspection the nurse notes a bulging, bluish area on the perineum. Which action should the nurse take?",
+  opts: [
+    O("Report the findings to the provider promptly.", true, "Persistent perineal or rectal pain with a bulging, bluish mass and difficulty voiding is the printed picture of a perineal hematoma. Pain, rather than visible bleeding, is its distinguishing finding, and it needs prompt provider evaluation."),
+    O("Reassure the client that this pain is expected after a vacuum birth.", false, "Pain that medication does not relieve, paired with a bulging bluish mass and inability to void, is not expected soreness. A hematoma can hold a large amount of clotted blood and must be evaluated."),
+    O("Encourage the client to ambulate to the bathroom to try to void.", false, "Walking the client to the bathroom does not evaluate the mass causing the pain and the voiding difficulty. The findings are reported first."),
+    O("Massage the fundus firmly until the pain eases.", false, "The fundus is already firm and lochia is moderate, so uterine atony is not the problem. Fundal massage does nothing for blood collecting in the perineal tissues.")
+  ],
+  fw: "Assessment — pain out of proportion plus a bluish bulge points below the uterus, not at it",
+  tp: "Hematoma signature: persistent perineal or rectal pain, a bulging bluish mass, and difficulty voiding — with a firm fundus. Risk rises with operative vaginal birth and a large newborn. Report it; do not reassure it away." });
+
+BANK.push({ cat: "Newborn Normal", type: "single",
+  stem: "A nurse is collecting data from a newborn who is 14 hours old. The newborn's respirations are 46/min and irregular, the heart rate is 138/min, and the axillary temperature is 36.9 C (98.4 F). The nurse observes the newborn stop breathing, and the pause lasts 26 seconds before breathing resumes. Which action should the nurse take?",
+  opts: [
+    O("Report the pause in breathing to the provider.", true, "Apnea is defined in the source as cessation of breathing lasting longer than 20 seconds, and it requires intervention and further evaluation. A 26-second pause crosses that line even though the other values are within expected ranges."),
+    O("Document the pause as an expected breathing pattern.", false, "Expected newborn breathing does include short periods of breathlessness, but those last less than 20 seconds. This pause was longer, so it is not documented as normal."),
+    O("Recheck the newborn's breathing again in 4 hours.", false, "Waiting hours leaves a breathing pause that meets the definition of apnea unevaluated. The finding is reported now, while the newborn is observed."),
+    O("Place the newborn prone so breathing becomes regular.", false, "Newborns are positioned supine for sleep to lower the risk of sudden unexpected infant death. Position change does not replace reporting a prolonged apnea pause.")
+  ],
+  fw: "Safety — compare the observed pause against the printed 20-second line",
+  tp: "Newborn breathing: rate 30 to 60/min, irregular, with breathless periods under 20 seconds expected. A pause over 20 seconds is apnea — report it and evaluate further." });
+
+BANK.push({ cat: "Newborn Normal", type: "single",
+  stem: "A nurse is collecting data from a newborn who is 20 hours old. Measurements: head circumference 31 cm, chest circumference 33 cm, length 50 cm, weight 3,050 g. The newborn is quiet, feeding, and has soft, flat fontanels. Which finding should the nurse report to the provider?",
+  opts: [
+    O("The head circumference is smaller than the chest circumference.", true, "Head circumference should be 2 to 3 cm larger than chest circumference. A head that measures less than or equal to the chest circumference can indicate microcephaly, so this measurement relationship is reported."),
+    O("The newborn's weight of 3,050 g at 20 hours of age.", false, "A weight of 3,050 g is above the 2,500 g low-birth-weight line and is not, by itself, a finding to report in a feeding, quiet newborn."),
+    O("The fontanels feel soft and flat when palpated.", false, "Soft and flat fontanels in a quiet newborn are the expected finding. Bulging at rest or a depressed fontanel would be the reportable findings."),
+    O("The newborn's length measurement of 50 cm.", false, "A length of 50 cm falls within the usual range for a term newborn and does not explain a head-to-chest measurement problem.")
+  ],
+  fw: "Assessment — judge a measurement by its relationship to the paired measurement",
+  tp: "Head versus chest: the head should measure 2 to 3 cm larger. Head greater can suggest hydrocephalus; head equal to or smaller than the chest can suggest microcephaly. Either wrong direction gets reported." });
+
+BANK.push({ cat: "Newborn Normal", type: "multi",
+  stem: "A nurse is completing a data collection on a term newborn who is 2 days old. Which findings should the nurse identify as expected findings for this newborn? Select all that apply.",
+  opts: [
+    O("Small, raised white spots across the nose and chin.", true, "Milia are small raised pearly or white spots on the nose, chin, and forehead. They disappear spontaneously without treatment, and parents are taught not to squeeze them."),
+    O("A pink rash over the trunk that appeared today.", true, "Erythema toxicum is a pink rash that usually appears 48 to 72 hours after birth anywhere on the body except the palms and soles. No treatment is required."),
+    O("Bluish tint of the hands and feet when uncovered.", true, "Acrocyanosis, a bluish tint to the hands and feet, is an expected finding in the newborn period while circulation adjusts."),
+    O("A cheesy, thick coating in the creases of the neck.", true, "Vernix caseosa is the protective, thick, cheesy covering of the newborn, and amounts vary, with more present in creases and skin folds."),
+    O("Expiratory grunting with pulling in of the chest wall.", false, "Grunting and retractions are findings of respiratory distress, not expected findings. They require prompt evaluation of the newborn's breathing."),
+    O("A fontanel that bulges while the newborn rests quietly.", false, "Fontanels should be soft and flat. Bulging fontanels at rest can indicate increased intracranial pressure, infection, or hemorrhage and must be reported.")
+  ],
+  fw: "Select all that apply — separate normal deviations from distress findings",
+  tp: "Expected at 2 days: milia, erythema toxicum, acrocyanosis, and vernix in the folds. Report instead: grunting with retractions and a fontanel that bulges at rest." });
+
+BANK.push({ cat: "Newborn Normal", type: "single",
+  stem: "A nurse is collecting data from a newborn who is 1 day old. With the newborn lying supine, the nurse turns the newborn's head quickly to the right. The newborn's right arm and leg extend while the left arm and leg flex. Which conclusion should the nurse draw?",
+  opts: [
+    O("This is an expected reflex response for a newborn.", true, "In the tonic neck reflex, turning the head to one side extends the arm and leg on that side and flexes the arm and leg on the opposite side. This fencing position is an expected newborn reflex."),
+    O("This response shows a brachial plexus injury on the right.", false, "A brachial plexus injury would show reduced movement of the affected arm, not a symmetric reflex pattern in which the arm and leg extend together on the side the head faces."),
+    O("This response means the newborn is having a seizure.", false, "Seizure activity is not elicited by turning the head and does not produce this organized, side-matched pattern. The response matches a named newborn reflex exactly."),
+    O("This response should be reported as an abnormal finding.", false, "The pattern described is the expected tonic neck reflex. Reporting it as abnormal would mislabel a normal neurologic finding in a 1-day-old newborn.")
+  ],
+  fw: "Assessment — match the elicited movement pattern to the reflex it defines",
+  tp: "Tonic neck (fencing) reflex: head turns, same-side arm and leg extend, opposite side flexes. Elicited on purpose, patterned, and expected — that combination separates a reflex from injury or seizure activity." });
+
+BANK.push({ cat: "Newborn Normal", type: "single",
+  stem: "A nurse is collecting data on a newborn born at 39 weeks of gestation who weighs 2,380 g and plots at the 8th percentile for weight. The newborn is alert and feeding. How should the nurse classify this newborn by weight for gestational age?",
+  opts: [
+    O("Small for gestational age.", true, "Small for gestational age means the weight is less than the 10th percentile. At the 8th percentile, this newborn falls below that line regardless of the term gestational age."),
+    O("Appropriate for gestational age.", false, "Appropriate for gestational age covers weights between the 10th and 90th percentiles. The 8th percentile sits just below the bottom of that range."),
+    O("Large for gestational age.", false, "Large for gestational age means a weight greater than the 90th percentile, the opposite end of the chart from this newborn's plotting."),
+    O("Postmature for gestational age.", false, "Postmature describes a newborn born after 42 weeks with evidence of placental insufficiency. This newborn was born at 39 weeks, so the term does not apply.")
+  ],
+  fw: "Assessment — classify by the percentile line the weight crosses",
+  tp: "Weight-for-age lines: below the 10th percentile is SGA, 10th to 90th is AGA, above the 90th is LGA. The 8th percentile is SGA even at a full-term 39 weeks — and 2,380 g is also at or under the 2,500 g low-birth-weight line." });
+
+BANK.push({ cat: "Newborn Normal", type: "single",
+  stem: "A nurse is collecting data from a newborn who is 3 days old following a long labor. The nurse palpates a swelling on the right side of the newborn's head. The swelling is firm, sits over one skull bone, and stops at the suture line. The newborn is feeding well. Which conclusion should the nurse draw?",
+  opts: [
+    O("This is a collection of blood under the covering of that skull bone.", true, "A cephalohematoma is a collection of blood between the periosteum and the skull bone it covers, and it does not cross the suture line. It follows a long or difficult labor and can take weeks to months to resolve."),
+    O("This is soft tissue swelling that will resolve within a few days.", false, "Caput succedaneum is a soft edematous mass that crosses the suture line and resolves within a few days. This swelling is firm and stops at the suture line, which is the opposite pattern."),
+    O("This swelling means the newborn has a skull fracture.", false, "A firm swelling confined to one bone after a long labor matches a cephalohematoma. Nothing in the data — a feeding, well newborn — points to a fracture."),
+    O("This swelling should be reported as a bulging fontanel.", false, "The swelling is over a skull bone on the side of the head, not at a fontanel, and its border at the suture line is the finding that identifies it.")
+  ],
+  fw: "Assessment — the suture line is the dividing line between the two scalp findings",
+  tp: "Caput crosses the suture line, feels soft, and fades in days. A cephalohematoma stops at the suture line, sits over one bone, and can take weeks to months to resolve." });
+
+BANK.push({ cat: "Newborn Normal", type: "dropdown",
+  stem: "A nurse is collecting data on a newborn born at 41 weeks and 3 days of gestation who weighs 4,350 g and plots at the 93rd percentile for weight.<br>By gestational age, this newborn is classified as:<br>[[0]]<br><br>By weight for gestational age, this newborn is classified as:<br>[[1]]",
+  blanks: [
+    { o: [
+      O("late term", true, "Late term is defined as 41 0/7 weeks through 41 6/7 weeks of gestation. A birth at 41 weeks and 3 days falls inside that window."),
+      O("full term", false, "Full term runs from 39 0/7 through 40 6/7 weeks. This birth at 41 weeks and 3 days has passed the end of that window."),
+      O("postterm", false, "Postterm begins after the completion of 42 0/7 weeks of gestation. This newborn was born before that point.")
+    ] },
+    { o: [
+      O("large for gestational age", true, "Large for gestational age means a weight greater than the 90th percentile. At the 93rd percentile, this newborn is above that line."),
+      O("appropriate for gestational age", false, "Appropriate for gestational age covers the 10th to 90th percentiles. The 93rd percentile is above the top of that range."),
+      O("small for gestational age", false, "Small for gestational age means a weight less than the 10th percentile, the opposite end of the chart from the 93rd percentile.")
+    ] }
+  ],
+  fw: "Assessment — read the gestational window and the percentile as two separate judgments",
+  tp: "Two classifications, two rulers: 41 0/7 to 41 6/7 weeks is late term, and above the 90th percentile is LGA. A newborn can be both at once — gestational age and weight are scored separately." });
+
+BANK.push({ cat: "Newborn Normal", type: "single",
+  stem: "A nurse is collecting data from a newborn who is 18 hours old. The newborn is quiet and held upright. The nurse palpates the anterior fontanel and notes that it bulges. The newborn's temperature is 37.0 C (98.6 F) and the newborn fed 1 hour ago. Which action should the nurse take?",
+  opts: [
+    O("Report the fontanel finding to the provider.", true, "Fontanels should be soft and flat when palpated with the newborn quiet and upright. Bulging fontanels at rest can indicate increased intracranial pressure, infection, or hemorrhage, so the finding is reported."),
+    O("Document the fontanel finding as an expected variation.", false, "A bulging fontanel in a quiet, upright newborn is not an expected variation. Soft and flat is the expected finding; bulging at rest is on the report list."),
+    O("Reassure the parents that bulging means the brain is growing.", false, "Fontanel bulging at rest is a sign of pressure, infection, or bleeding inside the skull, not a growth marker. Reassurance would delay the evaluation this finding needs."),
+    O("Place the newborn flat and recheck the fontanel in 1 hour.", false, "The fontanel is assessed with the newborn quiet and upright, which is how this newborn was positioned. Laying the newborn flat changes the reading and delays reporting a pressure sign.")
+  ],
+  fw: "Assessment — fontanels are judged at rest, quiet and upright",
+  tp: "Fontanel rules: soft and flat is expected, bulging at rest means report (pressure, infection, or hemorrhage), and depressed means think dehydration. Position matters — palpate quiet and upright." });
+
+BANK.push({ cat: "Newborn Normal", type: "single",
+  stem: "A nurse is collecting data from a newborn who is 2 days old. The parents point to a flat, pink mark across the back of the newborn's neck that pales when pressed and ask if it will stay. Which response should the nurse give?",
+  opts: [
+    O("This mark usually fades by the second year of life.", true, "Telangiectatic nevi, or stork bites, are flat pink or red marks that blanch easily and are found on the back of the neck, nose, upper eyelids, and middle of the forehead. They usually fade by the second year of life."),
+    O("This mark is permanent and will not fade over time.", false, "A permanent, non-blanching purple or red mark describes a port wine stain. This mark is flat, pink, and blanches with pressure, which is the fading kind."),
+    O("This mark means the newborn's bilirubin level is rising.", false, "Jaundice colors the skin and sclera yellow and is a different finding. A flat pink blanching mark on the back of the neck is a vascular birthmark, not bilirubin."),
+    O("This mark was caused by pressure from the forceps at birth.", false, "The birth was not described as forceps-assisted, and this mark's flat, blanching, midline character matches a stork bite rather than an instrument mark.")
+  ],
+  fw: "Patient teaching — blanching and location separate the fading mark from the lasting one",
+  tp: "Stork bite: flat, pink, blanches, on the neck, eyelids, nose, or forehead — fades by age 2. Port wine stain: does not blanch and does not disappear. Blanching is the bedside test that tells them apart." });
+
+BANK.push({ cat: "Newborn Normal", type: "matrix",
+  stem: "A nurse reviews data collected from a term newborn who is 30 hours old. For each finding below, select expected newborn finding or report to the provider.",
+  cols: ["Expected finding", "Report to the provider"],
+  rows: [
+    { t: "Small white spots on the gums and the roof of the mouth", a: 0, r: "Expected. Epstein's pearls are small whitish-yellow cysts on the gums and at the junction of the soft and hard palates. They disappear a few weeks after birth." },
+    { t: "Gray-white patches coating the tongue that do not wipe off easily", a: 1, r: "Report. Gray-white patches on the tongue and gums can indicate thrush, a fungal infection caused by Candida albicans, and need evaluation rather than reassurance." },
+    { t: "A blood-tinged vaginal discharge in a female newborn", a: 0, r: "Expected. A vaginal blood-tinged discharge in a female newborn is caused by maternal pregnancy hormones and is an expected finding." },
+    { t: "Excessive saliva drooling from the newborn's mouth", a: 1, r: "Report. Saliva should be scant in a newborn. Excessive saliva can indicate a tracheoesophageal fistula and requires further evaluation." },
+    { t: "Rust-colored staining in the urine during the first days", a: 0, r: "Expected. Uric acid crystals produce a rust color in the urine during the first couple of days of life." }
+  ],
+  fw: "Matrix judgment — expected newborn quirks on one side, look-alike warning signs on the other",
+  tp: "Expected: Epstein's pearls, hormone-related vaginal discharge, and rust-colored urine from uric acid crystals. Report: gray-white patches (thrush) and excessive saliva (possible tracheoesophageal fistula)." });
+
+BANK.push({ cat: "Newborn Care, Safety & Feeding", type: "single",
+  stem: "A nurse is preparing to administer vitamin K to a newborn who is 40 minutes old following a vaginal birth. The newborn is warm, pink, and breathing comfortably. Which action should the nurse take?",
+  opts: [
+    O("Inject 0.5 to 1 mg into the vastus lateralis muscle.", true, "Vitamin K is administered 0.5 to 1 mg intramuscularly into the vastus lateralis, where muscle development is adequate, within 1 hour after birth to prevent hemorrhagic disorders."),
+    O("Inject the dose into the deltoid muscle of the arm.", false, "The vastus lateralis of the thigh is the site named for this injection because its muscle development is adequate in a newborn. The deltoid is not the site used."),
+    O("Give the dose by mouth mixed in the first feeding.", false, "This medication is given intramuscularly, not orally. Mixing it into a feeding would not deliver the prescribed prophylaxis as intended."),
+    O("Delay the injection until the newborn is 7 days old.", false, "Vitamin K is not produced in the newborn's gastrointestinal tract until around day 7, which is exactly why the injection is given within 1 hour of birth rather than delayed until then.")
+  ],
+  fw: "Medication safety — right dose, right muscle, right hour",
+  tp: "Vitamin K: 0.5 to 1 mg IM into the vastus lateralis within 1 hour of birth. The newborn cannot make it until gut bacteria arrive around day 7 — that gap is the whole reason for the shot. Do not use the same thigh as the hepatitis B injection." });
+
+BANK.push({ cat: "Newborn Care, Safety & Feeding", type: "single",
+  stem: "A nurse is preparing to instill erythromycin ointment into the eyes of a newborn who is now 90 minutes old. The parents spent the first hour in skin-to-skin contact and ask how the ointment is put in. Which action should the nurse take?",
+  opts: [
+    O("Place a 1- to 2-cm ribbon in each lower conjunctival sac, inner canthus outward.", true, "A 1- to 2-cm ribbon of ointment is applied to the lower conjunctival sac of each eye, starting from the inner canthus and moving outward. Application can be delayed 1 to 2 hours after birth to allow skin-to-skin activities, so giving it now is on schedule."),
+    O("Place a drop of ointment on the center of each cornea before it spreads.", false, "The ointment goes into the lower conjunctival sac as a ribbon, not as a drop onto the cornea. The sac holds the ribbon against the eye surface as the newborn blinks."),
+    O("Use the same ointment tube that was used for the previous newborn.", false, "A single-dose unit is used to avoid cross-contamination between newborns. Sharing a tube defeats that protection."),
+    O("Rinse each eye with sterile water right after placing the ointment.", false, "Rinsing would wash the prophylactic ointment out of the eye before it can prevent ophthalmia neonatorum. Redness and drainage from chemical conjunctivitis resolve on their own in 24 to 48 hours.")
+  ],
+  fw: "Medication safety — site, direction, and a single-dose unit carry this procedure",
+  tp: "Eye prophylaxis: erythromycin, 1- to 2-cm ribbon, lower conjunctival sac, inner canthus to outer, single-dose unit. It may wait 1 to 2 hours for skin-to-skin time — delayed is allowed, skipped is not." });
+
+BANK.push({ cat: "Newborn Care, Safety & Feeding", type: "order",
+  stem: "A nurse is reinforcing teaching with a parent whose 2-day-old newborn has mucus in the mouth and nose. The parent will use a bulb syringe at home. Place the nurse's teaching steps in the order they should be performed.",
+  items: [
+    { t: "Compress the bulb syringe while it is outside the newborn's mouth", r: "The bulb is squeezed before insertion so that releasing it creates suction. Inserting an uncompressed bulb and then squeezing would push air and mucus deeper." },
+    { t: "Place the tip into the side of the newborn's mouth", r: "The mouth is aspirated before the nose, and the tip goes into the side of the mouth. The center of the mouth is avoided to prevent stimulating the gag reflex." },
+    { t: "Release the bulb slowly so mucus is drawn into the syringe", r: "Slow release of the compressed bulb pulls mucus out of the mouth without traumatizing the membranes." },
+    { t: "Withdraw the syringe and empty the mucus into a tissue", r: "The syringe is emptied away from the newborn before it is used again, so collected mucus is not reintroduced." },
+    { t: "Place the tip into a nostril and release the bulb slowly", r: "The nasal passages are suctioned after the mouth, using the same compress-then-insert pattern, so loosened mucus is not aspirated from the nose into the airway." }
+  ],
+  fw: "Nursing process — compress outside, mouth before nose, empty between uses",
+  tp: "Bulb syringe order: squeeze the bulb outside the body, tip into the side of the mouth, release slowly, empty into a tissue, then do the nostrils. Mouth before nose is the sequence that protects the airway." });
+
+BANK.push({ cat: "Newborn Care, Safety & Feeding", type: "single",
+  stem: "A nurse is collecting data from a newborn who is 8 hours old. The newborn's axillary temperature is 36.2 C (97.2 F). The bassinet stands against an outside wall beside a large window, and the newborn is swaddled and dry. Which heat-loss mechanism should the nurse identify?",
+  opts: [
+    O("Radiation to the cooler window and wall surfaces nearby.", true, "Radiation is the loss of heat from the body surface to a cooler solid surface that is close to, but not in direct contact with, the newborn. A bassinet beside a cold window loses heat this way, which is why cribs are placed on an inner wall."),
+    O("Evaporation of moisture still on the newborn's skin.", false, "Evaporation is heat lost as surface liquid turns to vapor. This newborn is dry and swaddled, so there is no surface moisture driving the temperature down."),
+    O("Conduction to a cold surface the newborn is lying on.", false, "Conduction requires direct contact with a cooler surface, such as an unpadded scale. This newborn is swaddled in a bassinet, not lying on a cold surface."),
+    O("Convection from air moving across the newborn's skin.", false, "Convection is heat carried away by cooler air flowing over the body, such as a fan or vent draft. No moving air is described; the nearby cold window and wall are the problem.")
+  ],
+  fw: "Assessment — name the heat-loss route by how the heat is leaving",
+  tp: "Four routes, four pictures: evaporation is wet skin, conduction is touching something cold, convection is moving air, and radiation is a cold surface nearby without contact. A bassinet by a cold window is radiation — move it to an inner wall." });
+
+BANK.push({ cat: "Newborn Care, Safety & Feeding", type: "multi",
+  stem: "A nurse is reinforcing discharge teaching with parents of a term newborn about safe sleep at home. Which statements should the nurse include in the teaching? Select all that apply.",
+  opts: [
+    O("Place the newborn on the back for every sleep.", true, "Newborns are positioned supine for sleep to decrease the incidence of sudden unexpected infant death. Back sleeping is the core of the safe-sleep teaching."),
+    O("Use a firm, flat mattress in the crib or bassinet.", true, "The newborn should sleep on a firm, flat mattress in a crib or bassinet, with tight-fitting linens."),
+    O("Keep bumper pads, loose blankets, and toys out of the crib.", true, "No bumper pads, loose linens, or toys should be placed in the bassinet or crib, because they raise the risk of suffocation."),
+    O("Have the newborn sleep in the parents' room, in the newborn's own crib.", true, "Parents should sleep in close proximity but not in a shared space. Room sharing without bed sharing is the recommended arrangement."),
+    O("Bring the newborn into the parents' bed for nighttime feedings and sleep.", false, "Higher incidence rates of sudden unexpected infant death and suffocation are noted with bed sharing. The newborn returns to the crib after feedings."),
+    O("Place the newborn on the stomach for naps so sleep is deeper.", false, "Prone positioning for sleep raises the risk of sudden unexpected infant death. Tummy time is for supervised awake time, not for sleep.")
+  ],
+  fw: "Select all that apply — every element of the sleep setup is judged separately",
+  tp: "Safe sleep set: back to sleep, firm flat mattress, empty crib, parents' room but not parents' bed. Prone naps and bed sharing are the two traps that sound comforting and are not safe." });
+
+BANK.push({ cat: "Newborn Care, Safety & Feeding", type: "single",
+  stem: "A nurse is reinforcing car seat teaching with parents who are preparing to take their newborn home. Which statement by a parent indicates an understanding of the teaching?",
+  opts: [
+    O("We will tilt the seat back at a 45-degree angle for the ride.", true, "Newborns are placed in the car seat at a 45-degree angle to prevent slumping and airway obstruction, in an approved rear-facing seat secured in the back seat."),
+    O("We will put the harness straps in the slots above the shoulders.", false, "The shoulder harnesses are placed in the slots at or below the level of the newborn's shoulders. Slots above the shoulders leave the harness too loose to hold the newborn."),
+    O("We will clip the retainer clip at the level of the belly.", false, "The retainer clip is placed at the level of the newborn's armpits. A clip at the belly lets the shoulder straps slide out of position."),
+    O("We will use the front seat so we can watch the newborn closely.", false, "The rear-facing seat is secured to the back seat of the vehicle, preferably in the middle, away from air bags and side impact. The front seat is not a safe location.")
+  ],
+  fw: "Patient teaching — evaluate understanding by the setup the parent describes",
+  tp: "Car seat set: rear-facing, back seat, 45-degree angle, harness slots at or below the shoulders, retainer clip at the armpits, harness snug. Every distractor moves one of those details by a few inches." });
+
+BANK.push({ cat: "Newborn Care, Safety & Feeding", type: "calc",
+  stem: "A nurse is collecting data from a newborn on day 2 of life. The newborn's birth weight was 3,500 g, and the weight today is 3,080 g. What percentage of the birth weight has the newborn lost? (Round the answer to the nearest whole number. Use a leading zero if it applies. Do not use a trailing zero.)",
+  ans: 12, unit: "%",
+  fw: "Calculation — weight lost divided by the birth weight, not by today's weight",
+  tp: "Weight lost: 3,500 g minus 3,080 g equals 420 g. Percent lost: 420 divided by 3,500 equals 0.12, or 12%. Expected newborn weight loss after birth is 5% to 10%, with regain by 10 to 14 days — so 12% is OUTSIDE the expected range and should be reported, with feeding evaluated." });
+
+/* Part 5 — Newborn Care, Safety & Feeding (items 1-8) and High-Risk Newborn (items 9-20) — OB CMS Predicted 100, 2026 Edition */
+
+BANK.push({ cat: "Newborn Care, Safety & Feeding", type: "single",
+  stem: "A nurse is caring for a newborn who is 5 hours old. The newborn's bassinet has been placed against an outside wall beside a large window on a cold evening, and the newborn's axillary temperature is now 36.2° C (97.2° F). Which action should the nurse take first?",
+  opts: [
+    O("Move the bassinet to an inner wall away from the window.", true, "Heat is lost to a cooler solid surface that is close by but not touching the newborn, and the source prints that the bassinet or crib should sit on an inner wall, not next to a window, to prevent this loss."),
+    O("Leave the bassinet in place and add a second blanket.", false, "A blanket does not remove the nearby cold surface that keeps drawing heat away. The bassinet itself has to be moved away from the window."),
+    O("Place the newborn under a fan to circulate warmer air.", false, "Moving air across the newborn pulls more heat from the body surface. A fan makes this newborn colder, not warmer."),
+    O("Delay any change until the next routine temperature check.", false, "An axillary temperature below 36.5° C (97.7° F) is already hypothermia for a newborn. Waiting leaves the heat loss running.")
+  ],
+  fw: "ABCs and thermoregulation — remove the source of heat loss first",
+  tp: "Cold surface nearby but not touching equals radiation. Inner wall, away from windows and air conditioners, every time." });
+
+BANK.push({ cat: "Newborn Care, Safety & Feeding", type: "single",
+  stem: "A nurse is caring for a newborn who is 90 minutes old after a cesarean birth. The newborn's temperature has read 36.3° C (97.3° F) and then 36.4° C (97.5° F), and a parent asks the nurse to give the first sponge bath now. Which response should the nurse give?",
+  opts: [
+    O("The bath waits until the temperature has stabilized.", true, "The source prints that a complete sponge bath and the initial bath are postponed until thermoregulation and the temperature are stable, because wet skin loses heat and can drive hypothermia and hypoglycemia."),
+    O("The bath can proceed if the water feels warm enough.", false, "Warm water does not protect a newborn whose temperature is still below the expected range. Exposure and evaporation during the bath will drop it further."),
+    O("The bath should be done quickly before the next feeding.", false, "Speed does not fix an unstable temperature. Feeding timing is not the condition the source sets for bathing; a stable temperature is."),
+    O("A tub bath is safer than a sponge bath at this point.", false, "Immersion bathing is not done at all until the cord has fallen off and any circumcision has healed. It is the wrong method as well as the wrong time.")
+  ],
+  fw: "Thermoregulation — a stable temperature gates the first bath",
+  tp: "No bath until the temperature is stable. Wet plus exposed equals evaporation, and a chilled newborn burns glucose to rewarm." });
+
+BANK.push({ cat: "Newborn Care, Safety & Feeding", type: "single",
+  stem: "A nurse is reinforcing teaching with parents of a 4-day-old newborn before discharge. The newborn's cord stump is dry, the clamp was removed before discharge teaching, and the parents show the nurse a diaper pulled up snugly over the stump. Which instruction should the nurse reinforce?",
+  opts: [
+    O("Fold the top of the diaper down and away from the stump.", true, "The source prints that the diaper should be folded down and away from the umbilical stump and the cord kept dry, which lowers the risk of infection and irritation at the base."),
+    O("Cover the stump with alcohol at each diaper change.", false, "Topical agents such as alcohol are not applied to the cord unless the provider prescribes them. Routine cord care is cleaning with water and keeping the stump dry."),
+    O("Pull the stump gently each day to help it separate.", false, "The stump is never pulled. Most cords fall off within 10 to 14 days on their own, and pulling invites bleeding and infection."),
+    O("Give a tub bath now so the stump stays fully clean.", false, "Submerging the newborn in water waits until the cord has fallen off. Sponge baths are used until then, with care taken not to get the cord wet.")
+  ],
+  fw: "Patient teaching — keep the cord dry, exposed to air, and undisturbed",
+  tp: "Cord care in three moves: fold the diaper below it, keep it dry, hands off. Moist, red, foul-smelling, or draining means call the provider." });
+
+BANK.push({ cat: "Newborn Care, Safety & Feeding", type: "single",
+  stem: "A nurse is collecting data on a newborn who is 3 hours post-circumcision with a Gomco clamp. The nurse notes fresh oozing at the site, and the newborn has voided once since the procedure. Which action should the nurse take?",
+  opts: [
+    O("Apply gauze lightly to the penis and keep monitoring.", true, "The source prints that gauze is applied lightly to the penis when bleeding or oozing is observed, with continued monitoring for bleeding and voiding, and the provider is notified if bleeding continues."),
+    O("Remove the dressing and scrub the site with soap.", false, "A circumcised penis is cleansed with warm water, and soap is not used until the site is healed. Scrubbing a fresh, oozing site adds trauma and bleeding."),
+    O("Tighten a snug diaper firmly over the penis.", false, "Diapers are applied loosely after circumcision to prevent pressure on the area. A tight diaper presses on a bleeding site."),
+    O("Wash off the yellowish film forming on the glans.", false, "No yellowish film is expected at 3 hours, and the film that forms by day two is left in place, not washed off. The finding in front of the nurse is oozing, which is handled with light gauze and monitoring.")
+  ],
+  fw: "Nursing process — treat the bleeding in front of you, then keep watching output",
+  tp: "After circumcision: light gauze for oozing, loose diaper, watch bleeding and voiding together. Continued bleeding goes to the provider." });
+
+BANK.push({ cat: "Newborn Care, Safety & Feeding", type: "single",
+  stem: "A nurse is reinforcing teaching with a parent who is breastfeeding a newborn who is 5 days old. The parent reports the newborn voided 7 times in the past 24 hours and passed 3 loose, yellow, seedy stools, and asks whether the newborn is getting enough milk. Which response should the nurse give?",
+  opts: [
+    O("Those counts show the newborn is feeding adequately.", true, "After day 4 a newborn should void 6 to 8 times per 24 hours, and a breastfed newborn should have at least 3 stools per day in the first weeks, loose and yellow and seedy in appearance. Both counts here meet the printed expectations."),
+    O("The stool count is too low for a newborn this age.", false, "Three stools a day meets the printed minimum for a breastfed newborn in the first weeks. This count is not low."),
+    O("The voiding count means the newborn needs extra water.", false, "No additional water is needed for breastfed or formula-fed newborns, and 7 voids in 24 hours sits inside the expected 6 to 8 range after day 4."),
+    O("Feeding is adequate only if the newborn feeds hourly.", false, "Breastfed newborns feed on demand, typically every 2 to 3 hours, for 8 to 12 feedings in 24 hours. Hourly feeding is not the measure; output counts are.")
+  ],
+  fw: "Assessment — judge intake by the printed output counts, not by worry",
+  tp: "Day 4 and after: 6 to 8 voids a day. Breastfed stools: at least 3 a day, yellow, seedy, loose. Counts are the report card for feeding." });
+
+BANK.push({ cat: "Newborn Care, Safety & Feeding", type: "multi",
+  stem: "A nurse is reinforcing discharge teaching with parents of a term newborn who was born 48 hours ago after a vaginal birth. Which statements should the nurse include in the teaching about sleep for this newborn? Select all that apply.",
+  opts: [
+    O("Place the newborn on the back on a firm, flat mattress to sleep.", true, "Newborns are positioned supine for safe sleep on a firm, flat mattress in a crib or bassinet, which greatly decreases the risk of sudden unexpected infant death."),
+    O("Keep bumper pads, pillows, and toys out of the crib.", true, "No bumper pads, loose linens, or toys should be placed in the bassinet, and pillows and loose blankets stay out of the crib because of suffocation risk."),
+    O("Have the newborn sleep in the same room, in a separate crib.", true, "The newborn should sleep in the same room as the parents but not in the parents' bed; room sharing without bed sharing is the printed teaching."),
+    O("Place the newborn on the stomach to sleep more soundly.", false, "Prone positioning is for awake, supervised time to promote muscle development. Sleep positioning is supine, because stomach sleeping raises the risk of sudden unexpected infant death."),
+    O("Bring the newborn into the parents' bed for night feedings to sleep.", false, "The newborn should never sleep in the parents' bed due to the risk of suffocation, and higher rates of sudden unexpected infant death are noted with bed sharing."),
+    O("Smoke outside the home is fine around the newborn later.", false, "Exposure to cigarette smoke is avoided in the home and elsewhere; secondhand exposure raises the newborn's risk of respiratory illness and sudden unexpected infant death.")
+  ],
+  fw: "Select all that apply — every sleep statement is judged against suffocation and SUID risk",
+  tp: "Safe sleep set: back to sleep, firm flat mattress, empty crib, same room but never the same bed, and no smoke exposure anywhere." });
+
+BANK.push({ cat: "Newborn Care, Safety & Feeding", type: "single",
+  stem: "A nurse is reinforcing teaching with parents who are preparing to take their newborn home by car. The parents show the nurse the car seat with the retainer clip resting at the newborn's abdomen and the shoulder harness straps in slots above the newborn's shoulders. Which instruction should the nurse give?",
+  opts: [
+    O("Move the clip to armpit level and the straps to slots at or below the shoulders.", true, "The source prints that the shoulder harnesses go in the slots at or below the level of the newborn's shoulders, the harness is snug, and the retainer clip is placed at the level of the newborn's armpits."),
+    O("Leave the chest clip low so it does not press on the newborn's chest.", false, "A clip at the abdomen cannot hold the straps in place across the chest in a crash. The printed position is at armpit level."),
+    O("Turn the seat around to face forward for the ride home from the hospital.", false, "A newborn rides in an approved rear-facing car seat secured in the back seat. Forward-facing is not an option at this age."),
+    O("Tilt the seat fully upright so the newborn sits straight in the seat.", false, "The newborn is placed in the car seat at a 45-degree angle to prevent slumping and airway obstruction. Fully upright invites the slump the angle prevents.")
+  ],
+  fw: "Patient teaching — harness geometry is the safety intervention",
+  tp: "Car seat numbers and positions: rear-facing in the back seat, 45-degree angle, straps at or below the shoulders, clip at the armpits, harness snug." });
+
+BANK.push({ cat: "Newborn Care, Safety & Feeding", type: "order",
+  stem: "A nurse is demonstrating a sponge bath for parents of a newborn whose cord stump is still attached. Place the nurse's bathing actions in the order they should be performed.",
+  items: [
+    { t: "Clean the eyes with clear water, inner to outer canthus", r: "Bathing moves from the cleanest part to the dirtiest, beginning with the eyes, face, and head, and each eye is cleaned with a clean portion of the cloth from the inner to the outer canthus." },
+    { t: "Wash the chest, arms, and legs, exposing one part at a time", r: "After the head, washing proceeds to the chest, arms, and legs, exposing only the body part being bathed and drying thoroughly to prevent chilling and heat loss." },
+    { t: "Wash the area around the cord without getting it wet", r: "The area around the cord is washed with care not to get the cord wet, because immersion and wetting wait until the cord has fallen off." },
+    { t: "Wash the groin area, wiping the vulva front to back", r: "The groin area is washed last because it is the dirtiest area, and the vulva is wiped from front to back to keep rectal bacteria away from the vagina and urethra." }
+  ],
+  fw: "Nursing process — cleanest to dirtiest, with the cord kept dry throughout",
+  tp: "Bath order that never changes: eyes and face, then body, cord area kept dry, groin last. Expose one part at a time so the newborn never chills." });
+
+BANK.push({ cat: "High-Risk Newborn", type: "single",
+  stem: "A nurse is caring for a newborn who is 28 hours old whose parent used opioids during pregnancy. The newborn has a high-pitched, shrill cry, is irritable with tremors, and has slept poorly between small, frequent feedings. Which action should the nurse take to support this newborn's care?",
+  opts: [
+    O("Swaddle the newborn and reduce lights and noise in the room.", true, "Care for a newborn with withdrawal includes swaddling, soothing, nonnutritive sucking, and reducing environmental stimuli by decreasing lights and lowering noise, alongside small, frequent feedings."),
+    O("Keep the room bright and handle the newborn often to tire them.", false, "Added light, noise, and handling increase stimulation in a newborn whose central nervous system is already irritable. Stimulation is reduced, not added."),
+    O("Offer one large feeding so the newborn sleeps for longer.", false, "This newborn feeds poorly and can regurgitate; the printed care is small, frequent feedings, with the head elevated during and after feedings, not one large feeding."),
+    O("Place the newborn unwrapped so tremors can be watched easily.", false, "Watching tremors does not require leaving the newborn exposed. Swaddling reduces self-stimulation and protects the skin from abrasions in a tremoring newborn.")
+  ],
+  fw: "Patient-centered care — lower stimulation for an irritable central nervous system",
+  tp: "Withdrawal care bundle: swaddle, dim, quiet, cluster care, small frequent feedings, nonnutritive sucking. Bright and busy is the opposite of the plan." });
+
+BANK.push({ cat: "High-Risk Newborn", type: "single",
+  stem: "A nurse is caring for a newborn who is 2 hours old, weighs 4,350 g, and whose parent has diabetes mellitus. The newborn is jittery with tremors, is breathing comfortably, and has a weak but present suck. A bedside glucose reads 38 mg/dL. Which action should the nurse take first?",
+  opts: [
+    O("Initiate an early feeding with breast milk or formula.", true, "This newborn is large for gestational age and the child of a parent with diabetes, a printed risk group for hypoglycemia, and interventions are indicated below 40 to 45 mg/dL. A clinically stable newborn is fed early to raise the glucose, with monitoring and feedings every 2 to 3 hours for at least the first 24 hours."),
+    O("Recheck the glucose in 4 hours before doing anything.", false, "A value of 38 mg/dL with jitteriness and tremors is below the printed intervention range now. Waiting 4 hours leaves untreated hypoglycemia, which can progress to seizures."),
+    O("Give the newborn oral glucose water instead of a feeding.", false, "The printed intervention for a stable newborn is a feeding with breast milk or formula. Glucose water is not the substitute the source gives."),
+    O("Keep the newborn NPO and wait for the provider to round.", false, "NPO is for a newborn who is unstable or unable to feed, who can then need IV glucose. This newborn is stable with a present suck, so feeding comes first.")
+  ],
+  fw: "ABCs and metabolic priority — feed the stable hypoglycemic newborn, do not wait",
+  tp: "Infant of a diabetic parent plus jitteriness: check early, and below 40 to 45 mg/dL a stable newborn feeds. Unstable or unable to feed is the IV glucose path." });
+
+BANK.push({ cat: "High-Risk Newborn", type: "single",
+  stem: "A nurse is assisting with the care of a preterm newborn born at 29 weeks of gestation who received surfactant through an endotracheal tube 30 minutes ago for respiratory distress syndrome. The newborn's respiratory rate was 68/min with grunting and retractions before the dose. Which instruction should the nurse follow now?",
+  opts: [
+    O("Avoid suctioning the endotracheal tube for the next 1 to 4 hours.", true, "The source prints that suctioning of the endotracheal tube is avoided for 1 to 4 hours after surfactant administration, while respiratory effort, blood gases, rhythm, rate, and skin color are monitored before and after the dose."),
+    O("Suction the tube every 15 minutes to clear the medication.", false, "Suctioning right after the dose removes the surfactant that was just placed to restore compliance and keep the alveoli open. The printed action is to withhold suctioning."),
+    O("Remove the tube now that the medication has been given.", false, "Tube placement is monitored after administration; the tube is not removed by the nurse as a routine post-dose step, and this newborn still needs ventilatory support."),
+    O("Feed the newborn by nipple to settle the breathing rate.", false, "A preterm newborn in respiratory distress is not nipple-fed. Feeding requires an intact gag reflex and the ability to suck and swallow, and distress makes aspiration likely.")
+  ],
+  fw: "Medication safety — protect the dose that was just delivered to the lungs",
+  tp: "Surfactant sequence trap: suction before the dose, hands off the tube for 1 to 4 hours after it. Feeding a newborn in distress is never the settler." });
+
+BANK.push({ cat: "High-Risk Newborn", type: "single",
+  stem: "A nurse is caring for a newborn born at 33 weeks of gestation who is in an isolette in the neonatal unit. The care team is discussing starting nipple feedings. Which finding should the nurse report as showing this newborn is not yet ready for nipple feeding?",
+  opts: [
+    O("The newborn cannot coordinate sucking and swallowing.", true, "Before feeding by breast or nipple, the newborn must have an intact gag reflex and be able to suck and swallow to prevent aspiration. Most preterm newborns under 34 weeks receive fluids by IV and/or gavage feedings instead."),
+    O("The newborn has lanugo across the back and forehead.", false, "An abundance of lanugo over the back, forearms, forehead, and sides of the face is an expected finding in a preterm newborn. It says nothing about feeding readiness."),
+    O("The newborn has few creases on the soles of the feet.", false, "Few or no creases on the soles are an expected preterm finding on the Ballard assessment. Sole creases do not gate feeding."),
+    O("The newborn's head looks large compared with the body.", false, "A head that is large in comparison with the body is an expected preterm appearance. Feeding readiness turns on gag, suck, and swallow, not proportions.")
+  ],
+  fw: "Safety — aspiration risk decides the feeding route, not appearance",
+  tp: "Under 34 weeks, expect IV and/or gavage. Nipple feeding waits for three reflexes working together: gag, suck, and swallow." });
+
+BANK.push({ cat: "High-Risk Newborn", type: "single",
+  stem: "A nurse is caring for a term newborn whose birth weight plots below the 10th percentile, with decreased subcutaneous fat and a thin umbilical cord. The newborn's temperature has been unstable and a glucose check is pending. Which plan should the nurse anticipate for this newborn's feedings?",
+  opts: [
+    O("Early feedings, given more frequently than routine.", true, "A newborn whose weight is at or below the 10th percentile is small for gestational age, with printed complications of hypoglycemia and instability of body temperature. The source prints early feedings, and that this newborn will require feedings that are more frequent."),
+    O("Feedings every 6 hours so the newborn can rest longer.", false, "Long gaps work against a newborn with limited stores who is already at risk for hypoglycemia. This newborn's feedings are more frequent, not less."),
+    O("No feedings until the temperature has been stable a full day.", false, "A neutral thermal environment in an isolette or radiant warmer prevents cold stress while feedings proceed. Withholding feedings for a day deepens the glucose risk."),
+    O("Extra water between feedings to support hydration.", false, "Added water is not part of this newborn's plan. Hydration is maintained with the feedings themselves and monitoring, not with water supplements.")
+  ],
+  fw: "Metabolic priority — small stores mean earlier, more frequent fuel",
+  tp: "SGA equals at or below the 10th percentile. Its complication pair is hypoglycemia and temperature instability, and the feeding answer is early and more frequent." });
+
+BANK.push({ cat: "High-Risk Newborn", type: "single",
+  stem: "A nurse is collecting data on a newborn who weighs 4,450 g following a difficult vaginal birth with shoulder dystocia. One arm lies flaccid with the elbow extended and the hand rotated inward, the Moro reflex is absent on that side, and the grasp reflex is intact. Which finding should the nurse report to the provider?",
+  opts: [
+    O("These findings indicate a brachial plexus injury on that side.", true, "A flaccid arm with the elbow extended and the hand rotated inward, absence of the Moro reflex on the affected side, and an intact grasp reflex are the printed manifestations of Erb-Duchenne paralysis, a brachial plexus injury linked to macrosomia and shoulder dystocia."),
+    O("These findings are expected after any difficult birth.", false, "A flaccid arm with an absent Moro on one side is never an expected finding. It is a named birth injury pattern that needs reporting and treatment."),
+    O("These findings indicate a fractured clavicle on that side.", false, "A clavicle fracture shows limited arm motion, crepitus over the clavicle, and an absent Moro. The rotated-inward hand with an intact grasp points to the plexus injury instead."),
+    O("These findings show the newborn is simply hypotonic overall.", false, "The changes are on one side only, with a preserved grasp. A one-sided pattern with this hand position is a localized nerve injury, not overall low tone.")
+  ],
+  fw: "Assessment — a one-sided pattern localizes the injury",
+  tp: "Erb-Duchenne picture: flaccid arm, elbow extended, hand rotated inward, no Moro on that side, grasp intact. Clavicle fracture is the look-alike — listen for crepitus there." });
+
+BANK.push({ cat: "High-Risk Newborn", type: "single",
+  stem: "A nurse is caring for a newborn born at 42 weeks and 3 days of gestation after labor with meconium-stained fluid. The newborn has tachypnea, nasal flaring, and grunting, and a glucose check is due. Which action should the nurse take first?",
+  opts: [
+    O("Support the newborn's respiratory efforts and keep the airway open.", true, "A postmature newborn has an increased risk of aspirating meconium passed in utero, and the printed care is to support respiratory efforts and suction as necessary to maintain an open airway. Tachypnea, flaring, and grunting show that airway and breathing are the immediate problem."),
+    O("Feed the newborn promptly to protect the glucose level.", false, "Hypoglycemia is a real risk in this newborn and glucose is monitored, but feeding a newborn with tachypnea, flaring, and grunting risks aspiration. Breathing is supported first."),
+    O("Give the routine first bath to remove the stained fluid.", false, "Bathing waits until the temperature is stable and does nothing for a newborn working hard to breathe. It also adds cold stress to a newborn at risk for temperature instability."),
+    O("Place the newborn skin-to-skin and recheck in 1 hour.", false, "Skin-to-skin suits a stable newborn. Grunting and flaring are respiratory distress findings that need support and monitoring now, not a recheck in an hour.")
+  ],
+  fw: "ABCs — airway and breathing outrank feeding and routine care",
+  tp: "Postmature plus meconium equals aspiration risk. Distress findings move airway support to the front; glucose monitoring still happens, feeding waits." });
+
+BANK.push({ cat: "High-Risk Newborn", type: "multi",
+  stem: "A nurse is collecting data on a 6-day-old newborn who was born at 35 weeks of gestation following prelabor rupture of membranes. Which findings should the nurse report to the provider as possible signs of infection in this newborn? Select all that apply.",
+  opts: [
+    O("Temperature that swings between low and high readings.", true, "Temperature instability is a printed expected finding of newborn sepsis, and evidence of infection in a preterm newborn also includes temperature instability. A newborn with infection may run low rather than high."),
+    O("Poor feeding with a weak suck and decreased intake.", true, "A poor feeding pattern with a weak suck and decreased intake is a printed finding of newborn infection and sepsis."),
+    O("Lethargy with poor muscle tone between feedings.", true, "Poor muscle tone and lethargy are printed findings of newborn sepsis, whose manifestations are subtle and can resemble other conditions."),
+    O("Episodes of apnea with grunting and nasal flaring.", true, "Apnea, retractions, grunting, and nasal flaring are printed respiratory findings of newborn sepsis, alongside decreased oxygen saturation."),
+    O("Loose, yellow, seedy stools three times a day.", false, "Loose, yellow, seedy stools at this frequency are the expected stools of a breastfed newborn. This is a normal finding, not a sign of infection."),
+    O("A cord stump that is dry with no drainage or odor.", false, "A dry stump without drainage is expected healing. Suspicious drainage from the umbilical stump is the finding that belongs with infection.")
+  ],
+  fw: "Select all that apply — sepsis in a newborn is subtle and multisystem",
+  tp: "Newborn sepsis rarely announces itself with a clean fever. Temperature instability, weak feeding, lethargy, low tone, and apnea or grunting together are the alarm." });
+
+BANK.push({ cat: "High-Risk Newborn", type: "single",
+  stem: "A nurse is caring for a newborn who is receiving phototherapy for a high bilirubin level. The newborn is undressed under the lights, and the nurse finds the eye covering has slipped so that one eye is partly exposed. Which action should the nurse take?",
+  opts: [
+    O("Replace the eye mask so it covers the newborn's eyes.", true, "An eye mask is maintained over the newborn's eyes during phototherapy for protection of the corneas and retinas. A slipped mask is corrected as soon as it is found."),
+    O("Remove the mask entirely until the next 4-hour break.", false, "The mask comes off when the newborn is removed from phototherapy every 4 hours, at which point the eyes are unmasked and checked for inflammation or injury. It stays on while the lights are on."),
+    O("Turn the lights off and leave them off for this shift.", false, "Phototherapy continues as prescribed; bilirubin should start to decrease within 4 to 6 hours of starting treatment. Stopping it for a slipped mask abandons the treatment instead of fixing the mask."),
+    O("Cover the exposed eye with a piece of loose gauze.", false, "Loose material near the face is not the protective device the source specifies. The eye mask itself is repositioned over the eyes.")
+  ],
+  fw: "Safety — the protective device only works while it is in place",
+  tp: "Phototherapy rule: mask on while lights are on, off only at the every-4-hour break, when the eyes are checked for inflammation or injury." });
+
+BANK.push({ cat: "High-Risk Newborn", type: "single",
+  stem: "A nurse is collecting data on a newborn who is 16 hours old whose parent has blood type O and who has blood type A. The nurse notes a yellowish tint to the newborn's sclera and skin. Which action should the nurse take?",
+  opts: [
+    O("Report the finding to the provider promptly.", true, "Jaundice that appears before 24 hours of age is pathologic jaundice, which is more severe and is usually caused by a blood group incompatibility or infection. ABO incompatibility occurs when the newborn has type A or B and the parent is type O, so this timing and pairing need prompt reporting."),
+    O("Document it as expected and recheck at 48 hours.", false, "Physiologic jaundice appears after 24 hours of birth. Jaundice at 16 hours falls on the pathologic side of that line and is not watched for another day."),
+    O("Feed less often so the liver can rest and clear it.", false, "The printed care goes the other way: feed early and frequently, at least 8 to 12 times per day, to promote bilirubin excretion in the stools."),
+    O("Place the newborn in direct sunlight by the window.", false, "Sunlight by a window is not a treatment in the source, and placing a bassinet next to a window causes heat loss by radiation. Treatment, when prescribed, is phototherapy.")
+  ],
+  fw: "Assessment — the clock on jaundice separates benign from pathologic",
+  tp: "Jaundice before 24 hours is pathologic until proven otherwise. After 24 hours with a slow rise is the physiologic pattern. Parent type O with newborn type A or B is the ABO setup." });
+
+BANK.push({ cat: "High-Risk Newborn", type: "dropdown",
+  stem: "A nurse is caring for a newborn whose parent has diabetes mellitus. The newborn weighs 4,280 g and is 1 hour old.<br>Because of this newborn's risk status, the glucose should first be checked:<br>[[0]]<br><br>Treatment to raise the glucose is indicated when the level falls:<br>[[1]]",
+  blanks: [
+    { o: [
+      O("within the first hour after birth", true, "Newborns with risk factors for hypoglycemia, including newborns of diabetic mothers and those who are large for gestational age, should have a blood glucose level checked within the first hour after birth."),
+      O("only after the first feeding is finished", false, "The check is timed to the first hour after birth for at-risk newborns, not held until a feeding is completed."),
+      O("at 24 hours of age with the newborn screening", false, "The heel stick for newborn screening is a different test done at 24 hours. Glucose monitoring for an at-risk newborn starts in the first hour.")
+    ] },
+    { o: [
+      O("below 40 to 45 mg/dL", true, "Interventions to raise blood glucose are indicated when levels fall below 40 to 45 mg/dL in at-risk newborns, and a laboratory specimen verifies a bedside level of less than 45 mg/dL."),
+      O("below 70 to 75 mg/dL", false, "That range borrows adult-style numbers. The printed intervention threshold for an at-risk newborn is below 40 to 45 mg/dL."),
+      O("below 20 to 25 mg/dL", false, "Waiting for a level that low leaves a newborn untreated through the range where seizures and neurologic injury become risks. The printed threshold is higher.")
+    ] }
+  ],
+  fw: "Assessment — risk status sets both the timing and the treatment threshold",
+  tp: "At-risk newborn (preterm, SGA, LGA, diabetic parent): glucose checked within the first hour, treated below 40 to 45 mg/dL, then fed and rechecked every 2 to 3 hours for at least 24 hours." });
+
+BANK.push({ cat: "High-Risk Newborn", type: "matrix",
+  stem: "A nurse is assisting with care for a newborn receiving phototherapy for hyperbilirubinemia. For each action below, select indicated or contraindicated for this newborn.",
+  cols: ["Indicated", "Contraindicated"],
+  rows: [
+    { t: "Keep an eye mask over the newborn's eyes while the lights are on", a: 0, r: "Indicated. The eye mask is maintained over the eyes during phototherapy for protection of the corneas and retinas." },
+    { t: "Keep the newborn undressed under the phototherapy lights", a: 0, r: "Indicated. The newborn is kept undressed during phototherapy so the light reaches the skin." },
+    { t: "Turn off the phototherapy lights before drawing blood for bilirubin testing", a: 0, r: "Indicated. The lights are turned off before drawing blood for testing so the light does not affect the specimen result." },
+    { t: "Check the newborn's temperature every 4 hours during treatment", a: 0, r: "Indicated. Temperature is checked every 4 hours during phototherapy because it can become elevated, and the newborn is also removed from the lights every 4 hours to check the eyes." },
+    { t: "Feed the newborn at least 8 to 12 times per day during treatment", a: 0, r: "Indicated. Feeding early and frequently, at least 8 to 12 times per day, promotes bilirubin excretion in the stools and helps maintain fluid intake against dehydration." },
+    { t: "Leave the eye mask in place continuously, including during feedings out of the lights", a: 1, r: "Contraindicated. The newborn is removed from phototherapy every 4 hours and the eyes are unmasked and checked for inflammation or injury, and parents are encouraged to hold and interact with the newborn when the lights are off." }
+  ],
+  fw: "Matrix judgment — exposure, protection, and scheduled breaks run together",
+  tp: "Phototherapy bundle: mask on, clothes off, lights off for the blood draw, temperature every 4 hours, feeds 8 to 12 times a day, and a mask-off eye check every 4 hours." });
+
+
+/* ============ ENGINE (ES5) ============ */
+var Q = [];
+var S = { screen: "start", mode: "practice", shuf: true, cur: 0, resp: [], touched: [], checked: [], flag: [], review: false, onlyMissed: false };
+
+function $(id) { return document.getElementById(id); }
+function shuffle(a) { var i, j, t; for (i = a.length - 1; i > 0; i--) { j = Math.floor(Math.random() * (i + 1)); t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function copy(o) { return JSON.parse(JSON.stringify(o)); }
+function letter(i) { return String.fromCharCode(65 + i); }
+
+function build() {
+  var units = [], gmap = {}, i, k, q, flat = [];
+  for (i = 0; i < BANK.length; i++) {
+    q = copy(BANK[i]);
+    if (q.grp) {
+      if (!gmap[q.grp]) { gmap[q.grp] = []; units.push(gmap[q.grp]); }
+      gmap[q.grp].push(q);
+    } else { units.push([q]); }
+  }
+  if (S.shuf) { shuffle(units); }
+  for (i = 0; i < units.length; i++) { for (k = 0; k < units[i].length; k++) { flat.push(units[i][k]); } }
+  Q = flat;
+  S.resp = []; S.touched = []; S.checked = []; S.flag = [];
+  for (i = 0; i < Q.length; i++) {
+    q = Q[i];
+    S.touched.push(false); S.checked.push(false); S.flag.push(false);
+    if (q.type === "single") { shuffle(q.opts); S.resp.push(-1); }
+    else if (q.type === "multi") { shuffle(q.opts); S.resp.push(falseArr(q.opts.length)); }
+    else if (q.type === "order") {
+      var n = q.items.length, p = [], t, tries = 0, same;
+      for (k = 0; k < n; k++) { p.push(k); }
+      if (S.shuf) {
+        do { shuffle(p); same = true; for (k = 0; k < n; k++) { if (p[k] !== k) { same = false; } } tries++; } while (same && tries < 20);
+      } else { p.reverse(); }
+      S.resp.push(p);
+    }
+    else if (q.type === "calc") { S.resp.push(""); }
+    else if (q.type === "dropdown") {
+      var d = [];
+      for (k = 0; k < q.blanks.length; k++) { shuffle(q.blanks[k].o); d.push(-1); }
+      S.resp.push(d);
+    }
+    else { var m = []; for (k = 0; k < q.rows.length; k++) { m.push(-1); } S.resp.push(m); }
+  }
+}
+function falseArr(n) { var a = [], i; for (i = 0; i < n; i++) { a.push(false); } return a; }
+
+function isAnswered(i) {
+  var q = Q[i], r = S.resp[i], k;
+  if (q.type === "single") { return r >= 0; }
+  if (q.type === "calc") { return r !== "" && r !== null && r !== undefined; }
+  if (q.type === "multi") { for (k = 0; k < r.length; k++) { if (r[k]) { return true; } } return false; }
+  if (q.type === "order") { return S.touched[i]; }
+  for (k = 0; k < r.length; k++) { if (r[k] < 0) { return false; } }
+  return true;
+}
+function score(i) {
+  var q = Q[i], r = S.resp[i], k, s = 0, tot = 0, hit = 0, wr = 0;
+  if (q.type === "single") { return (r >= 0 && q.opts[r].c) ? 1 : 0; }
+  if (q.type === "calc") { var v = parseFloat(r); return (!isNaN(v) && Math.abs(v - q.ans) < 0.051) ? 1 : 0; }
+  if (q.type === "multi") {
+    for (k = 0; k < q.opts.length; k++) { if (q.opts[k].c) { tot++; } if (r[k]) { if (q.opts[k].c) { hit++; } else { wr++; } } }
+    return Math.max(0, (hit - wr) / tot);
+  }
+  if (q.type === "order") { for (k = 0; k < r.length; k++) { if (r[k] === k) { s++; } } return s / r.length; }
+  if (q.type === "dropdown") { for (k = 0; k < q.blanks.length; k++) { if (r[k] >= 0 && q.blanks[k].o[r[k]].c) { s++; } } return s / q.blanks.length; }
+  for (k = 0; k < q.rows.length; k++) { if (r[k] === q.rows[k].a) { s++; } }
+  return s / q.rows.length;
+}
+function isLocked() { return S.review || (S.mode === "practice" && S.checked[S.cur]); }
+function showFb() { return S.review || (S.mode === "practice" && S.checked[S.cur]); }
+
+/* ---------- screens ---------- */
+function renderStart() {
+  var counts = {}, i, k, h = "", kt = {};
+  for (i = 0; i < CATS.length; i++) { counts[CATS[i]] = 0; }
+  for (i = 0; i < BANK.length; i++) {
+    counts[BANK[i].cat]++;
+    if (BANK[i].kt) { for (k = 0; k < BANK[i].kt.length; k++) { kt[BANK[i].kt[k]] = (kt[BANK[i].kt[k]] || 0) + 1; } }
+  }
+  h += '<div class="wrap"><div class="card">';
+  h += '<h1>ATI Maternal Newborn (OB) — CMS Predicted 100, 2026 Edition</h1>';
+  h += '<div class="sub">Brutal mode | 100 NEW original questions built from ATI Maternal Newborn 13.0 (2026 set), Term 3 only, weighted to the predicted CMS blueprint. The cross-verified PN proctored count is 70 items — this 100-item version is an extended stamina/prediction set built at her request, not the actual ATI set | ' + BANK.length + ' questions</div>';
+  h += '<h2>Question blueprint</h2><table class="bp"><tr><th>Content area</th><th>Questions</th></tr>';
+  for (i = 0; i < CATS.length; i++) { h += '<tr><td>' + CATS[i] + '</td><td>' + counts[CATS[i]] + '</td></tr>'; }
+  h += '<tr><td><b>Total</b></td><td><b>' + BANK.length + '</b></td></tr></table>';
+  h += '<div class="small" style="margin-top:6px"><b>Item formats:</b> single best answer, select all that apply, ordering, dropdown sentences, and matching tables. Select-all, ordering, dropdown, and matching items earn partial credit.</div>';
+  h += '<h2>Mode</h2>';
+  h += '<label class="modebox"><input type="radio" name="mode" value="practice" checked> <b>Practice mode</b><br><span class="small">Check each answer and see rationales right away.</span></label>';
+  h += '<label class="modebox"><input type="radio" name="mode" value="exam"> <b>Exam mode</b><br><span class="small">No feedback until you finish. Full review afterward.</span></label>';
+  h += '<label class="modebox"><input type="checkbox" id="shf" checked> <b>Shuffle</b> question order and answer choices<br><span class="small">Case-study questions stay together. Answer choices always shuffle, even when question shuffle is off.</span></label>';
+  h += '<button class="btn" onclick="startTest()">Start test</button>';
+  h += '</div></div>';
+  $("app").innerHTML = h;
+  window.scrollTo(0, 0);
+}
+
+function startTest() {
+  var ms = document.getElementsByName("mode"), i;
+  for (i = 0; i < ms.length; i++) { if (ms[i].checked) { S.mode = ms[i].value; } }
+  S.shuf = $("shf").checked;
+  build();
+  S.cur = 0; S.review = false; S.onlyMissed = false; S.screen = "quiz";
+  renderShell();
+  renderQ();
+}
+
+function renderShell() {
+  var h = '<div class="top"><div class="pb"><div class="pf" id="pf"></div></div><div id="pt"></div></div>';
+  h += '<div class="wrap"><div id="qarea"></div><div class="card"><div class="small" style="margin-bottom:6px">Question navigator</div><div class="nav" id="nav"></div></div></div>';
+  h += '<div class="bot" id="bot"></div>';
+  $("app").innerHTML = h;
+}
+
+function answeredCount() { var c = 0, i; for (i = 0; i < Q.length; i++) { if (isAnswered(i)) { c++; } } return c; }
+function flagCount() { var c = 0, i; for (i = 0; i < Q.length; i++) { if (S.flag[i]) { c++; } } return c; }
+
+function updateBars() {
+  var a = answeredCount(), n = Q.length, i, h = "", cls, pts = 0, cnt = 0, tot = 0;
+  $("pf").style.width = Math.round(a / n * 100) + "%";
+  $("pt").innerHTML = (S.review ? "Review mode" : (S.mode === "practice" ? "Practice mode" : "Exam mode")) + " | Question " + (S.cur + 1) + " of " + n + " | Answered " + a + " of " + n;
+  for (i = 0; i < n; i++) {
+    cls = "";
+    if (S.review) { var sc = score(i); cls = sc === 1 ? "ok" : (sc > 0 ? "part" : "bad"); }
+    else if (isAnswered(i)) { cls = "ans"; }
+    if (S.flag[i]) { cls += " fl"; }
+    if (i === S.cur) { cls += " cur"; }
+    h += '<button class="' + cls + '" onclick="goTo(' + i + ')">' + (i + 1) + '</button>';
+  }
+  $("nav").innerHTML = h;
+  var b = "";
+  if (S.review) {
+    for (i = 0; i < n; i++) { tot += score(i); }
+    b = 'Final score: ' + tot.toFixed(1) + ' / ' + n + ' (' + Math.round(tot / n * 100) + '%) &nbsp; <button class="btn ghost" style="padding:6px 12px;font-size:13px;margin:0" onclick="renderResult()">Results</button>';
+  } else if (S.mode === "practice") {
+    for (i = 0; i < n; i++) { if (S.checked[i]) { pts += score(i); cnt++; } }
+    b = cnt ? ('Running score: ' + pts.toFixed(1) + ' / ' + cnt + ' (' + Math.round(pts / cnt * 100) + '%) | Flagged ' + flagCount()) : ('Checked 0 | Flagged ' + flagCount());
+  } else {
+    b = 'Answered ' + a + ' of ' + n + ' | Flagged ' + flagCount();
+  }
+  $("bot").innerHTML = b;
+}
+
+function typeText(t) {
+  if (t === "single") { return "Select the best answer."; }
+  if (t === "multi") { return "Select all that apply."; }
+  if (t === "order") { return "Arrange the items in the correct order using the arrows."; }
+  if (t === "dropdown") { return "Choose the best option for each blank."; }
+  if (t === "calc") { return "Calculate and enter the number."; }
+  return "Choose the best match for each item.";
+}
+
+function renderQ() {
+  var i = S.cur, q = Q[i], r = S.resp[i], fb = showFb(), lock = isLocked(), h = "", k, o, cls;
+  h += '<div class="card"><div class="qh"><span class="qn">Question ' + (i + 1) + ' of ' + Q.length + '</span><span class="chip">' + q.cat + '</span>';
+  h += '<button class="flag' + (S.flag[i] ? ' on' : '') + '" onclick="toggleFlag()">' + (S.flag[i] ? 'Flagged' : 'Flag') + '</button></div>';
+  if (q.scen) { h += '<div class="scen">' + q.scen + '</div>'; }
+  h += '<div class="qt">' + typeText(q.type) + '</div>';
+
+  if (q.type === "single") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < q.opts.length; k++) {
+      o = q.opts[k]; cls = "opt" + (r === k ? " sel" : "");
+      if (fb) { if (o.c) { cls += " good"; } else if (r === k) { cls += " bad"; } }
+      h += '<div class="' + cls + '" onclick="pickS(' + k + ')"><span class="lt">' + letter(k) + '</span><span class="ot">' + o.t;
+      if (fb) { h += '<span class="rat">' + (o.c ? 'Correct. ' : (r === k ? 'Your answer. ' : '')) + o.r + '</span>'; }
+      h += '</span></div>';
+    }
+  } else if (q.type === "multi") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < q.opts.length; k++) {
+      o = q.opts[k]; cls = "opt" + (r[k] ? " sel" : "");
+      if (fb) { if (o.c && r[k]) { cls += " good"; } else if (o.c && !r[k]) { cls += " miss"; } else if (!o.c && r[k]) { cls += " bad"; } }
+      h += '<div class="' + cls + '" onclick="pickM(' + k + ')"><span class="lt">' + (r[k] ? '&#10003;' : letter(k)) + '</span><span class="ot">' + o.t;
+      if (fb) { h += '<span class="rat">' + (o.c ? (r[k] ? 'Correct. ' : 'Missed - this is correct. ') : (r[k] ? 'Incorrect choice. ' : 'Not correct. ')) + o.r + '</span>'; }
+      h += '</span></div>';
+    }
+  } else if (q.type === "order") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    for (k = 0; k < r.length; k++) {
+      cls = "oi"; if (fb) { cls += (r[k] === k ? " good" : " bad"); }
+      h += '<div class="' + cls + '"><span class="num">' + (k + 1) + '</span><span class="ot">' + q.items[r[k]].t + '</span>';
+      if (!lock) { h += '<button onclick="mv(' + k + ',-1)">&#9650;</button><button onclick="mv(' + k + ',1)">&#9660;</button>'; }
+      h += '</div>';
+    }
+    if (fb) {
+      h += '<div class="small" style="margin:8px 0 4px"><b>Correct order:</b></div>';
+      for (k = 0; k < q.items.length; k++) { h += '<div class="fbx">' + (k + 1) + '. ' + q.items[k].t + ' - ' + q.items[k].r + '</div>'; }
+    }
+  } else if (q.type === "dropdown") {
+    var st = q.stem, b, sel, j, bo;
+    for (b = 0; b < q.blanks.length; b++) {
+      cls = ""; if (fb) { cls = (r[b] >= 0 && q.blanks[b].o[r[b]].c) ? "good" : "bad"; }
+      sel = '<select class="' + cls + '"' + (lock ? ' disabled' : '') + ' onchange="pickD(' + b + ',this.value)"><option value="-1">Select...</option>';
+      for (j = 0; j < q.blanks[b].o.length; j++) { sel += '<option value="' + j + '"' + (r[b] === j ? ' selected' : '') + '>' + q.blanks[b].o[j].t + '</option>'; }
+      sel += '</select>';
+      st = st.replace('[[' + b + ']]', sel);
+    }
+    h += '<div class="ddstem">' + st + '</div>';
+    if (fb) {
+      for (b = 0; b < q.blanks.length; b++) {
+        h += '<div class="small" style="margin-top:6px"><b>Blank ' + (b + 1) + '</b></div>';
+        for (j = 0; j < q.blanks[b].o.length; j++) {
+          bo = q.blanks[b].o[j];
+          h += '<div class="fbx">' + (bo.c ? 'Correct: ' : (r[b] === j ? 'Your choice: ' : '')) + bo.t + ' - ' + bo.r + '</div>';
+        }
+      }
+    }
+  } else if (q.type === "calc") {
+    h += '<div class="stem">' + q.stem + '</div>';
+    h += '<div><input class="calcinput" type="number" step="any" inputmode="decimal" value="' + (r === "" || r === null ? "" : r) + '"' + (lock ? ' disabled' : '') + ' oninput="pickC(this.value)"> <span style="font-size:16px">' + q.unit + '</span></div>';
+    if (fb) { h += '<div class="fbx" style="margin-top:8px">Correct answer: ' + q.ans + ' ' + q.unit + '</div>'; }
+  } else {
+    h += '<div class="stem">' + q.stem + '</div><div class="leg">';
+    for (k = 0; k < q.cols.length; k++) { h += '<div><b>' + letter(k) + '.</b> ' + q.cols[k] + '</div>'; }
+    h += '</div>';
+    for (k = 0; k < q.rows.length; k++) {
+      cls = "mrow"; if (fb) { cls += (r[k] === q.rows[k].a ? " good" : " bad"); }
+      h += '<div class="' + cls + '"><span class="mt">' + q.rows[k].t + '</span><select' + (lock ? ' disabled' : '') + ' onchange="pickX(' + k + ',this.value)"><option value="-1">Select</option>';
+      for (j = 0; j < q.cols.length; j++) { h += '<option value="' + j + '"' + (r[k] === j ? ' selected' : '') + '>' + letter(j) + '</option>'; }
+      h += '</select></div>';
+      if (fb) { h += '<div class="fbx">Answer: ' + letter(q.rows[k].a) + ' - ' + q.rows[k].r + '</div>'; }
+    }
+  }
+
+  if (fb) {
+    var sc = score(i);
+    h += '<div class="res ' + (sc === 1 ? 'ok' : (sc > 0 ? 'part' : 'no')) + '">' + (sc === 1 ? 'Correct' : (sc > 0 ? 'Partial credit' : 'Incorrect')) + ' - ' + sc.toFixed(2) + ' / 1</div>';
+    h += '<div class="tp"><b>Teaching point:</b> ' + q.tp + '</div>';
+    h += '<div class="fw"><b>Priority framework:</b> ' + q.fw + '</div>';
+  }
+
+  h += '<div>';
+  h += '<button class="btn ghost" onclick="step(-1)">Back</button>';
+  if (!S.review && S.mode === "practice" && !S.checked[i]) { h += '<button class="btn alt" onclick="checkAns()">Check answer</button>'; }
+  if (!S.review && i === Q.length - 1) { h += '<button class="btn" onclick="finish()">Finish and score</button>'; }
+  else { h += '<button class="btn" onclick="step(1)">Next</button>'; }
+  h += '</div></div>';
+  $("qarea").innerHTML = h;
+  updateBars();
+}
+
+/* ---------- interactions ---------- */
+function pickC(v) { if (isLocked()) { return; } S.resp[S.cur] = v; updateBars(); }
+function pickS(k) { if (isLocked()) { return; } S.resp[S.cur] = k; renderQ(); }
+function pickM(k) { if (isLocked()) { return; } S.resp[S.cur][k] = !S.resp[S.cur][k]; renderQ(); }
+function pickD(b, v) { if (isLocked()) { return; } S.resp[S.cur][b] = parseInt(v, 10); renderQ(); }
+function pickX(rw, v) { if (isLocked()) { return; } S.resp[S.cur][rw] = parseInt(v, 10); renderQ(); }
+function mv(pos, d) {
+  var r = S.resp[S.cur], t, np = pos + d;
+  if (isLocked() || np < 0 || np >= r.length) { return; }
+  t = r[pos]; r[pos] = r[np]; r[np] = t; S.touched[S.cur] = true; renderQ();
+}
+function toggleFlag() { S.flag[S.cur] = !S.flag[S.cur]; renderQ(); }
+function checkAns() {
+  var i = S.cur;
+  if (Q[i].type === "order") { S.touched[i] = true; }
+  if (!isAnswered(i)) { alert("Select or complete your answer first."); return; }
+  S.checked[i] = true; renderQ();
+}
+function goTo(i) { S.cur = i; renderQ(); window.scrollTo(0, 0); }
+function step(d) {
+  var n = S.cur + d;
+  while (n >= 0 && n < Q.length && S.review && S.onlyMissed && score(n) === 1) { n += d; }
+  if (n < 0 || n >= Q.length) { return; }
+  S.cur = n; renderQ(); window.scrollTo(0, 0);
+}
+function finish() {
+  var un = Q.length - answeredCount();
+  if (un > 0 && !confirm(un + " question(s) are unanswered. Finish anyway?")) { return; }
+  renderResult();
+}
+
+function renderResult() {
+  var i, tot = 0, n = Q.length, cat = {}, h = "", c, fullyCorrect = 0;
+  S.screen = "result"; S.review = false;
+  for (i = 0; i < CATS.length; i++) { cat[CATS[i]] = { p: 0, n: 0 }; }
+  for (i = 0; i < n; i++) { var sc = score(i); tot += sc; cat[Q[i].cat].p += sc; cat[Q[i].cat].n++; if (sc === 1) { fullyCorrect++; } }
+  h += '<div class="wrap"><div class="card"><h1>Results</h1>';
+  h += '<div class="big">' + Math.round(tot / n * 100) + '%</div>';
+  h += '<div class="sub">' + tot.toFixed(1) + ' of ' + n + ' points (partial credit included) | ' + fullyCorrect + ' fully correct</div>';
+  h += '<h2>By content area</h2>';
+  for (i = 0; i < CATS.length; i++) {
+    c = cat[CATS[i]];
+    h += '<div class="small">' + CATS[i] + ': ' + c.p.toFixed(1) + ' / ' + c.n + ' (' + Math.round(c.p / c.n * 100) + '%)</div><div class="cb"><div style="width:' + Math.round(c.p / c.n * 100) + '%"></div></div>';
+  }
+  h += '<button class="btn" onclick="startReview(false)">Review all</button>';
+  h += '<button class="btn alt" onclick="startReview(true)">Review missed only</button>';
+  h += '<button class="btn ghost" onclick="renderStart()">Home</button>';
+  h += '</div></div>';
+  $("app").innerHTML = h;
+  window.scrollTo(0, 0);
+}
+function startReview(missed) {
+  var i, first = 0;
+  S.review = true; S.onlyMissed = missed; S.screen = "quiz";
+  if (missed) { for (i = 0; i < Q.length; i++) { if (score(i) < 1) { first = i; break; } } }
+  S.cur = first;
+  renderShell(); renderQ();
+}
+
+renderStart();
+</script>
+</body>
+</html>
